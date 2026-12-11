@@ -1,0 +1,260 @@
+{
+  "clap_supplement": null,
+  "cohorts": [
+    {
+      "cohort_sha256": "5366c620ddc53acd6ff9ea9de4c7010081792adb1a28f3ea04b1510e1aba90a3",
+      "id": "greatest-hits",
+      "name": "Greatest Hits",
+      "test": 63,
+      "train": 137
+    },
+    {
+      "cohort_sha256": "7d311e0307c2b9c9291560c4c601a2c6f1bcdefb8f0fe459dc85984c9aa6ef76",
+      "id": "epic-kitchens",
+      "name": "EPIC-KITCHENS",
+      "test": 83,
+      "train": 317
+    },
+    {
+      "cohort_sha256": "f1bdc5c0b801b13f96fcaf43dd5c317a10f496e5b993f729868a41f08a271740",
+      "id": "ego4dsounds",
+      "name": "Ego4DSounds",
+      "test": 50,
+      "train": 150
+    },
+    {
+      "cohort_sha256": "22741730f6ef78edb433b553386a7232c84bf2d4d3dc44b5866090d2b035a155",
+      "id": "music",
+      "name": "MUSIC",
+      "test": 40,
+      "train": 158
+    }
+  ],
+  "generated_utc": "2026-12-11T22:50:25.394889+00:00",
+  "inputs": {
+    "anchor-sensitivity.json": {
+      "bytes": 909535,
+      "path": "anchor-sensitivity.json",
+      "sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809"
+    },
+    "geometry-retrieval.json": {
+      "bytes": 14341,
+      "path": "geometry-retrieval.json",
+      "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
+    },
+    "index.json": {
+      "bytes": 1272119,
+      "path": "index.json",
+      "sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9"
+    }
+  },
+  "outputs": [
+    {
+      "bytes": 26724,
+      "path": "anchors.js",
+      "sha256": "cab353eea57973dc8582c747ad60174b847c4e980c1d67768943f7fe61c19911"
+    },
+    {
+      "bytes": 22720,
+      "path": "app.js",
+      "sha256": "3c34dd5b849a3168e401b66315311307e1d4a4607cfb79cba75776637158d82f"
+    },
+    {
+      "bytes": 22452,
+      "path": "archive.js",
+      "sha256": "32358e29704f8a8375c01a7afd9d4cb336cb7610874884e0cb17ba8571a612ea"
+    },
+    {
+      "bytes": 19491,
+      "path": "components.css",
+      "sha256": "1f3ad452f457310183bc867ebf3f96c0ad9f5ccd3d6789cbe5ea96c8ce9cf66b"
+    },
+    {
+      "bytes": 5766,
+      "path": "events.css",
+      "sha256": "3f186e7c4d82414d0368f9c79c7572818b5f698da1f5eabaff7e0a221605194f"
+    },
+    {
+      "bytes": 24394,
+      "path": "events.js",
+      "sha256": "8405de511bb40ad8fe845bae521d14c08984ab5fa5ef2001d793ba8fe334b0be"
+    },
+    {
+      "bytes": 23809,
+      "path": "explorer.js",
+      "sha256": "f3b108adcec925aaaaaecb866b8a637108c663869423d190bbef0187625a0274"
+    },
+    {
+      "bytes": 8479,
+      "path": "export.js",
+      "sha256": "4f8f74be820ac7758eaec8c739531e1848c043974f7f5171302d20545b462d2c"
+    },
+    {
+      "bytes": 92737,
+      "path": "figures.js",
+      "sha256": "b48a64b2366a893c64ebdeac9c217368b3e261635f32e2ad96238fac6cb68f9c"
+    },
+    {
+      "bytes": 33524,
+      "path": "identifiability.js",
+      "sha256": "28db524cb721bc94a42610f1c91d809a57bafa3589aee3e60628a1e9954350ea"
+    },
+    {
+      "bytes": 10834,
+      "path": "index.html",
+      "sha256": "4cd826cb5c800791f6c7c2d3faa4447fb5ccf3597f9ffb059ede6c9b92c1956b"
+    },
+    {
+      "bytes": 15824,
+      "path": "literature_scale.js",
+      "sha256": "73ed9df8ddbd41a8f7d64fc3f25883e843e79c7815f58b90b0d50a09d8064681"
+    },
+    {
+      "bytes": 20705,
+      "path": "matrices.js",
+      "sha256": "8d118dba7c49da66e5fda2471e063f4ee2b098ec0c62755360242840e102f4b6"
+    },
+    {
+      "bytes": 15088,
+      "path": "paper.css",
+      "sha256": "722f57ccfb71a744f5f057bf6f9adbfa3956fc517cdf5fe4debfa4164eea412a"
+    },
+    {
+      "bytes": 23956,
+      "path": "projection.js",
+      "sha256": "1a10ffe896eb58ba9f50116bd0cb69af915e5728ef7a725c4049825f6829175d"
+    },
+    {
+      "bytes": 14345,
+      "path": "raw_table.js",
+      "sha256": "74c5d73ff55ea4ff92f76afb1268a7431458e08f25b99b30bbaca333c86f17ec"
+    },
+    {
+      "bytes": 28112,
+      "path": "samples.js",
+      "sha256": "bb2557fda044a7e259d54faf63a0500aa7e5721714ec717d62f1e129a6f06a22"
+    },
+    {
+      "bytes": 56328,
+      "path": "scale_gradient.js",
+      "sha256": "a247009ab0d079f59aa23e4113f132a126c025434ab554c17326ee90fdb2281c"
+    },
+    {
+      "bytes": 1282286,
+      "path": "figures/data.csv",
+      "sha256": "09381541e6f99d6e1b0fc81eba6a8642ed598747cdf0e41fc21919a39d31df8a"
+    },
+    {
+      "bytes": 20500,
+      "path": "figures/geometry.pdf",
+      "sha256": "d9df4fd94fffed3671ea77ee0479040310ae764d3a52cd634328f89b47e60844"
+    },
+    {
+      "bytes": 59362,
+      "path": "figures/geometry.svg",
+      "sha256": "321e56f9399f369c56f08c063dcf50eda359aea8cb3895db9942231012933bad"
+    },
+    {
+      "bytes": 21169,
+      "path": "figures/retrieval.pdf",
+      "sha256": "a9b45c0d497287deb7472f3a9f79f66942fe66ffc9d5c6c7ed3a232ec6071e60"
+    },
+    {
+      "bytes": 40348,
+      "path": "figures/retrieval.svg",
+      "sha256": "55c6a57decb8f869832cc3185bcfac205df15886decd332fb817ee91bc3dd594"
+    },
+    {
+      "bytes": 20447,
+      "path": "figures/anchors.pdf",
+      "sha256": "c58615e95fc24b4341a24941b6ea0cf59653b25aa5b4795ae85032288d0a3c1d"
+    },
+    {
+      "bytes": 100840,
+      "path": "figures/anchors.svg",
+      "sha256": "6c6ce061cc2d5d2b02318b6773c585166e3c37170b0e64669ba02df49d50e1ac"
+    },
+    {
+      "bytes": 17276,
+      "path": "figures/geometry-vs-retrieval.pdf",
+      "sha256": "bd32a40716dfd0ddaad2dd2650977c04d4c9bbed9de1a5f284abffbc5b5a5bf2"
+    },
+    {
+      "bytes": 23688,
+      "path": "figures/geometry-vs-retrieval.svg",
+      "sha256": "8d5ddd93669cc64e73731b78e5235effb4498a8dd917bba9bd8f88af84c67e49"
+    },
+    {
+      "bytes": 1272119,
+      "path": "figures/inputs/index.json",
+      "sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9"
+    },
+    {
+      "bytes": 909535,
+      "path": "figures/inputs/anchor-sensitivity.json",
+      "sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809"
+    },
+    {
+      "bytes": 14341,
+      "path": "figures/inputs/geometry-retrieval.json",
+      "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
+    }
+  ],
+  "references": [
+    {
+      "authors": "Schnaus et al.",
+      "code": "https://github.com/dominik-schnaus/unpaired-rosetta/tree/fdfad84ea488f29702a61a455be71622c4ff5d49",
+      "id": "schnaus2026",
+      "title": "Shared Geometry As A Rosetta Stone",
+      "url": "https://arxiv.org/abs/2610.09411"
+    },
+    {
+      "authors": "Huh et al.",
+      "id": "huh2024",
+      "title": "The Platonic Representation Hypothesis",
+      "url": "https://arxiv.org/abs/2405.07987"
+    },
+    {
+      "authors": "Hazy Research",
+      "id": "platos_key2026",
+      "title": "Plato's Key",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+    },
+    {
+      "authors": "GalilAI Group",
+      "id": "prh_proof",
+      "title": "prh-proof",
+      "url": "https://github.com/galilai-group/prh-proof"
+    }
+  ],
+  "seed_coverage": {
+    "expected_anchor_levels": 8,
+    "expected_datasets": 4,
+    "expected_forward_fits_by_method": {
+      "geowarp": 800,
+      "orthogonal": 700
+    },
+    "expected_pairs": 5,
+    "expected_seeds": 5,
+    "observed_forward_fits_by_method": {
+      "geowarp": 800,
+      "orthogonal": 700
+    },
+    "total_observed_forward_fits": 1500
+  },
+  "snapshot_notice": "Static local snapshot built from site/prh JSONs; not live.",
+  "snapshot_only": true,
+  "source_updated_utc": "2026-12-09T17:16:15.803367+00:00",
+  "units": {
+    "cka": "unitless (<= 1; unbiased finite-sample CKA can be negative)",
+    "cknna": "unitless",
+    "class_top1": "fraction [0,1]",
+    "foscttm": "fraction [0,1] (lower is better)",
+    "foscttm_reduction_pp": "percentage points ((zero - anchor) * 100)",
+    "mutual_knn": "fraction [0,1]",
+    "recall@1": "fraction [0,1]",
+    "recall@10": "fraction [0,1]",
+    "top1": "fraction [0,1]"
+  },
+  "warnings": []
+}

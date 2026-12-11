@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "schema_version": "contact_prh.literature_scale.v1",
+  "study": "contact-prh",
+  "analysis": "literature-scale",
+  "generated_utc": "2026-12-10T18:28:00Z",
+  "purpose": "Primary-source axis-by-axis scale and protocol benchmark comparing Sight-Sound-Text (contact_prh) against Tier 1 scale comparators (Original PRH, Unpaired Rosetta) and Tier 2 methods/theory references (Kornblith 2019, prh-proof, Plato's Key), plus dataset redistribution posture.",
+  "scope_guardrail": "Tests frozen cross-modal alignment (not PRH training-scale convergence). Never present small-n repeated fits as parity with Rosetta's sample size n, and never swap n/r_eff for n/d.",
+  "tier1_comparators": [
+    {
+      "id": "our_study",
+      "label": "This Study (Sight · Sound · Text)",
+      "citation": "contact_prh (frozen v1 cohorts + EPIC-10k P8-A + Causal SNR P8-B)",
+      "modalities": [
+        "audio",
+        "video",
+        "text"
+      ],
+      "unique_encoders": 10,
+      "encoder_breakdown": "7 on 4 core cohorts (EAT-base, SSLAM, EAT-Large, DashengTokenizer [Audio-LLM], CLAP [Audio-Lang], V-JEPA 2.1, Qwen3-8B) + 3 on EPIC-10k (Dasheng-1.2B, OpenBEATs [EPIC-pretrained ref], DINOv3-7B)",
+      "distinct_pairs": 14,
+      "pair_breakdown": "14 unique encoder pairs across the study (11 on 4 core cohorts + 5 on EPIC-10k = 16 pair-track slots, with clap->vjepa and dasheng_tokenizer->vjepa evaluated on both)",
+      "datasets": [
+        "MUSIC (198)",
+        "Greatest Hits (200)",
+        "Ego4DSounds (200)",
+        "EPIC-KITCHENS-400 (400)",
+        "EPIC-SOUNDS-10k (10,000)"
+      ],
+      "n_eval_geometry": "40–83 (core 4 cohorts); 2,075 (EPIC-10k test; Kornblith scale sweep 40→2,075)",
+      "effective_n_clusters": "23 GH test recs; 37 EPIC-400 test recs (7/7 shared participants); 99 EPIC-10k test videos (25/25 shared participants); 40 MUSIC / 50 Ego4D unique videos",
+      "unpaired_n_view_over_min_d": "0.09–0.21× (768-d core cells; up to 0.31× w/ 512-d CLAP on EPIC-400, n_view=68–158); 5.16–7.74× AV / 0.97× DINOv3→Qwen3 VT at n_view=3,962 (EPIC-10k)",
+      "unpaired_n_view_over_r_eff": "225.7–270.0 at n_view=3,962 (reported separately; NOT substituted for n/d)",
+      "anchor_sizes": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        20,
+        50,
+        100
+      ],
+      "text_granularity": "11–25 discrete class labels (MUSIC, GH) & short action narrations (Ego4D, EPIC)",
+      "layer_choice": "Final pooled layer only (no layer-pair max selection)",
+      "metrics": [
+        "Unbiased Linear CKA (Song)",
+        "Unbiased RBF CKA (0.4, 0.8)",
+        "Mutual k-NN (k=10)",
+        "CKNNA (k=10, unbiased)",
+        "FOSCTTM",
+        "R@1/5/10",
+        "within_recording / other_participant FOSCTTM",
+        "dJ = J(W_gw) - J(W_paired)"
+      ]
+    },
+    {
+      "id": "original_prh",
+      "label": "Original PRH (Huh et al., ICML 2024)",
+      "citation": "Huh, Cheung, Wang & Isola, ICML 2024, arXiv:2405.07987; github.com/minyoungg/platonic-rep",
+      "modalities": [
+        "vision",
+        "language"
+      ],
+      "unique_encoders": 98,
+      "encoder_breakdown": "78 vision models (17 ViTs IN21k/MAE/DINOv2/CLIP + 1 rand RN50 + 11 RN50 + 49 RN18) & 20 LLMs (12 val: BLOOMZ/OpenLLaMA/LLaMA-1 + 8 test: OLMo/Gemma/Mistral/Mixtral/LLaMA-3)",
+      "distinct_pairs": "3,003 vision–vision pairs; 204 val (up to 340) vision–language pairs",
+      "datasets": [
+        "WIT (1,024 cross-modal)",
+        "Places-365 (1,000 vision-vision)",
+        "DCI (caption density)",
+        "VTAB (19 linear-probe tasks)"
+      ],
+      "n_eval_geometry": "1,024 (WIT cross-modal, App. B.2 & measure_alignment.py:144); 1,000 (Places-365 vision–vision, App. B.1)",
+      "effective_n_clusters": "~1,024 roughly i.i.d. web image–caption pairs (no multi-clip recording clustering)",
+      "unpaired_n_view_over_min_d": "N/A (geometry only; no unpaired rotation)",
+      "unpaired_n_view_over_r_eff": "N/A",
+      "anchor_sizes": null,
+      "text_granularity": "Wikipedia image descriptions (WIT, mean ~41.5 words) & dense captions (DCI, up to ~167 words)",
+      "layer_choice": "Max over all (i, j) layer pairs + concatenated features, with 95th-pct outlier clipping (App. B.2 L253; measure_alignment.py:34–71)",
+      "metrics": [
+        "Mutual k-NN (k=10, primary)",
+        "CKA",
+        "CKNNA (k=10)",
+        "Unbiased CKA",
+        "Cycle-KNN",
+        "SVCCA",
+        "Procrustes"
+      ],
+      "primary_source_refs": [
+        "arXiv:2405.07987 App. B.1 (L224–237): 78 vision models, Places-365 n=1,000, k=10",
+        "arXiv:2405.07987 App. B.2 (L243–259): 17 ViTs x 12+8 LLMs, WIT n=1,024, k=10, max over all layer pairs + 95th-pct clip",
+        "minyoungg/platonic-rep/measure_alignment.py:34–71,144–156: compute_score max_{i,j}, --subset wit_1024, --topk 10",
+        "minyoungg/platonic-rep/tasks.py:7–55: 17 ViTs, 12 val LLMs, 8 test LLMs"
+      ]
+    },
+    {
+      "id": "unpaired_rosetta",
+      "label": "Unpaired Rosetta (Schnaus et al., 2026)",
+      "citation": "Schnaus, Isola et al., arXiv:2610.09411v3; github.com/dominik-schnaus/unpaired-rosetta",
+      "modalities": [
+        "vision",
+        "language",
+        "omics",
+        "fMRI",
+        "astronomy",
+        "chemistry",
+        "materials",
+        "medicine",
+        "MEG",
+        "speech (same-encoder CycleGAN)"
+      ],
+      "unique_encoders": "10 core VL (7 vision + 3 language) + 5 NQ + 8 NSD fMRI + 22 cross-science encoders",
+      "encoder_breakdown": "7 vision (iBOT-B/Swin-T, DINOv2-B/G, Franca-G CLS/mean, DINOv3-7B) x 3 language (MPNet, Qwen3-Emb-8B, Qwen3-8B gen-pool) = 21 VL pairs x 4 corpora (84 runs) + 10 NQ + 56 fMRI + 11 science + 5 CycleGAN",
+      "distinct_pairs": "21 VL pairs (84 corpus-pair runs) + 10 NQ + 56 fMRI + 11 science + 5 CycleGAN",
+      "datasets": [
+        "MS COCO 2014 (82,783 train / 40,504 val)",
+        "SPC (19,561)",
+        "DOCCI (14,847)",
+        "DCI (7,805)",
+        "NQ (5.33M; 250k/view)",
+        "PBMC (2,407)",
+        "NSD fMRI (8 subj)",
+        "11 science domains"
+      ],
+      "n_eval_geometry": "Up to 10,000 paired samples (experiments/shared_geometry.py:40, App. X_setup.tex L54–55); full corpus if <10k (123–168 on 3 small chance pairs)",
+      "effective_n_clusters": "40,504 COCO val images / 8,192 NQ passages (roughly i.i.d.); 8 fMRI subjects; 123–168 patients/words on medical/MEG chance pairs",
+      "unpaired_n_view_over_min_d": "COCO/NQ/bio success: 10.1–53.9× (COCO n_view=41,391), 325× (NQ 250k), 20–580× (PBMC/fMRI/MP-20/scRNA/HEST). Smaller VL corpora (App. Figs. 9–12, MPNet/Qwen3-Emb): SPC 2.39–12.7× (n_view=9,780, FOSCTTM 0.01–0.14 on 6/7 models), DOCCI 1.81–9.67× (n_view=7,423, FOSCTTM 0.15–0.37), DCI 0.95–5.08× (n_view=3,902, FOSCTTM 0.11–0.22 on 768-d DINOv2-B/Swin-T vs 0.48 chance on 4096-d DINOv3↔Qwen3-Emb at 0.95×). 3 small medical/MEG pairs at 0.08–0.24× (n_view=61–84) hit chance.",
+      "unpaired_n_view_over_r_eff": "Not reported in Rosetta",
+      "anchor_sizes": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        20,
+        50,
+        100,
+        200,
+        500,
+        1000
+      ],
+      "text_granularity": "Multi-caption MS COCO (5–7 captions/image), SPC (53.8 words), DOCCI (140.8 words), DCI (167.0 words)",
+      "layer_choice": "Final pooled representation only (vision: mean of CLS+reg+patch; text: sentence emb or Qwen3-8B generative token pooling; no layer search)",
+      "metrics": [
+        "FOSCTTM (primary)",
+        "Unbiased Linear CKA",
+        "Mutual k-NN (k=10)",
+        "TSI",
+        "QSI",
+        "Zero-shot accuracy (CIFAR-10/100, IN-100)",
+        "LTA"
+      ],
+      "primary_source_refs": [
+        "unpaired-rosetta/experiments/shared_geometry.py:40,64: num_samples=10_000",
+        "arXiv:2610.09411v3 App. X_setup.tex L10–19: C=30, S=30, b=10^4, R=100, 5 seeds",
+        "arXiv:2610.09411v3 App. X_setup.tex L54–61: 10,000 paired val samples for geometry; 123/149/168 small chance pairs",
+        "arXiv:2610.09411v3 App. X_setup.tex L64–92: 7 vision x 3 language, COCO 82,783 / SPC 19,561 / DCI 7,805 / DOCCI 14,847, COCO val 40,504, anchors 0..1000",
+        "arXiv:2610.09411v3 App. X_results.tex L20–47 & EXTERNALTIKZ/unpaired-panel_{StanfordParagraphCaptioning,DenselyCaptionedImages,DOCCIDataset}.pdf: SPC 0.01–0.14 (6/7 models), DOCCI 0.15–0.37, DCI 0.11–0.22 on 768-d vs 0.48 on DINOv3↔Qwen3-Emb (0.95×)",
+        "arXiv:2610.09411v3 App. X_setup.tex L146–168 & other_domains_setup.tex: NQ 250k/view, PBMC 2,407, NSD fMRI 56 pairs, 11 science domains"
+      ]
+    }
+  ],
+  "axis_comparison_matrix": [
+    {
+      "axis_id": "models_and_pairs",
+      "axis_label": "Models & Pairs",
+      "our_study": "10 encoders (7 core + 3 EPIC-10k), 14 unique pairs (16 pair-track slots)",
+      "original_prh": "78 vision + 20 LLMs (3,003 VV; 204–340 VL pairs)",
+      "unpaired_rosetta": "21 VL pairs x 4 corpora (84 runs) + 10 NQ + 56 fMRI + 11 science",
+      "verdict_chip": "Smaller model grid",
+      "verdict_tone": "caution",
+      "honest_note": "Huh et al. and Rosetta sweep far more model pairs; repeated small-n fits are not equivalent to a broad model-scale convergence sweep."
+    },
+    {
+      "axis_id": "n_per_measurement",
+      "axis_label": "Eval n per Measurement",
+      "our_study": "40–83 (core 4 cohorts); 2,075 (EPIC-10k)",
+      "original_prh": "1,024 (WIT VL); 1,000 (Places-365 VV)",
+      "unpaired_rosetta": "10,000 geometry (shared_geometry.py); 40,504 COCO val",
+      "verdict_chip": "Core 12–25× below PRH & 120–250× below Rosetta; EPIC-10k 2× PRH, 5× below Rosetta",
+      "verdict_tone": "caution",
+      "honest_note": "Absolute alignment scores (especially mKNN/CKNNA at fixed k=10 and biased CKA) are NOT directly comparable across different n."
+    },
+    {
+      "axis_id": "effective_n_clusters",
+      "axis_label": "Effective n (Clusters)",
+      "our_study": "23 GH recs; 37/99 EPIC test vids (7/25 shared participants)",
+      "original_prh": "~1,024 roughly i.i.d. web image–caption pairs",
+      "unpaired_rosetta": "40,504 COCO / 8,192 NQ (roughly i.i.d.); 123–168 small medical pairs",
+      "verdict_chip": "Clustered video & participant structure",
+      "verdict_tone": "caution",
+      "honest_note": "Multi-clip videos and recurring kitchens shrink effective sample size below raw clip count; all CIs use recording- or participant-clustered resampling."
+    },
+    {
+      "axis_id": "unpaired_n_over_d",
+      "axis_label": "Unpaired Pool n_view / min(d)",
+      "our_study": "0.09–0.21× (768-d core; up to 0.31× w/ 512-d CLAP); 5.16–7.74× AV / 0.97× VT (EPIC-10k, n_view=3,962) [n/r_eff=226–270 separately]",
+      "original_prh": "N/A (no unpaired rotation)",
+      "unpaired_rosetta": "COCO/NQ 10.1–325×; SPC 2.39–12.7× (0.01–0.14), DOCCI 1.81–9.67× (0.15–0.37), DCI 0.95–5.08× (0.11–0.22 on 768-d; 0.48 on 4096-d at 0.95×); 3 chance pairs at 0.08–0.24×",
+      "verdict_chip": "Overlaps Rosetta DCI/DOCCI/SPC; below COCO/NQ",
+      "verdict_tone": "caution",
+      "honest_note": "EPIC-10k AV (5.16–7.74× at n_view=3,962) overlaps Rosetta's DCI/DOCCI/SPC range where 768-d VL pairs already beat chance (0.11–0.22 on DCI, 0.01–0.14 on SPC), yet our AV runs stay near chance (0.47–0.49). Our 4096-d VT control (0.97×) matches Rosetta DCI DINOv3↔Qwen3-Emb (0.95×), which also lands at chance (0.48) until DOCCI/SPC (1.8–2.4×). Still below COCO/NQ (10.1–325×)."
+    },
+    {
+      "axis_id": "text_granularity",
+      "axis_label": "Text Granularity",
+      "our_study": "11–25 discrete class labels (MUSIC/GH) & short clip narrations (Ego4D/EPIC)",
+      "original_prh": "Wikipedia descriptions (WIT ~41.5w) & dense captions (DCI ~167w)",
+      "unpaired_rosetta": "Multi-caption COCO (5–7/img), SPC (~54w), DOCCI (~141w), DCI (~167w)",
+      "verdict_chip": "Much coarser text than dense captions",
+      "verdict_tone": "caution",
+      "honest_note": "Discrete class strings induce tie ceilings and low text rank (r_eff=7–12); short narrations carry lower mutual information with raw audio than dense image captions."
+    },
+    {
+      "axis_id": "layer_choice",
+      "axis_label": "Layer Selection",
+      "our_study": "Final pooled layer only (0 layer search)",
+      "original_prh": "Max over all (i, j) layer pairs + concat + 95th-pct clip",
+      "unpaired_rosetta": "Final pooled layer only (0 layer search)",
+      "verdict_chip": "Not directly comparable",
+      "verdict_tone": "neutral",
+      "honest_note": "Matches Rosetta's final-layer readout; Original PRH maximizes over all (i, j) layer pairs, so raw alignment magnitudes are not directly comparable across protocols."
+    },
+    {
+      "axis_id": "protocol_and_causal_extensions",
+      "axis_label": "Protocol & Causal Depth",
+      "our_study": "3 modalities (Sight·Sound·Text) on in-the-wild video; within-rec & other-participant controls; causal raw-WAV SNR + phase-rand + Arm 2 DiD; 50× n_view identifiability sweep; native Rosetta + platonic-rep CKNNA",
+      "original_prh": "Vision–vision & vision–language geometry; caption-density sweep (DCI)",
+      "unpaired_rosetta": "Unpaired/few-pair GeoWarP across 14 domains + cross-dataset + T2I; no causal raw-signal noise or recording-ID controls",
+      "verdict_chip": "Extends to 3-modal video, recording controls & causal SNR",
+      "verdict_tone": "strength",
+      "honest_note": "Rather than competing on model-grid breadth, this study isolates recording-identity traps, finite-sample vs. asymptotic unpaired identifiability, and causal acoustic SNR decay."
+    }
+  ],
+  "tier2_methods_references": [
+    {
+      "id": "kornblith_2019",
+      "label": "Kornblith et al. (ICML 2019)",
+      "not_scale_competitor": true,
+      "role": "CKA theory, invariance & spectral weighting reference",
+      "citation": "Kornblith, Norouzi, Lee & Hinton, ICML 2019, arXiv:1905.00414v4",
+      "scope": "Unimodal CNNs on CIFAR-10/100 (n=10,000 test / 50,000 train) and WMT18 Transformer encoders (n=75,804 tokens, d=512). Proves Theorem 1 (invertible-linear collapse for p >= n), Eq. 12 spectral weighting, App. D.2 nuclear-norm Procrustes link, and Table 2 Transformer Linear (73.6%) vs RBF(0.4) (98.1%) gap. Uses biased HSIC (Eq. 3), which we measured inflating a d=768 Gaussian null to 0.953 at n=40 vs Song et al. unbiased HSIC (+0.010).",
+      "primary_source_refs": [
+        "arXiv:1905.00414v4 Sec. 2.1 Thm. 1 & App. A (L130–133, 483–509): invertible-linear invariance collapse when p >= n",
+        "arXiv:1905.00414v4 Sec. 3 Eq. 3 (L200–205): empirical biased HSIC & Song et al. (2007) citation",
+        "arXiv:1905.00414v4 Sec. 5 Eq. 12 (L330–334) & App. D.2 Eq. 29–31 (L672–695): eigenvalue weighting & Procrustes nuclear-norm link",
+        "arXiv:1905.00414v4 Sec. 6.1–6.4 & App. F.1 Table 2 (L803–827): CIFAR-10/100 (n=10k/50k), WMT18 (n=75,804 tokens), Residual Linear 73.6% vs RBF(0.4) 98.1%"
+      ]
+    },
+    {
+      "id": "prh_proof",
+      "label": "Balestriero & LeCun (prh-proof, 2026)",
+      "not_scale_competitor": true,
+      "role": "Population JEPA theory & whitening/subsampling reference",
+      "citation": "Balestriero & LeCun, GALILAI, github.com/galilai-group/prh-proof",
+      "scope": "Population-level JEPA equivalence up to orthogonal rotation under isotropy (Prop. 1), Davis–Kahan kernel-mismatch bound (Thm. 2), good-view vs bad-view nuisance leakage (Thm. 3–4), and our reading of Prop. 3 that near-isotropic embeddings barely constrain unpaired GW. Empirical checks on vision–text (Flickr30k 15k/view, COCO 41k/view, WIT-1024, MSR-VTT) with shrinkage whitening (shrink=0.1) and finite-population no-replacement subsampling SE.",
+      "primary_source_refs": [
+        "galilai-group/prh-proof prh/theory.py:44–92,152–260: Prop. 1 (spectral_solution/whiten), Thm. 2 (davis_kahan_bound), Thm. 3–4 (nuisance_bound/coverage_bound)",
+        "galilai-group/prh-proof prh/align.py:4,25–30,88–90: shrink=0.1 whitener & Prop. 3 comment on Rotation.unpaired staying at chance under near-isotropy",
+        "galilai-group/prh-proof prh/metrics.py:314–367 & prh/pairfree.py:159–229: subsample_interval finite-pop SE, Flickr30k/COCO/WIT/MSR-VTT evaluations"
+      ]
+    },
+    {
+      "id": "platos_key",
+      "label": "Plato's Key (Hazy Research, Nov 2026)",
+      "not_scale_competitor": true,
+      "role": "Paired Procrustes diagnostics (chaining & low-rank PCA) reference",
+      "citation": "Cheng et al., Hazy Research, Nov 25, 2026, hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "scope": "12 base LLMs (1.5B–27B, d=1536–5120) on <5,000 paired factual keys (n/d ~ 1–3). Paired orthogonal Procrustes + Frobenius scale for causal activation swaps (41% median transfer vs 55% self-swap; 99% A→B→C chaining retention; 74%/87% transfer in top 256/512 PCs; mKNN fails layer selection at 4.5%). Unimodal text–text only; no frozen cross-modal encoders.",
+      "primary_source_refs": [
+        "hazyresearch.stanford.edu/blog/2026-11-25-platos-key (Nov 25, 2026): 12 base LLMs (1.5B–27B), <5,000 paired keys, Procrustes + Frobenius scale map",
+        "hazyresearch.stanford.edu/blog/2026-11-25-platos-key Fig. 2b & Chaining/PCA sections: 41% vs 55% self-swap, 4.5% mKNN layer selection, 99% chaining, 74%/87% top-256/512 PCA, unpaired WP median 87% of paired (worse on 16/20 pairs)"
+      ]
+    }
+  ],
+  "dataset_redistribution_posture": [
+    {
+      "dataset_id": "ego4dsounds",
+      "label": "Ego4D / Ego4DSounds",
+      "license_type": "Custom Controlled Research License Agreement (ego4d-data.org)",
+      "raw_media_public_redistribution": "PROHIBITED",
+      "raw_text_caution": "Restrict raw Ego4D video/audio clips outside authorized license holders; note Ego4D clip narrations remain in 5 unmodified study JSONs (media-free exports include restricted_text_notice).",
+      "public_safe_action": "Omit all Ego4D .mp4/.wav media files in media-free export (mark excluded in share-manifest.json so Q6 shows 'Not included in share build')."
+    },
+    {
+      "dataset_id": "epic-kitchens",
+      "label": "EPIC-KITCHENS-100 / EPIC-SOUNDS",
+      "license_type": "CC BY-NC 4.0 (Creative Commons Attribution-NonCommercial 4.0 International)",
+      "raw_media_public_redistribution": "NON-COMMERCIAL WITH ATTRIBUTION",
+      "raw_text_caution": "Permits non-commercial sharing with attribution under CC BY-NC 4.0; commercial use prohibited without separate University of Bristol license. Exclude raw media in media-free bundles to keep shares lightweight and non-commercial compliant.",
+      "public_safe_action": "Include attribution; omit raw .mp4/.wav media in media-free export (retain only in access-gated academic preview)."
+    },
+    {
+      "dataset_id": "greatest-hits",
+      "label": "Greatest Hits (Owens et al., CVPR 2016)",
+      "license_type": "Academic research release (MIT CSAIL / Owens project page; no explicit permissive OSI/CC redistribution license)",
+      "raw_media_public_redistribution": "RESTRICTED / UNSPECIFIED (RESEARCH ONLY)",
+      "raw_text_caution": "Released for non-commercial academic research without an explicit third-party re-hosting license; keep raw clips inside access-gated preview.",
+      "public_safe_action": "Omit raw .mp4/.wav media in media-free export; keep aggregated metrics and clip IDs."
+    },
+    {
+      "dataset_id": "music",
+      "label": "MUSIC (Zhao et al., ECCV 2018)",
+      "license_type": "YouTube Video ID list & annotations (MIT); underlying media owned by YouTube uploaders/rights holders",
+      "raw_media_public_redistribution": "PROHIBITED (THIRD-PARTY YOUTUBE COPYRIGHT)",
+      "raw_text_caution": "Official MUSIC repo distributes YouTube IDs only, never raw video/audio, because copyright remains with original uploaders.",
+      "public_safe_action": "Omit all MUSIC .mp4/.wav media in media-free export; distribute only clip IDs and aggregated statistics."
+    }
+  ]
+}

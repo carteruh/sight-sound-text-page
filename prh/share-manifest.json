@@ -1,0 +1,3267 @@
+{
+  "schema": 1,
+  "study": "contact-prh",
+  "analysis": "share-manifest",
+  "mode": "public-safe",
+  "analytic_only": true,
+  "generated_utc": "2026-12-11T22:52:46.532925+00:00",
+  "source_commit": "668c37168657ff93c6ba6fdf5cbb040919358549",
+  "source_short_commit": "668c371",
+  "git_dirty": false,
+  "jsons_unmodified": false,
+  "ego4d_text_redacted": true,
+  "epic_text_redacted": true,
+  "robots_noindex_injected": true,
+  "share_manifest_meta_injected": true,
+  "media_included": false,
+  "media_included_count": 0,
+  "media_excluded_count": 472,
+  "excluded_media_datasets": [
+    "ego4dsounds",
+    "epic-kitchens",
+    "greatest-hits",
+    "music"
+  ],
+  "excluded_media": [
+    {
+      "path": "prh/media/EK-SOUND-P01_01_102.mp4",
+      "filename": "EK-SOUND-P01_01_102.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_01_102.wav",
+      "filename": "EK-SOUND-P01_01_102.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_01_108.mp4",
+      "filename": "EK-SOUND-P01_01_108.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_01_108.wav",
+      "filename": "EK-SOUND-P01_01_108.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_01_186.mp4",
+      "filename": "EK-SOUND-P01_01_186.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_01_186.wav",
+      "filename": "EK-SOUND-P01_01_186.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_06_24.mp4",
+      "filename": "EK-SOUND-P01_06_24.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_06_24.wav",
+      "filename": "EK-SOUND-P01_06_24.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_06_94.mp4",
+      "filename": "EK-SOUND-P01_06_94.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_06_94.wav",
+      "filename": "EK-SOUND-P01_06_94.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_07_22.mp4",
+      "filename": "EK-SOUND-P01_07_22.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_07_22.wav",
+      "filename": "EK-SOUND-P01_07_22.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_07_33.mp4",
+      "filename": "EK-SOUND-P01_07_33.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_07_33.wav",
+      "filename": "EK-SOUND-P01_07_33.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_19_0.mp4",
+      "filename": "EK-SOUND-P01_19_0.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P01_19_0.wav",
+      "filename": "EK-SOUND-P01_19_0.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_03_199.mp4",
+      "filename": "EK-SOUND-P02_03_199.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_03_199.wav",
+      "filename": "EK-SOUND-P02_03_199.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_03_91.mp4",
+      "filename": "EK-SOUND-P02_03_91.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_03_91.wav",
+      "filename": "EK-SOUND-P02_03_91.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_03_98.mp4",
+      "filename": "EK-SOUND-P02_03_98.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_03_98.wav",
+      "filename": "EK-SOUND-P02_03_98.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_05_0.mp4",
+      "filename": "EK-SOUND-P02_05_0.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_05_0.wav",
+      "filename": "EK-SOUND-P02_05_0.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_06_130.mp4",
+      "filename": "EK-SOUND-P02_06_130.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_06_130.wav",
+      "filename": "EK-SOUND-P02_06_130.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_06_2.mp4",
+      "filename": "EK-SOUND-P02_06_2.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_06_2.wav",
+      "filename": "EK-SOUND-P02_06_2.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_06_254.mp4",
+      "filename": "EK-SOUND-P02_06_254.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_06_254.wav",
+      "filename": "EK-SOUND-P02_06_254.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_06_28.mp4",
+      "filename": "EK-SOUND-P02_06_28.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_06_28.wav",
+      "filename": "EK-SOUND-P02_06_28.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_101_1.mp4",
+      "filename": "EK-SOUND-P02_101_1.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_101_1.wav",
+      "filename": "EK-SOUND-P02_101_1.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_101_3.mp4",
+      "filename": "EK-SOUND-P02_101_3.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_101_3.wav",
+      "filename": "EK-SOUND-P02_101_3.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_101_53.mp4",
+      "filename": "EK-SOUND-P02_101_53.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_101_53.wav",
+      "filename": "EK-SOUND-P02_101_53.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_102_33.mp4",
+      "filename": "EK-SOUND-P02_102_33.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_102_33.wav",
+      "filename": "EK-SOUND-P02_102_33.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_102_6.mp4",
+      "filename": "EK-SOUND-P02_102_6.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_102_6.wav",
+      "filename": "EK-SOUND-P02_102_6.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_104_18.mp4",
+      "filename": "EK-SOUND-P02_104_18.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_104_18.wav",
+      "filename": "EK-SOUND-P02_104_18.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_104_37.mp4",
+      "filename": "EK-SOUND-P02_104_37.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_104_37.wav",
+      "filename": "EK-SOUND-P02_104_37.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_105_1.mp4",
+      "filename": "EK-SOUND-P02_105_1.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_105_1.wav",
+      "filename": "EK-SOUND-P02_105_1.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_105_28.mp4",
+      "filename": "EK-SOUND-P02_105_28.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_105_28.wav",
+      "filename": "EK-SOUND-P02_105_28.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_109_67.mp4",
+      "filename": "EK-SOUND-P02_109_67.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_109_67.wav",
+      "filename": "EK-SOUND-P02_109_67.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_109_8.mp4",
+      "filename": "EK-SOUND-P02_109_8.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_109_8.wav",
+      "filename": "EK-SOUND-P02_109_8.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_122_218.mp4",
+      "filename": "EK-SOUND-P02_122_218.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_122_218.wav",
+      "filename": "EK-SOUND-P02_122_218.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_122_240.mp4",
+      "filename": "EK-SOUND-P02_122_240.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P02_122_240.wav",
+      "filename": "EK-SOUND-P02_122_240.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_05_3.mp4",
+      "filename": "EK-SOUND-P03_05_3.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_05_3.wav",
+      "filename": "EK-SOUND-P03_05_3.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_05_35.mp4",
+      "filename": "EK-SOUND-P03_05_35.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_05_35.wav",
+      "filename": "EK-SOUND-P03_05_35.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_06_1.mp4",
+      "filename": "EK-SOUND-P03_06_1.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_06_1.wav",
+      "filename": "EK-SOUND-P03_06_1.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_06_7.mp4",
+      "filename": "EK-SOUND-P03_06_7.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_06_7.wav",
+      "filename": "EK-SOUND-P03_06_7.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_109_224.mp4",
+      "filename": "EK-SOUND-P03_109_224.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_109_224.wav",
+      "filename": "EK-SOUND-P03_109_224.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_109_29.mp4",
+      "filename": "EK-SOUND-P03_109_29.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_109_29.wav",
+      "filename": "EK-SOUND-P03_109_29.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_109_34.mp4",
+      "filename": "EK-SOUND-P03_109_34.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_109_34.wav",
+      "filename": "EK-SOUND-P03_109_34.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_109_94.mp4",
+      "filename": "EK-SOUND-P03_109_94.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_109_94.wav",
+      "filename": "EK-SOUND-P03_109_94.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_115_7.mp4",
+      "filename": "EK-SOUND-P03_115_7.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_115_7.wav",
+      "filename": "EK-SOUND-P03_115_7.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_116_10.mp4",
+      "filename": "EK-SOUND-P03_116_10.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_116_10.wav",
+      "filename": "EK-SOUND-P03_116_10.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_116_7.mp4",
+      "filename": "EK-SOUND-P03_116_7.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_116_7.wav",
+      "filename": "EK-SOUND-P03_116_7.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_14_11.mp4",
+      "filename": "EK-SOUND-P03_14_11.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_14_11.wav",
+      "filename": "EK-SOUND-P03_14_11.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_14_36.mp4",
+      "filename": "EK-SOUND-P03_14_36.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_14_36.wav",
+      "filename": "EK-SOUND-P03_14_36.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_28_1.mp4",
+      "filename": "EK-SOUND-P03_28_1.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_28_1.wav",
+      "filename": "EK-SOUND-P03_28_1.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_28_14.mp4",
+      "filename": "EK-SOUND-P03_28_14.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P03_28_14.wav",
+      "filename": "EK-SOUND-P03_28_14.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_01_17.mp4",
+      "filename": "EK-SOUND-P04_01_17.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_01_17.wav",
+      "filename": "EK-SOUND-P04_01_17.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_01_9.mp4",
+      "filename": "EK-SOUND-P04_01_9.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_01_9.wav",
+      "filename": "EK-SOUND-P04_01_9.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_02_5.mp4",
+      "filename": "EK-SOUND-P04_02_5.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_02_5.wav",
+      "filename": "EK-SOUND-P04_02_5.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_02_93.mp4",
+      "filename": "EK-SOUND-P04_02_93.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_02_93.wav",
+      "filename": "EK-SOUND-P04_02_93.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_104_28.mp4",
+      "filename": "EK-SOUND-P04_104_28.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_104_28.wav",
+      "filename": "EK-SOUND-P04_104_28.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_104_50.mp4",
+      "filename": "EK-SOUND-P04_104_50.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_104_50.wav",
+      "filename": "EK-SOUND-P04_104_50.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_104_82.mp4",
+      "filename": "EK-SOUND-P04_104_82.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_104_82.wav",
+      "filename": "EK-SOUND-P04_104_82.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_106_0.mp4",
+      "filename": "EK-SOUND-P04_106_0.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_106_0.wav",
+      "filename": "EK-SOUND-P04_106_0.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_106_1.mp4",
+      "filename": "EK-SOUND-P04_106_1.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_106_1.wav",
+      "filename": "EK-SOUND-P04_106_1.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_106_45.mp4",
+      "filename": "EK-SOUND-P04_106_45.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_106_45.wav",
+      "filename": "EK-SOUND-P04_106_45.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_106_54.mp4",
+      "filename": "EK-SOUND-P04_106_54.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_106_54.wav",
+      "filename": "EK-SOUND-P04_106_54.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_107_157.mp4",
+      "filename": "EK-SOUND-P04_107_157.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_107_157.wav",
+      "filename": "EK-SOUND-P04_107_157.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_107_177.mp4",
+      "filename": "EK-SOUND-P04_107_177.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_107_177.wav",
+      "filename": "EK-SOUND-P04_107_177.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_107_41.mp4",
+      "filename": "EK-SOUND-P04_107_41.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_107_41.wav",
+      "filename": "EK-SOUND-P04_107_41.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_107_85.mp4",
+      "filename": "EK-SOUND-P04_107_85.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_107_85.wav",
+      "filename": "EK-SOUND-P04_107_85.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_22_13.mp4",
+      "filename": "EK-SOUND-P04_22_13.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_22_13.wav",
+      "filename": "EK-SOUND-P04_22_13.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_22_17.mp4",
+      "filename": "EK-SOUND-P04_22_17.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P04_22_17.wav",
+      "filename": "EK-SOUND-P04_22_17.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_03_30.mp4",
+      "filename": "EK-SOUND-P07_03_30.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_03_30.wav",
+      "filename": "EK-SOUND-P07_03_30.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_03_33.mp4",
+      "filename": "EK-SOUND-P07_03_33.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_03_33.wav",
+      "filename": "EK-SOUND-P07_03_33.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_04_100.mp4",
+      "filename": "EK-SOUND-P07_04_100.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_04_100.wav",
+      "filename": "EK-SOUND-P07_04_100.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_04_84.mp4",
+      "filename": "EK-SOUND-P07_04_84.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_04_84.wav",
+      "filename": "EK-SOUND-P07_04_84.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_102_2.mp4",
+      "filename": "EK-SOUND-P07_102_2.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_102_2.wav",
+      "filename": "EK-SOUND-P07_102_2.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_102_21.mp4",
+      "filename": "EK-SOUND-P07_102_21.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_102_21.wav",
+      "filename": "EK-SOUND-P07_102_21.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_10_292.mp4",
+      "filename": "EK-SOUND-P07_10_292.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_10_292.wav",
+      "filename": "EK-SOUND-P07_10_292.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_10_5.mp4",
+      "filename": "EK-SOUND-P07_10_5.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_10_5.wav",
+      "filename": "EK-SOUND-P07_10_5.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_114_4.mp4",
+      "filename": "EK-SOUND-P07_114_4.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_114_4.wav",
+      "filename": "EK-SOUND-P07_114_4.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_114_7.mp4",
+      "filename": "EK-SOUND-P07_114_7.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P07_114_7.wav",
+      "filename": "EK-SOUND-P07_114_7.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_02_21.mp4",
+      "filename": "EK-SOUND-P08_02_21.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_02_21.wav",
+      "filename": "EK-SOUND-P08_02_21.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_02_5.mp4",
+      "filename": "EK-SOUND-P08_02_5.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_02_5.wav",
+      "filename": "EK-SOUND-P08_02_5.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_07_5.mp4",
+      "filename": "EK-SOUND-P08_07_5.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_07_5.wav",
+      "filename": "EK-SOUND-P08_07_5.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_11_21.mp4",
+      "filename": "EK-SOUND-P08_11_21.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_11_21.wav",
+      "filename": "EK-SOUND-P08_11_21.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_11_55.mp4",
+      "filename": "EK-SOUND-P08_11_55.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_11_55.wav",
+      "filename": "EK-SOUND-P08_11_55.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_11_62.mp4",
+      "filename": "EK-SOUND-P08_11_62.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_11_62.wav",
+      "filename": "EK-SOUND-P08_11_62.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_11_8.mp4",
+      "filename": "EK-SOUND-P08_11_8.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_11_8.wav",
+      "filename": "EK-SOUND-P08_11_8.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_19_12.mp4",
+      "filename": "EK-SOUND-P08_19_12.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_19_12.wav",
+      "filename": "EK-SOUND-P08_19_12.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_28_1.mp4",
+      "filename": "EK-SOUND-P08_28_1.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_28_1.wav",
+      "filename": "EK-SOUND-P08_28_1.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_28_6.mp4",
+      "filename": "EK-SOUND-P08_28_6.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P08_28_6.wav",
+      "filename": "EK-SOUND-P08_28_6.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P09_04_0.mp4",
+      "filename": "EK-SOUND-P09_04_0.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P09_04_0.wav",
+      "filename": "EK-SOUND-P09_04_0.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P09_04_4.mp4",
+      "filename": "EK-SOUND-P09_04_4.mp4",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/EK-SOUND-P09_04_4.wav",
+      "filename": "EK-SOUND-P09_04_4.wav",
+      "dataset": "epic-kitchens",
+      "reason": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)"
+    },
+    {
+      "path": "prh/media/MUSIC--3V-vUMkHqk.mp4",
+      "filename": "MUSIC--3V-vUMkHqk.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC--3V-vUMkHqk.wav",
+      "filename": "MUSIC--3V-vUMkHqk.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC--L5Bo-mWKCI.mp4",
+      "filename": "MUSIC--L5Bo-mWKCI.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC--L5Bo-mWKCI.wav",
+      "filename": "MUSIC--L5Bo-mWKCI.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-0IRJ75zgcAY.mp4",
+      "filename": "MUSIC-0IRJ75zgcAY.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-0IRJ75zgcAY.wav",
+      "filename": "MUSIC-0IRJ75zgcAY.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-2lJh-6TYdX8.mp4",
+      "filename": "MUSIC-2lJh-6TYdX8.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-2lJh-6TYdX8.wav",
+      "filename": "MUSIC-2lJh-6TYdX8.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-5UZF3bGoZpM.mp4",
+      "filename": "MUSIC-5UZF3bGoZpM.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-5UZF3bGoZpM.wav",
+      "filename": "MUSIC-5UZF3bGoZpM.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-7Zudy1bw7bw.mp4",
+      "filename": "MUSIC-7Zudy1bw7bw.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-7Zudy1bw7bw.wav",
+      "filename": "MUSIC-7Zudy1bw7bw.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-82pGU0POQSM.mp4",
+      "filename": "MUSIC-82pGU0POQSM.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-82pGU0POQSM.wav",
+      "filename": "MUSIC-82pGU0POQSM.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-8EU0xM-pQOI.mp4",
+      "filename": "MUSIC-8EU0xM-pQOI.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-8EU0xM-pQOI.wav",
+      "filename": "MUSIC-8EU0xM-pQOI.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-8mDNLCo1McQ.mp4",
+      "filename": "MUSIC-8mDNLCo1McQ.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-8mDNLCo1McQ.wav",
+      "filename": "MUSIC-8mDNLCo1McQ.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-8sgzGhxw-tM.mp4",
+      "filename": "MUSIC-8sgzGhxw-tM.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-8sgzGhxw-tM.wav",
+      "filename": "MUSIC-8sgzGhxw-tM.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-9g20WQ0WHn0.mp4",
+      "filename": "MUSIC-9g20WQ0WHn0.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-9g20WQ0WHn0.wav",
+      "filename": "MUSIC-9g20WQ0WHn0.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-AOAE4euXbEc.mp4",
+      "filename": "MUSIC-AOAE4euXbEc.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-AOAE4euXbEc.wav",
+      "filename": "MUSIC-AOAE4euXbEc.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-ASUUqMvTdjg.mp4",
+      "filename": "MUSIC-ASUUqMvTdjg.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-ASUUqMvTdjg.wav",
+      "filename": "MUSIC-ASUUqMvTdjg.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-At63FPRHLAo.mp4",
+      "filename": "MUSIC-At63FPRHLAo.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-At63FPRHLAo.wav",
+      "filename": "MUSIC-At63FPRHLAo.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-BMhnTdy-A0M.mp4",
+      "filename": "MUSIC-BMhnTdy-A0M.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-BMhnTdy-A0M.wav",
+      "filename": "MUSIC-BMhnTdy-A0M.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-CjNKUiFHUC8.mp4",
+      "filename": "MUSIC-CjNKUiFHUC8.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-CjNKUiFHUC8.wav",
+      "filename": "MUSIC-CjNKUiFHUC8.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-Czn6lg--pRw.mp4",
+      "filename": "MUSIC-Czn6lg--pRw.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-Czn6lg--pRw.wav",
+      "filename": "MUSIC-Czn6lg--pRw.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-EtrYq3j7src.mp4",
+      "filename": "MUSIC-EtrYq3j7src.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-EtrYq3j7src.wav",
+      "filename": "MUSIC-EtrYq3j7src.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-KOt3oARDH9I.mp4",
+      "filename": "MUSIC-KOt3oARDH9I.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-KOt3oARDH9I.wav",
+      "filename": "MUSIC-KOt3oARDH9I.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-LKVxvHeb8hs.mp4",
+      "filename": "MUSIC-LKVxvHeb8hs.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-LKVxvHeb8hs.wav",
+      "filename": "MUSIC-LKVxvHeb8hs.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-LUZf782HzNo.mp4",
+      "filename": "MUSIC-LUZf782HzNo.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-LUZf782HzNo.wav",
+      "filename": "MUSIC-LUZf782HzNo.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-L_ErwglZCJM.mp4",
+      "filename": "MUSIC-L_ErwglZCJM.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-L_ErwglZCJM.wav",
+      "filename": "MUSIC-L_ErwglZCJM.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-MUalqwUFrPs.mp4",
+      "filename": "MUSIC-MUalqwUFrPs.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-MUalqwUFrPs.wav",
+      "filename": "MUSIC-MUalqwUFrPs.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-P6mSuuTzYxk.mp4",
+      "filename": "MUSIC-P6mSuuTzYxk.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-P6mSuuTzYxk.wav",
+      "filename": "MUSIC-P6mSuuTzYxk.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-PY3pK0Guf2Y.mp4",
+      "filename": "MUSIC-PY3pK0Guf2Y.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-PY3pK0Guf2Y.wav",
+      "filename": "MUSIC-PY3pK0Guf2Y.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-TSEWnnKagqQ.mp4",
+      "filename": "MUSIC-TSEWnnKagqQ.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-TSEWnnKagqQ.wav",
+      "filename": "MUSIC-TSEWnnKagqQ.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-V9NILCtoTkc.mp4",
+      "filename": "MUSIC-V9NILCtoTkc.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-V9NILCtoTkc.wav",
+      "filename": "MUSIC-V9NILCtoTkc.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-VdFnyZWJAgo.mp4",
+      "filename": "MUSIC-VdFnyZWJAgo.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-VdFnyZWJAgo.wav",
+      "filename": "MUSIC-VdFnyZWJAgo.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-X8rR0SV_BhU.mp4",
+      "filename": "MUSIC-X8rR0SV_BhU.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-X8rR0SV_BhU.wav",
+      "filename": "MUSIC-X8rR0SV_BhU.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-YwDABKyGY_g.mp4",
+      "filename": "MUSIC-YwDABKyGY_g.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-YwDABKyGY_g.wav",
+      "filename": "MUSIC-YwDABKyGY_g.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-Z36VEiqi02Y.mp4",
+      "filename": "MUSIC-Z36VEiqi02Y.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-Z36VEiqi02Y.wav",
+      "filename": "MUSIC-Z36VEiqi02Y.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-aavW-tx8daw.mp4",
+      "filename": "MUSIC-aavW-tx8daw.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-aavW-tx8daw.wav",
+      "filename": "MUSIC-aavW-tx8daw.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-bq5utI8KK_8.mp4",
+      "filename": "MUSIC-bq5utI8KK_8.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-bq5utI8KK_8.wav",
+      "filename": "MUSIC-bq5utI8KK_8.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-eBoCeQtoFtM.mp4",
+      "filename": "MUSIC-eBoCeQtoFtM.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-eBoCeQtoFtM.wav",
+      "filename": "MUSIC-eBoCeQtoFtM.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-hYepU4PQFAo.mp4",
+      "filename": "MUSIC-hYepU4PQFAo.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-hYepU4PQFAo.wav",
+      "filename": "MUSIC-hYepU4PQFAo.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-lDCeAgGUwyc.mp4",
+      "filename": "MUSIC-lDCeAgGUwyc.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-lDCeAgGUwyc.wav",
+      "filename": "MUSIC-lDCeAgGUwyc.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-qMFYRw0uZ_E.mp4",
+      "filename": "MUSIC-qMFYRw0uZ_E.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-qMFYRw0uZ_E.wav",
+      "filename": "MUSIC-qMFYRw0uZ_E.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-qb-ttddKLYo.mp4",
+      "filename": "MUSIC-qb-ttddKLYo.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-qb-ttddKLYo.wav",
+      "filename": "MUSIC-qb-ttddKLYo.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-tAuYNf2hqHU.mp4",
+      "filename": "MUSIC-tAuYNf2hqHU.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-tAuYNf2hqHU.wav",
+      "filename": "MUSIC-tAuYNf2hqHU.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-uPkGEtn5jxE.mp4",
+      "filename": "MUSIC-uPkGEtn5jxE.mp4",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/MUSIC-uPkGEtn5jxE.wav",
+      "filename": "MUSIC-uPkGEtn5jxE.wav",
+      "dataset": "music",
+      "reason": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-000cd456-ff8d-499b-b0c1-4acead128a8b_narration_pass_2_7478.mp4",
+      "filename": "ego4dsounds-test-000cd456-ff8d-499b-b0c1-4acead128a8b_narration_pass_2_7478.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-000cd456-ff8d-499b-b0c1-4acead128a8b_narration_pass_2_7478.wav",
+      "filename": "ego4dsounds-test-000cd456-ff8d-499b-b0c1-4acead128a8b_narration_pass_2_7478.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-04046863-98c0-42a8-90f9-4191013cc252_narration_pass_2_7931.mp4",
+      "filename": "ego4dsounds-test-04046863-98c0-42a8-90f9-4191013cc252_narration_pass_2_7931.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-04046863-98c0-42a8-90f9-4191013cc252_narration_pass_2_7931.wav",
+      "filename": "ego4dsounds-test-04046863-98c0-42a8-90f9-4191013cc252_narration_pass_2_7931.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-0475a0b9-9445-4083-8c6a-42f0171ff3e4_narration_pass_2_5871.mp4",
+      "filename": "ego4dsounds-test-0475a0b9-9445-4083-8c6a-42f0171ff3e4_narration_pass_2_5871.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-0475a0b9-9445-4083-8c6a-42f0171ff3e4_narration_pass_2_5871.wav",
+      "filename": "ego4dsounds-test-0475a0b9-9445-4083-8c6a-42f0171ff3e4_narration_pass_2_5871.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-06df3251-8d22-4ea0-8d0a-0ae4760d771f_narration_pass_2_5068.mp4",
+      "filename": "ego4dsounds-test-06df3251-8d22-4ea0-8d0a-0ae4760d771f_narration_pass_2_5068.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-06df3251-8d22-4ea0-8d0a-0ae4760d771f_narration_pass_2_5068.wav",
+      "filename": "ego4dsounds-test-06df3251-8d22-4ea0-8d0a-0ae4760d771f_narration_pass_2_5068.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-10fe0677-6ee2-4252-b007-e75a3797e807_narration_pass_1_13792.mp4",
+      "filename": "ego4dsounds-test-10fe0677-6ee2-4252-b007-e75a3797e807_narration_pass_1_13792.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-10fe0677-6ee2-4252-b007-e75a3797e807_narration_pass_1_13792.wav",
+      "filename": "ego4dsounds-test-10fe0677-6ee2-4252-b007-e75a3797e807_narration_pass_1_13792.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-115774b6-534d-444f-b7aa-d1b834eb0ee7_narration_pass_1_11324.mp4",
+      "filename": "ego4dsounds-test-115774b6-534d-444f-b7aa-d1b834eb0ee7_narration_pass_1_11324.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-115774b6-534d-444f-b7aa-d1b834eb0ee7_narration_pass_1_11324.wav",
+      "filename": "ego4dsounds-test-115774b6-534d-444f-b7aa-d1b834eb0ee7_narration_pass_1_11324.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-1dcc108c-8bd4-42ad-b2c5-03662be62eda_narration_pass_2_14799.mp4",
+      "filename": "ego4dsounds-test-1dcc108c-8bd4-42ad-b2c5-03662be62eda_narration_pass_2_14799.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-1dcc108c-8bd4-42ad-b2c5-03662be62eda_narration_pass_2_14799.wav",
+      "filename": "ego4dsounds-test-1dcc108c-8bd4-42ad-b2c5-03662be62eda_narration_pass_2_14799.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-1de259f4-6130-4c10-a83c-e2a6b78c9d34_narration_pass_1_11602.mp4",
+      "filename": "ego4dsounds-test-1de259f4-6130-4c10-a83c-e2a6b78c9d34_narration_pass_1_11602.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-1de259f4-6130-4c10-a83c-e2a6b78c9d34_narration_pass_1_11602.wav",
+      "filename": "ego4dsounds-test-1de259f4-6130-4c10-a83c-e2a6b78c9d34_narration_pass_1_11602.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-245cde61-d0a0-49c8-840d-e484b5f71a04_narration_pass_1_16254.mp4",
+      "filename": "ego4dsounds-test-245cde61-d0a0-49c8-840d-e484b5f71a04_narration_pass_1_16254.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-245cde61-d0a0-49c8-840d-e484b5f71a04_narration_pass_1_16254.wav",
+      "filename": "ego4dsounds-test-245cde61-d0a0-49c8-840d-e484b5f71a04_narration_pass_1_16254.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-2e160c88-209f-4bb2-90d4-e7edf5664bce_narration_pass_2_1790.mp4",
+      "filename": "ego4dsounds-test-2e160c88-209f-4bb2-90d4-e7edf5664bce_narration_pass_2_1790.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-2e160c88-209f-4bb2-90d4-e7edf5664bce_narration_pass_2_1790.wav",
+      "filename": "ego4dsounds-test-2e160c88-209f-4bb2-90d4-e7edf5664bce_narration_pass_2_1790.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-363b5839-a7c3-4c2e-b966-9530e38045a1_narration_pass_1_8702.mp4",
+      "filename": "ego4dsounds-test-363b5839-a7c3-4c2e-b966-9530e38045a1_narration_pass_1_8702.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-363b5839-a7c3-4c2e-b966-9530e38045a1_narration_pass_1_8702.wav",
+      "filename": "ego4dsounds-test-363b5839-a7c3-4c2e-b966-9530e38045a1_narration_pass_1_8702.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-3e4ffe07-a54f-42b6-9a0b-b093adad26e8_narration_pass_2_2276.mp4",
+      "filename": "ego4dsounds-test-3e4ffe07-a54f-42b6-9a0b-b093adad26e8_narration_pass_2_2276.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-3e4ffe07-a54f-42b6-9a0b-b093adad26e8_narration_pass_2_2276.wav",
+      "filename": "ego4dsounds-test-3e4ffe07-a54f-42b6-9a0b-b093adad26e8_narration_pass_2_2276.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-413fe086-1745-4573-b75b-e7d26ff72df9_narration_pass_2_11804.mp4",
+      "filename": "ego4dsounds-test-413fe086-1745-4573-b75b-e7d26ff72df9_narration_pass_2_11804.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-413fe086-1745-4573-b75b-e7d26ff72df9_narration_pass_2_11804.wav",
+      "filename": "ego4dsounds-test-413fe086-1745-4573-b75b-e7d26ff72df9_narration_pass_2_11804.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-48243139-a18d-42fc-8fdb-217e6ae137a5_narration_pass_2_7950.mp4",
+      "filename": "ego4dsounds-test-48243139-a18d-42fc-8fdb-217e6ae137a5_narration_pass_2_7950.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-48243139-a18d-42fc-8fdb-217e6ae137a5_narration_pass_2_7950.wav",
+      "filename": "ego4dsounds-test-48243139-a18d-42fc-8fdb-217e6ae137a5_narration_pass_2_7950.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-4f2d8f79-e0c1-4fa1-96fe-1de9653189a2_narration_pass_2_7458.mp4",
+      "filename": "ego4dsounds-test-4f2d8f79-e0c1-4fa1-96fe-1de9653189a2_narration_pass_2_7458.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-4f2d8f79-e0c1-4fa1-96fe-1de9653189a2_narration_pass_2_7458.wav",
+      "filename": "ego4dsounds-test-4f2d8f79-e0c1-4fa1-96fe-1de9653189a2_narration_pass_2_7458.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-5825062f-4827-407c-bbd3-91ca010d25c2_narration_pass_2_4487.mp4",
+      "filename": "ego4dsounds-test-5825062f-4827-407c-bbd3-91ca010d25c2_narration_pass_2_4487.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-5825062f-4827-407c-bbd3-91ca010d25c2_narration_pass_2_4487.wav",
+      "filename": "ego4dsounds-test-5825062f-4827-407c-bbd3-91ca010d25c2_narration_pass_2_4487.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-59764b58-1523-48b3-88d2-9fc07880e597_narration_pass_2_7879.mp4",
+      "filename": "ego4dsounds-test-59764b58-1523-48b3-88d2-9fc07880e597_narration_pass_2_7879.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-59764b58-1523-48b3-88d2-9fc07880e597_narration_pass_2_7879.wav",
+      "filename": "ego4dsounds-test-59764b58-1523-48b3-88d2-9fc07880e597_narration_pass_2_7879.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-5d511be2-5a9a-4776-ad5e-c0e3a00dfb07_narration_pass_1_9977.mp4",
+      "filename": "ego4dsounds-test-5d511be2-5a9a-4776-ad5e-c0e3a00dfb07_narration_pass_1_9977.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-5d511be2-5a9a-4776-ad5e-c0e3a00dfb07_narration_pass_1_9977.wav",
+      "filename": "ego4dsounds-test-5d511be2-5a9a-4776-ad5e-c0e3a00dfb07_narration_pass_1_9977.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-5f2d9e8b-6e0b-4e36-9f5b-d26bbe0a7c7c_narration_pass_2_11608.mp4",
+      "filename": "ego4dsounds-test-5f2d9e8b-6e0b-4e36-9f5b-d26bbe0a7c7c_narration_pass_2_11608.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-5f2d9e8b-6e0b-4e36-9f5b-d26bbe0a7c7c_narration_pass_2_11608.wav",
+      "filename": "ego4dsounds-test-5f2d9e8b-6e0b-4e36-9f5b-d26bbe0a7c7c_narration_pass_2_11608.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-605a0255-9ce8-4d79-8889-f1209a60e616_narration_pass_2_11290.mp4",
+      "filename": "ego4dsounds-test-605a0255-9ce8-4d79-8889-f1209a60e616_narration_pass_2_11290.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-605a0255-9ce8-4d79-8889-f1209a60e616_narration_pass_2_11290.wav",
+      "filename": "ego4dsounds-test-605a0255-9ce8-4d79-8889-f1209a60e616_narration_pass_2_11290.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-615c5cd1-1dab-4667-94ce-30bfe52e7cd4_narration_pass_1_16173.mp4",
+      "filename": "ego4dsounds-test-615c5cd1-1dab-4667-94ce-30bfe52e7cd4_narration_pass_1_16173.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-615c5cd1-1dab-4667-94ce-30bfe52e7cd4_narration_pass_1_16173.wav",
+      "filename": "ego4dsounds-test-615c5cd1-1dab-4667-94ce-30bfe52e7cd4_narration_pass_1_16173.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-63d56e4c-e454-48c2-a8f2-5bc2c34622ca_narration_pass_2_4421.mp4",
+      "filename": "ego4dsounds-test-63d56e4c-e454-48c2-a8f2-5bc2c34622ca_narration_pass_2_4421.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-63d56e4c-e454-48c2-a8f2-5bc2c34622ca_narration_pass_2_4421.wav",
+      "filename": "ego4dsounds-test-63d56e4c-e454-48c2-a8f2-5bc2c34622ca_narration_pass_2_4421.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-64246b7f-86c9-4062-a11f-3352fae1fca1_narration_pass_2_9459.mp4",
+      "filename": "ego4dsounds-test-64246b7f-86c9-4062-a11f-3352fae1fca1_narration_pass_2_9459.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-64246b7f-86c9-4062-a11f-3352fae1fca1_narration_pass_2_9459.wav",
+      "filename": "ego4dsounds-test-64246b7f-86c9-4062-a11f-3352fae1fca1_narration_pass_2_9459.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-67a4a7c2-d7be-4776-8764-1cca425965b7_narration_pass_2_10433.mp4",
+      "filename": "ego4dsounds-test-67a4a7c2-d7be-4776-8764-1cca425965b7_narration_pass_2_10433.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-67a4a7c2-d7be-4776-8764-1cca425965b7_narration_pass_2_10433.wav",
+      "filename": "ego4dsounds-test-67a4a7c2-d7be-4776-8764-1cca425965b7_narration_pass_2_10433.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-692e9866-1d35-4898-b708-1982d86f4dfb_narration_pass_1_11083.mp4",
+      "filename": "ego4dsounds-test-692e9866-1d35-4898-b708-1982d86f4dfb_narration_pass_1_11083.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-692e9866-1d35-4898-b708-1982d86f4dfb_narration_pass_1_11083.wav",
+      "filename": "ego4dsounds-test-692e9866-1d35-4898-b708-1982d86f4dfb_narration_pass_1_11083.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-82a3744e-cedb-4a4f-8e47-bc5c1a2b3ac0_narration_pass_1_4676.mp4",
+      "filename": "ego4dsounds-test-82a3744e-cedb-4a4f-8e47-bc5c1a2b3ac0_narration_pass_1_4676.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-82a3744e-cedb-4a4f-8e47-bc5c1a2b3ac0_narration_pass_1_4676.wav",
+      "filename": "ego4dsounds-test-82a3744e-cedb-4a4f-8e47-bc5c1a2b3ac0_narration_pass_1_4676.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-8327741f-773a-4868-902b-0fe25708e0b9_narration_pass_2_6389.mp4",
+      "filename": "ego4dsounds-test-8327741f-773a-4868-902b-0fe25708e0b9_narration_pass_2_6389.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-8327741f-773a-4868-902b-0fe25708e0b9_narration_pass_2_6389.wav",
+      "filename": "ego4dsounds-test-8327741f-773a-4868-902b-0fe25708e0b9_narration_pass_2_6389.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-8cda2388-6f45-46d4-8ded-4ba2e23b309f_narration_pass_1_7451.mp4",
+      "filename": "ego4dsounds-test-8cda2388-6f45-46d4-8ded-4ba2e23b309f_narration_pass_1_7451.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-8cda2388-6f45-46d4-8ded-4ba2e23b309f_narration_pass_1_7451.wav",
+      "filename": "ego4dsounds-test-8cda2388-6f45-46d4-8ded-4ba2e23b309f_narration_pass_1_7451.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-8e1655e6-70dd-4280-943c-5d892867495e_narration_pass_1_6263.mp4",
+      "filename": "ego4dsounds-test-8e1655e6-70dd-4280-943c-5d892867495e_narration_pass_1_6263.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-8e1655e6-70dd-4280-943c-5d892867495e_narration_pass_1_6263.wav",
+      "filename": "ego4dsounds-test-8e1655e6-70dd-4280-943c-5d892867495e_narration_pass_1_6263.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-8f847cfc-ae36-461c-a96b-8fc58766fb2d_narration_pass_2_7045.mp4",
+      "filename": "ego4dsounds-test-8f847cfc-ae36-461c-a96b-8fc58766fb2d_narration_pass_2_7045.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-8f847cfc-ae36-461c-a96b-8fc58766fb2d_narration_pass_2_7045.wav",
+      "filename": "ego4dsounds-test-8f847cfc-ae36-461c-a96b-8fc58766fb2d_narration_pass_2_7045.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-968139e2-987e-4615-a2d4-fa2e683bae8a_narration_pass_2_624.mp4",
+      "filename": "ego4dsounds-test-968139e2-987e-4615-a2d4-fa2e683bae8a_narration_pass_2_624.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-968139e2-987e-4615-a2d4-fa2e683bae8a_narration_pass_2_624.wav",
+      "filename": "ego4dsounds-test-968139e2-987e-4615-a2d4-fa2e683bae8a_narration_pass_2_624.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-975427a5-9d66-4bf6-aa94-1266297cc5e6_narration_pass_1_6952.mp4",
+      "filename": "ego4dsounds-test-975427a5-9d66-4bf6-aa94-1266297cc5e6_narration_pass_1_6952.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-975427a5-9d66-4bf6-aa94-1266297cc5e6_narration_pass_1_6952.wav",
+      "filename": "ego4dsounds-test-975427a5-9d66-4bf6-aa94-1266297cc5e6_narration_pass_1_6952.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-a0705b91-51b7-489d-8b7d-09282f85db6e_narration_pass_2_8715.mp4",
+      "filename": "ego4dsounds-test-a0705b91-51b7-489d-8b7d-09282f85db6e_narration_pass_2_8715.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-a0705b91-51b7-489d-8b7d-09282f85db6e_narration_pass_2_8715.wav",
+      "filename": "ego4dsounds-test-a0705b91-51b7-489d-8b7d-09282f85db6e_narration_pass_2_8715.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-a62b9ad8-5039-4916-b22a-3973de5e48b8_narration_pass_1_12006.mp4",
+      "filename": "ego4dsounds-test-a62b9ad8-5039-4916-b22a-3973de5e48b8_narration_pass_1_12006.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-a62b9ad8-5039-4916-b22a-3973de5e48b8_narration_pass_1_12006.wav",
+      "filename": "ego4dsounds-test-a62b9ad8-5039-4916-b22a-3973de5e48b8_narration_pass_1_12006.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-b1543ea3-e86b-4545-9195-f1bf83e02b41_narration_pass_2_9111.mp4",
+      "filename": "ego4dsounds-test-b1543ea3-e86b-4545-9195-f1bf83e02b41_narration_pass_2_9111.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-b1543ea3-e86b-4545-9195-f1bf83e02b41_narration_pass_2_9111.wav",
+      "filename": "ego4dsounds-test-b1543ea3-e86b-4545-9195-f1bf83e02b41_narration_pass_2_9111.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-b884e44c-07d8-426e-8356-1be4905c2675_narration_pass_1_520.mp4",
+      "filename": "ego4dsounds-test-b884e44c-07d8-426e-8356-1be4905c2675_narration_pass_1_520.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-b884e44c-07d8-426e-8356-1be4905c2675_narration_pass_1_520.wav",
+      "filename": "ego4dsounds-test-b884e44c-07d8-426e-8356-1be4905c2675_narration_pass_1_520.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-bd1d22e0-2898-424f-8ec8-d47cab2e9fcb_narration_pass_1_4174.mp4",
+      "filename": "ego4dsounds-test-bd1d22e0-2898-424f-8ec8-d47cab2e9fcb_narration_pass_1_4174.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-bd1d22e0-2898-424f-8ec8-d47cab2e9fcb_narration_pass_1_4174.wav",
+      "filename": "ego4dsounds-test-bd1d22e0-2898-424f-8ec8-d47cab2e9fcb_narration_pass_1_4174.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-beb2d8c4-b9a0-48a9-aeb2-4ff5b8113046_narration_pass_1_11036.mp4",
+      "filename": "ego4dsounds-test-beb2d8c4-b9a0-48a9-aeb2-4ff5b8113046_narration_pass_1_11036.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-beb2d8c4-b9a0-48a9-aeb2-4ff5b8113046_narration_pass_1_11036.wav",
+      "filename": "ego4dsounds-test-beb2d8c4-b9a0-48a9-aeb2-4ff5b8113046_narration_pass_1_11036.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-c25cf5e2-8201-40bf-8aa5-7099d4b956f2_narration_pass_1_15519.mp4",
+      "filename": "ego4dsounds-test-c25cf5e2-8201-40bf-8aa5-7099d4b956f2_narration_pass_1_15519.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-c25cf5e2-8201-40bf-8aa5-7099d4b956f2_narration_pass_1_15519.wav",
+      "filename": "ego4dsounds-test-c25cf5e2-8201-40bf-8aa5-7099d4b956f2_narration_pass_1_15519.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-c74c1df9-bc28-4561-bc2a-28767632cb2b_narration_pass_2_2578.mp4",
+      "filename": "ego4dsounds-test-c74c1df9-bc28-4561-bc2a-28767632cb2b_narration_pass_2_2578.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-c74c1df9-bc28-4561-bc2a-28767632cb2b_narration_pass_2_2578.wav",
+      "filename": "ego4dsounds-test-c74c1df9-bc28-4561-bc2a-28767632cb2b_narration_pass_2_2578.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-cf5f1b08-95bf-40be-b876-cf14cbf65e1a_narration_pass_2_9651.mp4",
+      "filename": "ego4dsounds-test-cf5f1b08-95bf-40be-b876-cf14cbf65e1a_narration_pass_2_9651.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-cf5f1b08-95bf-40be-b876-cf14cbf65e1a_narration_pass_2_9651.wav",
+      "filename": "ego4dsounds-test-cf5f1b08-95bf-40be-b876-cf14cbf65e1a_narration_pass_2_9651.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-d0230ced-05b0-4cf0-93cb-e5ba78f36047_narration_pass_2_7655.mp4",
+      "filename": "ego4dsounds-test-d0230ced-05b0-4cf0-93cb-e5ba78f36047_narration_pass_2_7655.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-d0230ced-05b0-4cf0-93cb-e5ba78f36047_narration_pass_2_7655.wav",
+      "filename": "ego4dsounds-test-d0230ced-05b0-4cf0-93cb-e5ba78f36047_narration_pass_2_7655.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6_narration_pass_1_491.mp4",
+      "filename": "ego4dsounds-test-d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6_narration_pass_1_491.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6_narration_pass_1_491.wav",
+      "filename": "ego4dsounds-test-d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6_narration_pass_1_491.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-d27d4db8-c1c5-46e0-af9f-bc9aa24f1d4c_narration_pass_2_8194.mp4",
+      "filename": "ego4dsounds-test-d27d4db8-c1c5-46e0-af9f-bc9aa24f1d4c_narration_pass_2_8194.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-d27d4db8-c1c5-46e0-af9f-bc9aa24f1d4c_narration_pass_2_8194.wav",
+      "filename": "ego4dsounds-test-d27d4db8-c1c5-46e0-af9f-bc9aa24f1d4c_narration_pass_2_8194.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-d7951b74-71fc-4dd7-a874-408088870e72_narration_pass_2_2875.mp4",
+      "filename": "ego4dsounds-test-d7951b74-71fc-4dd7-a874-408088870e72_narration_pass_2_2875.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-d7951b74-71fc-4dd7-a874-408088870e72_narration_pass_2_2875.wav",
+      "filename": "ego4dsounds-test-d7951b74-71fc-4dd7-a874-408088870e72_narration_pass_2_2875.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-e191e0de-e570-4925-9cbb-e05fe1132a47_narration_pass_1_6606.mp4",
+      "filename": "ego4dsounds-test-e191e0de-e570-4925-9cbb-e05fe1132a47_narration_pass_1_6606.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-e191e0de-e570-4925-9cbb-e05fe1132a47_narration_pass_1_6606.wav",
+      "filename": "ego4dsounds-test-e191e0de-e570-4925-9cbb-e05fe1132a47_narration_pass_1_6606.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-edc25190-7d42-4bf9-b69b-f821da0a9a8e_narration_pass_1_1374.mp4",
+      "filename": "ego4dsounds-test-edc25190-7d42-4bf9-b69b-f821da0a9a8e_narration_pass_1_1374.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-edc25190-7d42-4bf9-b69b-f821da0a9a8e_narration_pass_1_1374.wav",
+      "filename": "ego4dsounds-test-edc25190-7d42-4bf9-b69b-f821da0a9a8e_narration_pass_1_1374.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-f9017454-6b47-48b3-ba26-8cd5c9a30b53_narration_pass_2_14753.mp4",
+      "filename": "ego4dsounds-test-f9017454-6b47-48b3-ba26-8cd5c9a30b53_narration_pass_2_14753.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-f9017454-6b47-48b3-ba26-8cd5c9a30b53_narration_pass_2_14753.wav",
+      "filename": "ego4dsounds-test-f9017454-6b47-48b3-ba26-8cd5c9a30b53_narration_pass_2_14753.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-fb7cc35d-3272-44a4-b8f2-15cd24fa345b_narration_pass_1_2601.mp4",
+      "filename": "ego4dsounds-test-fb7cc35d-3272-44a4-b8f2-15cd24fa345b_narration_pass_1_2601.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-fb7cc35d-3272-44a4-b8f2-15cd24fa345b_narration_pass_1_2601.wav",
+      "filename": "ego4dsounds-test-fb7cc35d-3272-44a4-b8f2-15cd24fa345b_narration_pass_1_2601.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-ffb7ecf6-f44e-499b-b315-a4aeabf3578c_narration_pass_2_10610.mp4",
+      "filename": "ego4dsounds-test-ffb7ecf6-f44e-499b-b315-a4aeabf3578c_narration_pass_2_10610.mp4",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/ego4dsounds-test-ffb7ecf6-f44e-499b-b315-a4aeabf3578c_narration_pass_2_10610.wav",
+      "filename": "ego4dsounds-test-ffb7ecf6-f44e-499b-b315-a4aeabf3578c_narration_pass_2_10610.wav",
+      "dataset": "ego4dsounds",
+      "reason": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-08-51-r11.mp4",
+      "filename": "gh-2015-02-16-17-08-51-r11.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-08-51-r11.wav",
+      "filename": "gh-2015-02-16-17-08-51-r11.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-08-51-r39.mp4",
+      "filename": "gh-2015-02-16-17-08-51-r39.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-08-51-r39.wav",
+      "filename": "gh-2015-02-16-17-08-51-r39.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-08-51-r42.mp4",
+      "filename": "gh-2015-02-16-17-08-51-r42.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-08-51-r42.wav",
+      "filename": "gh-2015-02-16-17-08-51-r42.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-40-35-r32.mp4",
+      "filename": "gh-2015-02-16-17-40-35-r32.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-40-35-r32.wav",
+      "filename": "gh-2015-02-16-17-40-35-r32.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-40-35-r37.mp4",
+      "filename": "gh-2015-02-16-17-40-35-r37.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-40-35-r37.wav",
+      "filename": "gh-2015-02-16-17-40-35-r37.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-40-35-r58.mp4",
+      "filename": "gh-2015-02-16-17-40-35-r58.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-16-17-40-35-r58.wav",
+      "filename": "gh-2015-02-16-17-40-35-r58.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-21-17-42-56-r23.mp4",
+      "filename": "gh-2015-02-21-17-42-56-r23.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-21-17-42-56-r23.wav",
+      "filename": "gh-2015-02-21-17-42-56-r23.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-21-17-42-56-r27.mp4",
+      "filename": "gh-2015-02-21-17-42-56-r27.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-21-17-42-56-r27.wav",
+      "filename": "gh-2015-02-21-17-42-56-r27.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-21-17-45-03-r10.mp4",
+      "filename": "gh-2015-02-21-17-45-03-r10.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-21-17-45-03-r10.wav",
+      "filename": "gh-2015-02-21-17-45-03-r10.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-21-17-45-03-r18.mp4",
+      "filename": "gh-2015-02-21-17-45-03-r18.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-21-17-45-03-r18.wav",
+      "filename": "gh-2015-02-21-17-45-03-r18.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-22-14-32-02-r14.mp4",
+      "filename": "gh-2015-02-22-14-32-02-r14.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-22-14-32-02-r14.wav",
+      "filename": "gh-2015-02-22-14-32-02-r14.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-22-14-32-02-r4.mp4",
+      "filename": "gh-2015-02-22-14-32-02-r4.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-02-22-14-32-02-r4.wav",
+      "filename": "gh-2015-02-22-14-32-02-r4.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-18-54-21-r0.mp4",
+      "filename": "gh-2015-03-12-18-54-21-r0.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-18-54-21-r0.wav",
+      "filename": "gh-2015-03-12-18-54-21-r0.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-18-54-21-r10.mp4",
+      "filename": "gh-2015-03-12-18-54-21-r10.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-18-54-21-r10.wav",
+      "filename": "gh-2015-03-12-18-54-21-r10.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-18-54-21-r5.mp4",
+      "filename": "gh-2015-03-12-18-54-21-r5.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-18-54-21-r5.wav",
+      "filename": "gh-2015-03-12-18-54-21-r5.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-19-19-13-r16.mp4",
+      "filename": "gh-2015-03-12-19-19-13-r16.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-19-19-13-r16.wav",
+      "filename": "gh-2015-03-12-19-19-13-r16.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-19-19-13-r22.mp4",
+      "filename": "gh-2015-03-12-19-19-13-r22.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-12-19-19-13-r22.wav",
+      "filename": "gh-2015-03-12-19-19-13-r22.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-12-27-r30.mp4",
+      "filename": "gh-2015-03-20-02-12-27-r30.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-12-27-r30.wav",
+      "filename": "gh-2015-03-20-02-12-27-r30.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-12-27-r35.mp4",
+      "filename": "gh-2015-03-20-02-12-27-r35.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-12-27-r35.wav",
+      "filename": "gh-2015-03-20-02-12-27-r35.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-12-27-r9.mp4",
+      "filename": "gh-2015-03-20-02-12-27-r9.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-12-27-r9.wav",
+      "filename": "gh-2015-03-20-02-12-27-r9.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-27-12-r24.mp4",
+      "filename": "gh-2015-03-20-02-27-12-r24.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-27-12-r24.wav",
+      "filename": "gh-2015-03-20-02-27-12-r24.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-27-12-r35.mp4",
+      "filename": "gh-2015-03-20-02-27-12-r35.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-27-12-r35.wav",
+      "filename": "gh-2015-03-20-02-27-12-r35.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-27-12-r48.mp4",
+      "filename": "gh-2015-03-20-02-27-12-r48.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-27-12-r48.wav",
+      "filename": "gh-2015-03-20-02-27-12-r48.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-27-12-r50.mp4",
+      "filename": "gh-2015-03-20-02-27-12-r50.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-20-02-27-12-r50.wav",
+      "filename": "gh-2015-03-20-02-27-12-r50.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-42-28-r29.mp4",
+      "filename": "gh-2015-03-25-00-42-28-r29.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-42-28-r29.wav",
+      "filename": "gh-2015-03-25-00-42-28-r29.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-42-28-r33.mp4",
+      "filename": "gh-2015-03-25-00-42-28-r33.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-42-28-r33.wav",
+      "filename": "gh-2015-03-25-00-42-28-r33.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-42-28-r39.mp4",
+      "filename": "gh-2015-03-25-00-42-28-r39.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-42-28-r39.wav",
+      "filename": "gh-2015-03-25-00-42-28-r39.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-42-28-r48.mp4",
+      "filename": "gh-2015-03-25-00-42-28-r48.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-42-28-r48.wav",
+      "filename": "gh-2015-03-25-00-42-28-r48.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-49-18-r20.mp4",
+      "filename": "gh-2015-03-25-00-49-18-r20.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-49-18-r20.wav",
+      "filename": "gh-2015-03-25-00-49-18-r20.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-49-18-r32.mp4",
+      "filename": "gh-2015-03-25-00-49-18-r32.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-25-00-49-18-r32.wav",
+      "filename": "gh-2015-03-25-00-49-18-r32.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-17-47-47-r26.mp4",
+      "filename": "gh-2015-03-28-17-47-47-r26.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-17-47-47-r26.wav",
+      "filename": "gh-2015-03-28-17-47-47-r26.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-17-47-47-r41.mp4",
+      "filename": "gh-2015-03-28-17-47-47-r41.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-17-47-47-r41.wav",
+      "filename": "gh-2015-03-28-17-47-47-r41.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-17-47-47-r50.mp4",
+      "filename": "gh-2015-03-28-17-47-47-r50.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-17-47-47-r50.wav",
+      "filename": "gh-2015-03-28-17-47-47-r50.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-18-24-12-r2.mp4",
+      "filename": "gh-2015-03-28-18-24-12-r2.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-18-24-12-r2.wav",
+      "filename": "gh-2015-03-28-18-24-12-r2.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-18-24-12-r32.mp4",
+      "filename": "gh-2015-03-28-18-24-12-r32.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-18-24-12-r32.wav",
+      "filename": "gh-2015-03-28-18-24-12-r32.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-20-20-05-r19.mp4",
+      "filename": "gh-2015-03-28-20-20-05-r19.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-20-20-05-r19.wav",
+      "filename": "gh-2015-03-28-20-20-05-r19.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-20-20-05-r26.mp4",
+      "filename": "gh-2015-03-28-20-20-05-r26.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-28-20-20-05-r26.wav",
+      "filename": "gh-2015-03-28-20-20-05-r26.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-01-10-43-r13.mp4",
+      "filename": "gh-2015-03-29-01-10-43-r13.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-01-10-43-r13.wav",
+      "filename": "gh-2015-03-29-01-10-43-r13.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-01-10-43-r28.mp4",
+      "filename": "gh-2015-03-29-01-10-43-r28.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-01-10-43-r28.wav",
+      "filename": "gh-2015-03-29-01-10-43-r28.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-02-06-05-r27.mp4",
+      "filename": "gh-2015-03-29-02-06-05-r27.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-02-06-05-r27.wav",
+      "filename": "gh-2015-03-29-02-06-05-r27.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-02-06-05-r36.mp4",
+      "filename": "gh-2015-03-29-02-06-05-r36.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-02-06-05-r36.wav",
+      "filename": "gh-2015-03-29-02-06-05-r36.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-02-06-05-r42.mp4",
+      "filename": "gh-2015-03-29-02-06-05-r42.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-29-02-06-05-r42.wav",
+      "filename": "gh-2015-03-29-02-06-05-r42.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-30-00-46-30-r17.mp4",
+      "filename": "gh-2015-03-30-00-46-30-r17.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-30-00-46-30-r17.wav",
+      "filename": "gh-2015-03-30-00-46-30-r17.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-30-00-46-30-r8.mp4",
+      "filename": "gh-2015-03-30-00-46-30-r8.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-30-00-46-30-r8.wav",
+      "filename": "gh-2015-03-30-00-46-30-r8.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-30-02-07-52-r24.mp4",
+      "filename": "gh-2015-03-30-02-07-52-r24.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-30-02-07-52-r24.wav",
+      "filename": "gh-2015-03-30-02-07-52-r24.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-30-02-07-52-r28.mp4",
+      "filename": "gh-2015-03-30-02-07-52-r28.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-30-02-07-52-r28.wav",
+      "filename": "gh-2015-03-30-02-07-52-r28.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-16-56-r16.mp4",
+      "filename": "gh-2015-03-31-00-16-56-r16.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-16-56-r16.wav",
+      "filename": "gh-2015-03-31-00-16-56-r16.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-16-56-r19.mp4",
+      "filename": "gh-2015-03-31-00-16-56-r19.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-16-56-r19.wav",
+      "filename": "gh-2015-03-31-00-16-56-r19.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-16-56-r22.mp4",
+      "filename": "gh-2015-03-31-00-16-56-r22.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-16-56-r22.wav",
+      "filename": "gh-2015-03-31-00-16-56-r22.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-16-56-r27.mp4",
+      "filename": "gh-2015-03-31-00-16-56-r27.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-16-56-r27.wav",
+      "filename": "gh-2015-03-31-00-16-56-r27.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-18-22-r39.mp4",
+      "filename": "gh-2015-03-31-00-18-22-r39.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-18-22-r39.wav",
+      "filename": "gh-2015-03-31-00-18-22-r39.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-18-22-r9.mp4",
+      "filename": "gh-2015-03-31-00-18-22-r9.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-18-22-r9.wav",
+      "filename": "gh-2015-03-31-00-18-22-r9.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-31-16-r22.mp4",
+      "filename": "gh-2015-03-31-00-31-16-r22.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-31-16-r22.wav",
+      "filename": "gh-2015-03-31-00-31-16-r22.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-31-16-r26.mp4",
+      "filename": "gh-2015-03-31-00-31-16-r26.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-31-16-r26.wav",
+      "filename": "gh-2015-03-31-00-31-16-r26.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-31-16-r29.mp4",
+      "filename": "gh-2015-03-31-00-31-16-r29.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-00-31-16-r29.wav",
+      "filename": "gh-2015-03-31-00-31-16-r29.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-01-55-05-r10.mp4",
+      "filename": "gh-2015-03-31-01-55-05-r10.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-01-55-05-r10.wav",
+      "filename": "gh-2015-03-31-01-55-05-r10.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-01-55-05-r34.mp4",
+      "filename": "gh-2015-03-31-01-55-05-r34.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-01-55-05-r34.wav",
+      "filename": "gh-2015-03-31-01-55-05-r34.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-01-55-05-r4.mp4",
+      "filename": "gh-2015-03-31-01-55-05-r4.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-03-31-01-55-05-r4.wav",
+      "filename": "gh-2015-03-31-01-55-05-r4.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r12.mp4",
+      "filename": "gh-2015-10-06-20-33-14-54-r12.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r12.wav",
+      "filename": "gh-2015-10-06-20-33-14-54-r12.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r16.mp4",
+      "filename": "gh-2015-10-06-20-33-14-54-r16.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r16.wav",
+      "filename": "gh-2015-10-06-20-33-14-54-r16.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r19.mp4",
+      "filename": "gh-2015-10-06-20-33-14-54-r19.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r19.wav",
+      "filename": "gh-2015-10-06-20-33-14-54-r19.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r4.mp4",
+      "filename": "gh-2015-10-06-20-33-14-54-r4.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r4.wav",
+      "filename": "gh-2015-10-06-20-33-14-54-r4.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r7.mp4",
+      "filename": "gh-2015-10-06-20-33-14-54-r7.mp4",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    },
+    {
+      "path": "prh/media/gh-2015-10-06-20-33-14-54-r7.wav",
+      "filename": "gh-2015-10-06-20-33-14-54-r7.wav",
+      "dataset": "greatest-hits",
+      "reason": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)"
+    }
+  ],
+  "excluded_legacy": [
+    "index.html",
+    "prh.html",
+    "live10k",
+    "live10k-openbeats",
+    "live10k-tokenizer",
+    "paper1",
+    "paper1-tokenizer",
+    "clap-text",
+    "native-viewer-results.json",
+    "build.json",
+    "execution-status.json",
+    "paper-coverage.json",
+    "plan.json",
+    "media",
+    "prh/legacy-archive.json",
+    "prh/heldout-agreement.html",
+    "prh/independent-clusters.html",
+    "prh/native-neighbors.html",
+    "prh/unpaired-progress.html",
+    "prh/live-fit-progress.jsonl",
+    "prh/geometry-retrieval.png"
+  ],
+  "licensing_notes": {
+    "ego4dsounds": {
+      "dataset": "ego4dsounds",
+      "license": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)",
+      "media_free_default": "excluded"
+    },
+    "EK": {
+      "dataset": "epic-kitchens",
+      "license": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)",
+      "media_free_default": "excluded"
+    },
+    "MUSIC": {
+      "dataset": "music",
+      "license": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)",
+      "media_free_default": "excluded"
+    },
+    "gh": {
+      "dataset": "greatest-hits",
+      "license": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)",
+      "media_free_default": "excluded"
+    }
+  },
+  "ego4d_text_jsons": [
+    "index.json",
+    "raw-events-table.json",
+    "neighbor-graphs.json",
+    "environment-audit.json",
+    "similarity-matrices.json",
+    "projections.json"
+  ],
+  "restricted_text_notice": "Pure-analytical public-safe bundle (analytic_only: true): all 472 raw media clips are omitted, all canonical Ego4D narrations are deterministically mapped to 'Ego4D text #<k>' and EPIC narrations to 'EPIC text #<k>' across every exported JSON (preserving exact tie counts and same_label/sameTxt identity), source site/prh/*.json files were left untouched, exported SHA-256 digests were recomputed, and the post-export fail-closed leak audit verified 0 Ego4D narration matches and 0 raw media files.",
+  "redaction_summary": {
+    "ego4d_cohort_sha256": "49927d4ce8e609a574910e42755f8293f9d501f056344bf2c508c3c1a394cfdf",
+    "distinct_ego4d_narrations_indexed": 199,
+    "distinct_epic_narrations_indexed": 82,
+    "canonical_variants_matched": 398,
+    "total_redactions": 9722,
+    "modified_json_count": 7,
+    "files": {
+      "paper/figures/inputs/anchor-sensitivity.json": {
+        "original_sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809",
+        "redacted_sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809",
+        "redactions": 0,
+        "modified": false
+      },
+      "paper/figures/inputs/geometry-retrieval.json": {
+        "original_sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58",
+        "redacted_sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58",
+        "redactions": 0,
+        "modified": false
+      },
+      "paper/figures/inputs/index.json": {
+        "original_sha256": "c3f2af139fe1ee6d044ad9561f76e6b9105e320129f6d5992430feb458b49d08",
+        "redacted_sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9",
+        "redactions": 128,
+        "modified": true
+      },
+      "paper/figures/manifest.json": {
+        "original_sha256": "be34c5d46f9b3a337d65810e027edfef4f22764e40dca10b31c529453871c97f",
+        "redacted_sha256": "be34c5d46f9b3a337d65810e027edfef4f22764e40dca10b31c529453871c97f",
+        "redactions": 0,
+        "modified": false
+      },
+      "prh/anchor-sensitivity.json": {
+        "original_sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809",
+        "redacted_sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809",
+        "redactions": 0,
+        "modified": false
+      },
+      "prh/environment-audit.json": {
+        "original_sha256": "6a421b4a855a7dd9aff7db9ec93bcc93a9401e5d06a259b579b8ca56da87e896",
+        "redacted_sha256": "62d0896ffcfaad3c517e8a09c36dae4695adc118bc43953d74ef91cfdf93494b",
+        "redactions": 24,
+        "modified": true
+      },
+      "prh/geometry-retrieval.json": {
+        "original_sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58",
+        "redacted_sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58",
+        "redactions": 0,
+        "modified": false
+      },
+      "prh/identifiability.json": {
+        "original_sha256": "119f27e366693ea9178bfe371907421cc2a07a014f01015aa4376cf7df6ee063",
+        "redacted_sha256": "119f27e366693ea9178bfe371907421cc2a07a014f01015aa4376cf7df6ee063",
+        "redactions": 0,
+        "modified": false
+      },
+      "prh/literature-scale.json": {
+        "original_sha256": "69d032f41c06721c906f4a9b4578b73fa269995c8e3a1abcb6b010194c9be0e4",
+        "redacted_sha256": "69d032f41c06721c906f4a9b4578b73fa269995c8e3a1abcb6b010194c9be0e4",
+        "redactions": 0,
+        "modified": false
+      },
+      "prh/neighbor-graphs.json": {
+        "original_sha256": "fc6477ebb4aeab3d671f63616d4f1ccf0b08e87c6e0f1d2d7ef74c732c227af0",
+        "redacted_sha256": "8d96fa33a027f879a3536e37825fca964aa8c902f5067761bcdeb60ab835a8fc",
+        "redactions": 133,
+        "modified": true
+      },
+      "prh/platos-key-diagnostics.json": {
+        "original_sha256": "1693d8bc8acc3fb13b7043547258aa324485f294ddf4ad5bfc38e7cd316d943a",
+        "redacted_sha256": "1693d8bc8acc3fb13b7043547258aa324485f294ddf4ad5bfc38e7cd316d943a",
+        "redactions": 0,
+        "modified": false
+      },
+      "prh/projections.json": {
+        "original_sha256": "1622a3a2bd54b57608ce7dd0554d232ba2109a3bff6e37b4874955879dc3e577",
+        "redacted_sha256": "1553b27e2dac4bf7e3b57afa59ab28a824c6d6566de91ab8dc1fc22f4df76dc9",
+        "redactions": 133,
+        "modified": true
+      },
+      "prh/raw-events-table.json": {
+        "original_sha256": "f1ae5f99c7cca3b3d6edb7d521a163e74082d1a5b9e5dabe42f65e1d48774f04",
+        "redacted_sha256": "5b1e65183e936d186b2898bf564c55b3fe453b544099c7093cc8a0554bb15289",
+        "redactions": 8911,
+        "modified": true
+      },
+      "prh/scale-gradient.json": {
+        "original_sha256": "30b290016cca4cabf5b35a86012613d586669dffef9865690148f448024f4e31",
+        "redacted_sha256": "30b290016cca4cabf5b35a86012613d586669dffef9865690148f448024f4e31",
+        "redactions": 0,
+        "modified": false
+      },
+      "prh/similarity-matrices.json": {
+        "original_sha256": "27ac1d78f97e82ccc8d8e3b0e711a304f6001cb22b4c2d33297c666dfa4300a6",
+        "redacted_sha256": "77f3e838e60ad954faecd6ed56fced97bab98ece7429db969a941d8ce6089691",
+        "redactions": 265,
+        "modified": true
+      },
+      "prh/tier1-encoders.json": {
+        "original_sha256": "c5455426f851cc50da074fd9a2e3fc3237642d202b6129ce91e861c534e7a13b",
+        "redacted_sha256": "c5455426f851cc50da074fd9a2e3fc3237642d202b6129ce91e861c534e7a13b",
+        "redactions": 0,
+        "modified": false
+      },
+      "prh/index.json": {
+        "original_sha256": "c3f2af139fe1ee6d044ad9561f76e6b9105e320129f6d5992430feb458b49d08",
+        "redacted_sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9",
+        "redactions": 128,
+        "modified": true
+      }
+    }
+  },
+  "leak_audit": {
+    "passed": true,
+    "files_scanned": 46,
+    "ego4d_narration_matches": 0,
+    "media_files_found": 0
+  },
+  "cloudflare_25mib_compliant": true,
+  "max_file_bytes": 6002036,
+  "total_bytes": 21569600,
+  "file_count": 46,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "index.html",
+      "bytes": 285,
+      "sha256": "37012dee205b5984cbd4b399ffb9ead2d16f42db0b6adb26675f24ed44126384"
+    },
+    {
+      "path": "paper/anchors.js",
+      "bytes": 26724,
+      "sha256": "cab353eea57973dc8582c747ad60174b847c4e980c1d67768943f7fe61c19911"
+    },
+    {
+      "path": "paper/app.js",
+      "bytes": 22720,
+      "sha256": "3c34dd5b849a3168e401b66315311307e1d4a4607cfb79cba75776637158d82f"
+    },
+    {
+      "path": "paper/archive.js",
+      "bytes": 22452,
+      "sha256": "32358e29704f8a8375c01a7afd9d4cb336cb7610874884e0cb17ba8571a612ea"
+    },
+    {
+      "path": "paper/components.css",
+      "bytes": 19491,
+      "sha256": "1f3ad452f457310183bc867ebf3f96c0ad9f5ccd3d6789cbe5ea96c8ce9cf66b"
+    },
+    {
+      "path": "paper/events.css",
+      "bytes": 5766,
+      "sha256": "3f186e7c4d82414d0368f9c79c7572818b5f698da1f5eabaff7e0a221605194f"
+    },
+    {
+      "path": "paper/events.js",
+      "bytes": 24394,
+      "sha256": "8405de511bb40ad8fe845bae521d14c08984ab5fa5ef2001d793ba8fe334b0be"
+    },
+    {
+      "path": "paper/explorer.js",
+      "bytes": 23809,
+      "sha256": "f3b108adcec925aaaaaecb866b8a637108c663869423d190bbef0187625a0274"
+    },
+    {
+      "path": "paper/export.js",
+      "bytes": 8479,
+      "sha256": "4f8f74be820ac7758eaec8c739531e1848c043974f7f5171302d20545b462d2c"
+    },
+    {
+      "path": "paper/figures/anchors.pdf",
+      "bytes": 20447,
+      "sha256": "c58615e95fc24b4341a24941b6ea0cf59653b25aa5b4795ae85032288d0a3c1d"
+    },
+    {
+      "path": "paper/figures/anchors.svg",
+      "bytes": 100840,
+      "sha256": "6c6ce061cc2d5d2b02318b6773c585166e3c37170b0e64669ba02df49d50e1ac"
+    },
+    {
+      "path": "paper/figures/data.csv",
+      "bytes": 1282286,
+      "sha256": "09381541e6f99d6e1b0fc81eba6a8642ed598747cdf0e41fc21919a39d31df8a"
+    },
+    {
+      "path": "paper/figures/geometry-vs-retrieval.pdf",
+      "bytes": 17276,
+      "sha256": "bd32a40716dfd0ddaad2dd2650977c04d4c9bbed9de1a5f284abffbc5b5a5bf2"
+    },
+    {
+      "path": "paper/figures/geometry-vs-retrieval.svg",
+      "bytes": 23688,
+      "sha256": "8d5ddd93669cc64e73731b78e5235effb4498a8dd917bba9bd8f88af84c67e49"
+    },
+    {
+      "path": "paper/figures/geometry.pdf",
+      "bytes": 20500,
+      "sha256": "d9df4fd94fffed3671ea77ee0479040310ae764d3a52cd634328f89b47e60844"
+    },
+    {
+      "path": "paper/figures/geometry.svg",
+      "bytes": 59362,
+      "sha256": "321e56f9399f369c56f08c063dcf50eda359aea8cb3895db9942231012933bad"
+    },
+    {
+      "path": "paper/figures/inputs/anchor-sensitivity.json",
+      "bytes": 909535,
+      "sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809"
+    },
+    {
+      "path": "paper/figures/inputs/geometry-retrieval.json",
+      "bytes": 14341,
+      "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
+    },
+    {
+      "path": "paper/figures/inputs/index.json",
+      "bytes": 1272119,
+      "sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9"
+    },
+    {
+      "path": "paper/figures/manifest.json",
+      "bytes": 7843,
+      "sha256": "a454121018104911fdd9eb578b9f2d2410bfbc38bcfd444023fb5613703e305e"
+    },
+    {
+      "path": "paper/figures/retrieval.pdf",
+      "bytes": 21169,
+      "sha256": "a9b45c0d497287deb7472f3a9f79f66942fe66ffc9d5c6c7ed3a232ec6071e60"
+    },
+    {
+      "path": "paper/figures/retrieval.svg",
+      "bytes": 40348,
+      "sha256": "55c6a57decb8f869832cc3185bcfac205df15886decd332fb817ee91bc3dd594"
+    },
+    {
+      "path": "paper/figures.js",
+      "bytes": 92737,
+      "sha256": "b48a64b2366a893c64ebdeac9c217368b3e261635f32e2ad96238fac6cb68f9c"
+    },
+    {
+      "path": "paper/identifiability.js",
+      "bytes": 33524,
+      "sha256": "28db524cb721bc94a42610f1c91d809a57bafa3589aee3e60628a1e9954350ea"
+    },
+    {
+      "path": "paper/index.html",
+      "bytes": 10943,
+      "sha256": "673eb87163d595e37991571268a0d892b233b06d97404d5140c60cbbfb8d0edb"
+    },
+    {
+      "path": "paper/literature_scale.js",
+      "bytes": 15824,
+      "sha256": "73ed9df8ddbd41a8f7d64fc3f25883e843e79c7815f58b90b0d50a09d8064681"
+    },
+    {
+      "path": "paper/matrices.js",
+      "bytes": 20705,
+      "sha256": "8d118dba7c49da66e5fda2471e063f4ee2b098ec0c62755360242840e102f4b6"
+    },
+    {
+      "path": "paper/paper.css",
+      "bytes": 15088,
+      "sha256": "722f57ccfb71a744f5f057bf6f9adbfa3956fc517cdf5fe4debfa4164eea412a"
+    },
+    {
+      "path": "paper/projection.js",
+      "bytes": 23956,
+      "sha256": "1a10ffe896eb58ba9f50116bd0cb69af915e5728ef7a725c4049825f6829175d"
+    },
+    {
+      "path": "paper/raw_table.js",
+      "bytes": 14345,
+      "sha256": "74c5d73ff55ea4ff92f76afb1268a7431458e08f25b99b30bbaca333c86f17ec"
+    },
+    {
+      "path": "paper/samples.js",
+      "bytes": 28112,
+      "sha256": "bb2557fda044a7e259d54faf63a0500aa7e5721714ec717d62f1e129a6f06a22"
+    },
+    {
+      "path": "paper/scale_gradient.js",
+      "bytes": 56328,
+      "sha256": "a247009ab0d079f59aa23e4113f132a126c025434ab554c17326ee90fdb2281c"
+    },
+    {
+      "path": "prh/anchor-sensitivity.json",
+      "bytes": 909535,
+      "sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809"
+    },
+    {
+      "path": "prh/environment-audit.json",
+      "bytes": 89328,
+      "sha256": "62d0896ffcfaad3c517e8a09c36dae4695adc118bc43953d74ef91cfdf93494b"
+    },
+    {
+      "path": "prh/geometry-retrieval.json",
+      "bytes": 14341,
+      "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
+    },
+    {
+      "path": "prh/identifiability.json",
+      "bytes": 111539,
+      "sha256": "119f27e366693ea9178bfe371907421cc2a07a014f01015aa4376cf7df6ee063"
+    },
+    {
+      "path": "prh/index.json",
+      "bytes": 1272119,
+      "sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9"
+    },
+    {
+      "path": "prh/literature-scale.json",
+      "bytes": 20150,
+      "sha256": "69d032f41c06721c906f4a9b4578b73fa269995c8e3a1abcb6b010194c9be0e4"
+    },
+    {
+      "path": "prh/neighbor-graphs.json",
+      "bytes": 6002036,
+      "sha256": "8d96fa33a027f879a3536e37825fca964aa8c902f5067761bcdeb60ab835a8fc"
+    },
+    {
+      "path": "prh/platos-key-diagnostics.json",
+      "bytes": 269114,
+      "sha256": "1693d8bc8acc3fb13b7043547258aa324485f294ddf4ad5bfc38e7cd316d943a"
+    },
+    {
+      "path": "prh/projections.json",
+      "bytes": 464093,
+      "sha256": "1553b27e2dac4bf7e3b57afa59ab28a824c6d6566de91ab8dc1fc22f4df76dc9"
+    },
+    {
+      "path": "prh/raw-events-table.json",
+      "bytes": 4957923,
+      "sha256": "5b1e65183e936d186b2898bf564c55b3fe453b544099c7093cc8a0554bb15289"
+    },
+    {
+      "path": "prh/scale-gradient.json",
+      "bytes": 441598,
+      "sha256": "30b290016cca4cabf5b35a86012613d586669dffef9865690148f448024f4e31"
+    },
+    {
+      "path": "prh/similarity-matrices.json",
+      "bytes": 2533217,
+      "sha256": "77f3e838e60ad954faecd6ed56fced97bab98ece7429db969a941d8ce6089691"
+    },
+    {
+      "path": "prh/tier1-encoders.json",
+      "bytes": 229171,
+      "sha256": "c5455426f851cc50da074fd9a2e3fc3237642d202b6129ce91e861c534e7a13b"
+    }
+  ]
+}
