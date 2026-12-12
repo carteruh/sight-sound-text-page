@@ -379,3 +379,127 @@ T(['Dataset','Encoder pair','Matched → other','Gap','5–95% range'],[
 ['EPIC 50,000','EAT × Qwen','.018 → .001','+.017','[.008, .030]']]),
 'Each corpus uses 128 draws of 192 eligible recordings with two events each, pooled across recordings. Ranges describe draw variability and are not confidence intervals. Text encoders differ across corpora and event windows may overlap.');
 })();
+
+;(function(){
+var W=document.getElementById('rq-study');if(!W)return;
+var N=document.getElementById('rq-noise');
+var h=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+var st=h('style');
+st.textContent='#replication{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:break-word;scroll-margin-top:88px;line-height:1.55}'+
+'#replication p{max-width:68ch}'+
+'#replication h2,#replication h3{line-height:1.25;text-wrap:balance}'+
+'#replication *{box-sizing:border-box}'+
+'#replication .rqrp-seg{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}'+
+'#replication button{font:inherit;font-size:.9em;color:#111;background:#fff;border:1px solid #1f5fbf;border-radius:6px;padding:6px 10px;cursor:pointer;max-width:100%}'+
+'#replication button[aria-pressed=true]{background:#1f5fbf;color:#fff}'+
+'#replication button.rqrp-swap{border-color:#d97a00}'+
+'#replication button.rqrp-swap[aria-pressed=true]{background:#f5a623;color:#000}'+
+'#replication button:focus-visible{outline:3px solid #f5a623;outline-offset:2px}'+
+'#replication .rqrp-row{margin:12px 0 4px}'+
+'#replication .rqrp-name{font-weight:600;color:#000;font-size:.92em}'+
+'#replication .rqrp-track{position:relative;height:16px;background:#e9eff9;border-radius:4px;margin:6px 0 4px}'+
+'#replication .rqrp-bar{height:100%;width:0;background:#1f5fbf;border-radius:4px;transition:width .6s ease}'+
+'#replication .rqrp-tick{position:absolute;top:-4px;bottom:-4px;width:3px;margin-left:-1px;background:#e07b00;border-radius:1px}'+
+'#replication .rqrp-lab{color:#000;font-size:.82em;margin:0}'+
+'#replication .rqrp-small{font-size:.85em;margin:6px 0}'+
+'#replication .rqrp-box{border-left:3px solid #f5a623;padding:2px 10px;margin:12px 0}#replication .rqrp-box h3{margin-top:4px}'+
+'#replication .rqrp-tw{overflow-x:auto;max-width:100%}'+
+'#replication table{border-collapse:collapse;font-size:.82em;width:100%;min-width:640px;overflow-wrap:normal;word-break:normal}'+
+'#replication th,#replication td{text-align:left;padding:4px 8px;border-bottom:1px solid #d5dbe6;vertical-align:top}'+
+'#replication details{margin:12px 0}'+
+'#replication img{display:block;width:100%;height:auto}'+
+'.rqrp-jump{font-size:.85em;margin:4px 0}'+
+'@media (prefers-reduced-motion:reduce){#replication .rqrp-bar{transition:none}}';
+document.head.appendChild(st);
+
+var sec=h('div','rq-q');sec.id='replication';
+sec.appendChild(h('div','rq-ey','Supplementary replication'));
+sec.appendChild(h('h2',0,'Does agreement survive an event swap?'));
+sec.appendChild(h('p','rqrp-box rqrp-small','On Ego4D, shuffling events within each recording barely changes EAT × V-JEPA agreement (0.557 to 0.547). In the EPIC video pilot, the same encoders match 80.5% of event pairs correctly overall and 53.9% when lengths differ by at most 5%.'));
+sec.appendChild(h('p',0,'This supplementary, large-scale held-out study uses independently pretrained EAT, V-JEPA and MPNet encoders, with language-supervised CLAP as a comparator. We shuffle events within the same recording and measure how much agreement remains.'));
+var ctl=h('div'),out=h('div'),stat=h('p','rqrp-small');
+stat.setAttribute('aria-live','polite');
+sec.append(ctl,stat,out);
+sec.appendChild(h('h3',0,'Definition'));
+sec.appendChild(h('p','rqrp-small','We use paired training events as landmarks to match two held-out events from one recording. We score the correct assignment against the swap, with ties worth half and chance at 50%. We average recordings within each participant, then weight participants equally. The 95% participant bootstrap requires at least eight participants. EPIC pairs have a gap of at least 50 ms.'));
+sec.appendChild(h('h3',0,'Data note'));
+var dn=h('p','rqrp-small','Each corpus has 10,000 held-out events before filtering. EPIC video was available for only 2,703 of 10,000. EPIC uses real narration only. All exactly repeated audio or video rows in any available encoder are excluded. In the pilot, 493 shared events were affected for CLAP and vision. CLAP × vision CKA fell from 0.852 to 0.229 on the narrated subset after exclusion. The cause is unknown, so treat the pilot with care.');
+sec.appendChild(dn);
+var d=h('details'),sm=h('summary',0,'Preview the replication report');
+var a1=h('a',0);a1.href='./rq12/replication.pdf';
+var im=h('img');im.src='./rq12/replication.png';im.alt='First page of the replication report';im.loading='lazy';
+a1.appendChild(im);d.append(sm,a1);sec.appendChild(d);
+var lk=h('p','rqrp-small'),a2=h('a',0,'Download the figure (PDF)'),a3=h('a',0,'Read the methods and results (Markdown)');
+a2.href='./rq12/replication.pdf';a3.href='./rq12/replication.md';
+lk.append(a2,' or ',a3);sec.appendChild(lk);
+if(N)N.before(sec);else W.appendChild(sec);
+
+var first=W.querySelector('.rq-q'),h2=first&&first.querySelector('h2');
+if(h2){var jp=h('p','rqrp-jump'),ja=h('a',0,'Jump to the event-swap replication');ja.href='#replication';jp.appendChild(ja);h2.after(jp)}
+
+var P=function(t){var r=t.trim().split(/\r?\n/).map(function(l){return l.split(',')}),k=r.shift();
+return r.map(function(a){var o={};k.forEach(function(c,i){o[c]=a[i]});return o})};
+var G=function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u+' returned HTTP '+r.status);return r.text()}).then(P)};
+var NM={eat:'EAT',clap:'CLAP',vjepa:'V-JEPA',mpnet:'MPNet'};
+var nm=function(k){return k.split('~').map(function(s){return NM[s]}).join(' × ')};
+var pct=function(v,d){return (v*100).toFixed(d==null?1:d)+'%'},f3=function(v){return (+v).toFixed(3)};
+var cur={co:'ego',en:'eat',swap:false,sets:[]};
+
+function seg(label,key,opts,fn){
+var g=h('div','rqrp-seg');g.setAttribute('role','group');g.setAttribute('aria-label',label);
+opts.forEach(function(o){var b=h('button',0,o[1]);b.type='button';b.dataset.k=key;b.dataset.v=o[0];
+b.onclick=function(){cur[key]=o[0];fn()};g.appendChild(b)});return g}
+
+function go(D){
+var C=D[0],S=D[1],NB=D[2];
+function render(){
+sec.querySelectorAll('button[data-k]').forEach(function(b){b.setAttribute('aria-pressed',String(cur[b.dataset.k]===b.dataset.v))});
+out.replaceChildren();cur.sets=[];
+var co=cur.co,en=cur.en;
+var keys=co==='epic'?[en+'~mpnet']:[en+'~vjepa',en+'~mpnet','vjepa~mpnet'];
+keys.forEach(function(k){
+var r=C.find(function(x){return x.cohort===co&&x.pair===k});
+var row=h('div','rqrp-row');row.appendChild(h('div','rqrp-name',nm(k)));
+if(!r){row.appendChild(h('p','rqrp-lab','No CKA row found for this pair.'));out.appendChild(row);return}
+var tr=h('div','rqrp-track'),bar=h('div','rqrp-bar'),tk=h('div','rqrp-tick');
+var m=+r.cka,w=+r.within,cl=function(v){return Math.max(0,Math.min(1,v))*100+'%'};
+tk.style.left=cl(w);tk.title='Shuffled within recording '+f3(w);
+tr.append(bar,tk);
+row.append(tr,h('p','rqrp-lab','matched '+f3(m)+' · shuffled '+f3(w)+' · gap '+f3(r.gap)));
+row.appendChild(h('p','rqrp-lab',Number(r.n).toLocaleString('en-US')+' events from '+r.recs+' recordings'));
+out.appendChild(row);
+cur.sets.push(function(){bar.style.width=cl(cur.swap?w:m)});
+});
+var sw=h('button','rqrp-swap','Swap events');sw.type='button';
+sw.setAttribute('aria-pressed',String(cur.swap));
+var up=function(){stat.textContent=cur.swap?'Bars show shuffled events within the same recording.':'Bars show matched observed events.';sw.setAttribute('aria-pressed',String(cur.swap))};
+sw.onclick=function(){cur.swap=!cur.swap;up();cur.sets.forEach(function(f){f()})};
+out.prepend(sw);up();
+requestAnimationFrame(function(){requestAnimationFrame(function(){cur.sets.forEach(function(f){f()})})});
+out.appendChild(h('p','rqrp-small','The blue bar shows the matched CKA, or the shuffled CKA once you swap events. The orange tick always marks the shuffled value, which is the exact expected U-centered linear CKA after shuffling events within each recording. Agreement that remains after the shuffle reflects shared recording context. The gap does not identify a causal effect.'));
+if(co!=='epic'){
+var q=NB.find(function(x){return x.cohort===co&&x.audio===en&&x.text==='mpnet'});
+var bx=h('div','rqrp-box');
+bx.appendChild(h('h3',0,'Top-10 three-way overlap'));
+bx.appendChild(h('p','rqrp-small',q?'The observed fraction is shared edges divided by ten per event, and only audio is shuffled against fixed video and text. Observed overlap is '+pct(q.observed,3)+' versus '+pct(q.within_mean,3)+' after within-recording shuffles (Holm p '+q.holm_p+'). About '+pct(q.cross_observed/q.observed,3)+' of observed overlap lies outside the recording.':'No neighbor row found for this selection.'));
+out.appendChild(bx)}
+out.appendChild(h('h3',0,'Same-recording swap test'));out.appendChild(h('p',0,(co==='ego'?'Chance is 50%. Event pairs from the same recording may overlap.':'Matching event lengths tests whether duration helps distinguish the events. Each restriction changes which pairs qualify.')));
+var cs=co==='ego'?['all']:['all','dur05','dur05_class'],rows=[];
+keys.forEach(function(k){cs.forEach(function(c){var r=S.find(function(x){return x.cohort===co&&x.pair===k&&x.condition===c});if(r)rows.push(r)})});
+var wrap=h('div','rqrp-tw'),t=h('table'),hd=h('tr');
+['Pair','Condition','Correct rate','95% CI','Pairs','Participants'].forEach(function(x){hd.appendChild(h('th',0,x))});
+t.appendChild(h('thead')).appendChild(hd);
+var tb=h('tbody');
+rows.forEach(function(r){var tr=h('tr');
+[nm(r.pair),r.condition==='all'?'All':r.condition==='dur05'?'Duration ratio ≤1.05':'Same class and ratio ≤1.05',pct(r.mean),r.lo===''||r.hi===''?'descriptive':pct(r.lo)+' to '+pct(r.hi),Number(r.n_pairs).toLocaleString('en-US'),r.n_clusters].forEach(function(x){tr.appendChild(h('td',0,x))});tb.appendChild(tr)});
+if(!rows.length){var e=h('tr'),c=h('td',0,'No rows found.');c.colSpan=6;e.appendChild(c);tb.appendChild(e)}
+t.appendChild(tb);wrap.appendChild(t);out.appendChild(wrap);
+}
+ctl.append(seg('Cohort','co',[['ego','Ego4D'],['shard','EPIC video pilot'],['epic','EPIC audio + text']],render),
+seg('Audio encoder','en',[['eat','EAT'],['clap','CLAP']],render));
+render();
+}
+G('./rq12/qc_cka.csv').then(function(a){return Promise.all([a,G('./rq12/qc_strict.csv'),G('./rq12/qc_neighbors.csv')])})
+.then(go).catch(function(e){var p=h('p','rqrp-small','Could not load replication data. '+e.message);p.setAttribute('role','alert');out.replaceChildren(p)})
+.then(function(){if(location.hash==='#replication')sec.scrollIntoView()});
+})();

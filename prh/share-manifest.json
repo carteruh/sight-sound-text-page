@@ -4,7 +4,7 @@
   "analysis": "share-manifest",
   "mode": "public-safe",
   "analytic_only": true,
-  "generated_utc": "2026-12-12T22:05:34Z",
+  "generated_utc": "2026-12-12T22:31:38Z",
   "source_commit": "668c37168657ff93c6ba6fdf5cbb040919358549",
   "source_short_commit": "668c371",
   "git_dirty": false,
@@ -3024,14 +3024,14 @@
   },
   "leak_audit": {
     "passed": true,
-    "files_scanned": 62,
+    "files_scanned": 74,
     "ego4d_narration_matches": 0,
     "media_files_found": 0
   },
   "cloudflare_25mib_compliant": true,
   "max_file_bytes": 6002036,
-  "total_bytes": 22069277,
-  "file_count": 61,
+  "total_bytes": 22528601,
+  "file_count": 73,
   "files": [
     {
       "path": ".nojekyll",
@@ -3140,8 +3140,8 @@
     },
     {
       "path": "paper/figures/manifest.json",
-      "bytes": 10154,
-      "sha256": "501ed49a9c92455f88c8fe5aba997f2779e31b449ac34887afb27963eddd5a56"
+      "bytes": 11990,
+      "sha256": "7914df27143bb592dd86f808e36169c867c9e7de740730dac241136dbed979fc"
     },
     {
       "path": "paper/figures/retrieval.pdf",
@@ -3190,8 +3190,8 @@
     },
     {
       "path": "paper/rq12.js",
-      "bytes": 30184,
-      "sha256": "77faccaa752950459934450fb1fe0dda1f6801e6e9e083ddd1fcddfc002476c3"
+      "bytes": 40518,
+      "sha256": "0921fbc3c251c737c01fc868b880ec8c86d75320fd03d388b779cfd95dbbb1d0"
     },
     {
       "path": "paper/rq12/ambiguity.csv",
@@ -3209,9 +3209,59 @@
       "sha256": "733b63a11149eea8a62d8dbe12b5d4862c046eaa8f4778c1ad327b3ea4f0fde6"
     },
     {
+      "path": "paper/rq12/heldout.csv",
+      "bytes": 2210,
+      "sha256": "e6ab1fecdf5099550bbad265917cd54f509bd8e50c275ef9b4785f0aae3131d9"
+    },
+    {
       "path": "paper/rq12/methods.md",
       "bytes": 6782,
       "sha256": "4696f7a6052901718adac5dabff8c01c3e8800067fa58480f864423e08a57f7a"
+    },
+    {
+      "path": "paper/rq12/neighbors.csv",
+      "bytes": 1199,
+      "sha256": "b00b162cd39952cf2f91edf802e629eb0875c0ffc8ee162f58dfc321478da01b"
+    },
+    {
+      "path": "paper/rq12/qc.csv",
+      "bytes": 599,
+      "sha256": "44084e07cbe854150a27a1989ded17c2950b9bd302d0e7f6e5699e80d20807e6"
+    },
+    {
+      "path": "paper/rq12/qc_cka.csv",
+      "bytes": 2303,
+      "sha256": "f057c192e7b0f240c4b4b7c91c124f6e7f2a710e42c2fc229abe1111764081e9"
+    },
+    {
+      "path": "paper/rq12/qc_local_source.csv",
+      "bytes": 690,
+      "sha256": "efabd366f5d7c3a55eea3c06719f2ca5844511070818fab42402f9d7846167bc"
+    },
+    {
+      "path": "paper/rq12/qc_neighbors.csv",
+      "bytes": 1225,
+      "sha256": "6d08594e137f2227d1fc0fa1ec4ed68061f9953f99e8608e72df6ac82c26ae6b"
+    },
+    {
+      "path": "paper/rq12/qc_strict.csv",
+      "bytes": 8501,
+      "sha256": "f7edffcfaf11016ea8cb3a55397f8f891447ba8b48cabae41bf682e916429b03"
+    },
+    {
+      "path": "paper/rq12/replication.md",
+      "bytes": 7487,
+      "sha256": "6e189db6d03b19bdc7ad94af86f7f1bcac83b0bfa6cace5c0317c9e74059e203"
+    },
+    {
+      "path": "paper/rq12/replication.pdf",
+      "bytes": 34678,
+      "sha256": "8acb11924b9df59a8b54f4b8661f791ca81ae72216fccf6cfb068ca2e48ff7ef"
+    },
+    {
+      "path": "paper/rq12/replication.png",
+      "bytes": 371896,
+      "sha256": "3b5aef154c14a81f34b390e2fe7512b1ce9a5c3a2829764bbcae5bf33a459def"
     },
     {
       "path": "paper/rq12/rq12_agreement_cka.pdf",
@@ -3244,6 +3294,16 @@
       "sha256": "27688cbd6135eb30ae1580ce80e35900aa01f847d214f061d16bf9198d8a274f"
     },
     {
+      "path": "paper/rq12/sensitive.csv",
+      "bytes": 6329,
+      "sha256": "0e8feff5d26ebc7f9c5fdd6e70e0e544c3688c5e405ed16b5b75061c28913d04"
+    },
+    {
+      "path": "paper/rq12/strict.csv",
+      "bytes": 8534,
+      "sha256": "4874722933cc5b473d239dc98062c6d1f6813abf6be2bc44699938431e50c7d7"
+    },
+    {
       "path": "paper/rq12/synchrony.csv",
       "bytes": 2108,
       "sha256": "b45c6aa23e38b2de76dbebb32ef5c2d4c05b4f750e0f126ce17f57b839e01e45"
@@ -3260,8 +3320,8 @@
     },
     {
       "path": "paper/rqdata.js",
-      "bytes": 7391,
-      "sha256": "34d760c879bc0725ab139bd8de70f98b5da8f1fa30d4679c94094c516b5b33a1"
+      "bytes": 8894,
+      "sha256": "7c7fc44e87dffe2a86dcc99dd4008eaf716240da59d9b2043df3f5b087f2d904"
     },
     {
       "path": "paper/samples.js",
@@ -3346,13 +3406,25 @@
       "paper/rq12/ambiguity.csv",
       "paper/rq12/controls.csv",
       "paper/rq12/factors.csv",
+      "paper/rq12/heldout.csv",
       "paper/rq12/methods.md",
+      "paper/rq12/neighbors.csv",
+      "paper/rq12/qc.csv",
+      "paper/rq12/qc_cka.csv",
+      "paper/rq12/qc_local_source.csv",
+      "paper/rq12/qc_neighbors.csv",
+      "paper/rq12/qc_strict.csv",
+      "paper/rq12/replication.md",
+      "paper/rq12/replication.pdf",
+      "paper/rq12/replication.png",
       "paper/rq12/rq12_agreement_cka.pdf",
       "paper/rq12/rq12_agreement_cka.png",
       "paper/rq12/rq12_noise_foscttm.csv",
       "paper/rq12/rq12_noise_foscttm.pdf",
       "paper/rq12/rq12_noise_foscttm.png",
       "paper/rq12/scale.csv",
+      "paper/rq12/sensitive.csv",
+      "paper/rq12/strict.csv",
       "paper/rq12/synchrony.csv",
       "paper/rq12/triads.csv",
       "paper/rq12/verified.csv",

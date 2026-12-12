@@ -1,0 +1,13 @@
+cohort,enc,n,recs,affected_events,affected_recs,max_group,events_in_ge90_recs,recs_full,cross_rec_events,cross_rec_dup_rows
+ego,eat,10000,656,280,111,4,2,1,0,0
+ego,clap,10000,656,280,111,4,2,1,0,0
+ego,vjepa,10000,656,328,133,4,2,1,0,0
+ego,union,10000,656,328,133,4,2,1,0,
+epic,eat,10000,87,551,5,66,0,0,392,64
+epic,clap,10000,87,724,5,716,716,2,716,1
+epic,union,10000,87,724,5,716,716,2,716,
+shard,eat,2703,22,343,2,47,0,0,0,0
+shard,clap,2703,22,493,2,491,491,1,0,0
+shard,vjepa,2703,22,493,2,491,491,1,0,0
+shard,union,2703,22,493,2,491,491,1,0,
+shard,clap&vjepa,2703,22,493,2,,491,1,0,

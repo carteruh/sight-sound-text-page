@@ -263,6 +263,11 @@ export const study = {
       "title": "Retrieval under kitchen noise",
       "pdf": "./rq12/rq12_noise_foscttm.pdf",
       "png": "./rq12/rq12_noise_foscttm.png"
+    },
+    {
+      "title": "Event agreement and duration controls",
+      "pdf": "./rq12/replication.pdf",
+      "png": "./rq12/replication.png"
     }
   ],
   "downloads": [
@@ -301,6 +306,54 @@ export const study = {
     {
       "title": "Pooled sensitivity across recording samples \u00b7 CSV",
       "url": "./rq12/scale.csv"
+    },
+    {
+      "title": "Large-scale analysis and methods \u00b7 Markdown",
+      "url": "./rq12/replication.md"
+    },
+    {
+      "title": "Event swaps and duration controls \u00b7 PDF",
+      "url": "./rq12/replication.pdf"
+    },
+    {
+      "title": "Event swaps and duration controls \u00b7 PNG",
+      "url": "./rq12/replication.png"
+    },
+    {
+      "title": "Filtered held-out geometry \u00b7 CSV",
+      "url": "./rq12/qc_cka.csv"
+    },
+    {
+      "title": "Filtered three-way overlap \u00b7 CSV",
+      "url": "./rq12/qc_neighbors.csv"
+    },
+    {
+      "title": "Neighbors from the same recording \u00b7 CSV",
+      "url": "./rq12/qc_local_source.csv"
+    },
+    {
+      "title": "Assignment with training landmarks and length controls \u00b7 CSV",
+      "url": "./rq12/qc_strict.csv"
+    },
+    {
+      "title": "Repeated feature audit \u00b7 CSV",
+      "url": "./rq12/qc.csv"
+    },
+    {
+      "title": "Unfiltered held-out geometry \u00b7 CSV",
+      "url": "./rq12/heldout.csv"
+    },
+    {
+      "title": "Narration, duration and recording sensitivity \u00b7 CSV",
+      "url": "./rq12/sensitive.csv"
+    },
+    {
+      "title": "Assignment before duplicate exclusions \u00b7 CSV",
+      "url": "./rq12/strict.csv"
+    },
+    {
+      "title": "Overlap before duplicate exclusions \u00b7 CSV",
+      "url": "./rq12/neighbors.csv"
     }
   ]
 };
