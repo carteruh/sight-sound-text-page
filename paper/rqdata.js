@@ -273,6 +273,11 @@ export const study = {
       "title": "Stricter controls",
       "pdf": "./rq12/boundaries.pdf",
       "png": "./rq12/boundaries.png"
+    },
+    {
+      "title": "Layer agreement and retrieval",
+      "pdf": "./rq12/layer_summary.pdf",
+      "png": "./rq12/layer_summary.png"
     }
   ],
   "downloads": [
@@ -407,6 +412,22 @@ export const study = {
     {
       "title": "Single-group assignment and paired transfer differences \u00b7 CSV",
       "url": "./rq12/pool_assignment.csv"
+    },
+    {
+      "title": "Layer agreement and retrieval \u00b7 PDF",
+      "url": "./rq12/layer_summary.pdf"
+    },
+    {
+      "title": "Layer agreement and retrieval \u00b7 PNG",
+      "url": "./rq12/layer_summary.png"
+    },
+    {
+      "title": "Layer selection across 11 model pairs \u00b7 CSV",
+      "url": "./rq12/layer_summary.csv"
+    },
+    {
+      "title": "Language detail across 10 model pairs \u00b7 CSV",
+      "url": "./rq12/text_variants.csv"
     }
   ]
 };

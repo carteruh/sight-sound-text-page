@@ -423,7 +423,7 @@ sec.append(ctl,stat,out);
 sec.appendChild(h('h3',0,'Definition'));
 sec.appendChild(h('p','rqrp-small','We use paired training events as landmarks to match two held-out events from one recording. We score the correct assignment against the swap, with ties worth half and chance at 50%. We average recordings within each participant, then weight participants equally. The 95% participant bootstrap requires at least eight participants. EPIC pairs have a gap of at least 50 ms.'));
 sec.appendChild(h('h3',0,'Data note'));
-var dn=h('p','rqrp-small','Each corpus has 10,000 held-out events before filtering. EPIC video was available for only 2,703 of 10,000. EPIC uses real narration only. All exactly repeated audio or video rows in any available encoder are excluded. In the pilot, 493 shared events were affected for CLAP and vision. CLAP × vision CKA fell from 0.852 to 0.229 on the narrated subset after exclusion. The cause is unknown, so treat the pilot with care.');
+var dn=h('p','rqrp-small','Each corpus has 10,000 held-out events before filtering. These pilot rows are the original first-shard analysis, retained separately. See Stricter controls for updated video coverage. EPIC uses real narration only. All exactly repeated audio or video rows in any available encoder are excluded. In the pilot, 493 shared events were affected for CLAP and vision. CLAP × vision CKA fell from 0.852 to 0.229 on the narrated subset after exclusion. The cause is unknown, so treat the pilot with care.');
 sec.appendChild(dn);
 var d=h('details'),sm=h('summary',0,'Preview the replication report');
 var a1=h('a',0);a1.href='./rq12/replication.pdf';
@@ -513,7 +513,7 @@ T=['Recording and participant','Event duration','Reference transfer'],B='#165eb8
 E=(t,c,x,p)=>{const e=D.createElement(t);if(c)e.className=c;if(x!=null&&x!==0)e.textContent=x;if(p)p.append(e);return e},
 pc=v=>(v*100).toFixed(4)+'%',p1=v=>(v*100).toFixed(1)+'%',hp=v=>(+v).toFixed(3),PL={'eat~vjepa':'EAT × V-JEPA','clap~vjepa':'CLAP × V-JEPA','vjepa~mpnet':'V-JEPA × MPNet'},CL={all:'All candidates',other_recording:'Other recordings',other_participant:'Other participants'},
 csv=t=>{const l=t.trim().split(/\r?\n/),h=l[0].split(',');return l.slice(1).map(r=>{const c=r.split(',');return Object.fromEntries(h.map((k,i)=>[k,c[i]]))})},
-st={v:0,ds:'ego',au:'eat',tc:''},q=[];
+st={v:0,ds:'ego',au:'eat',tc:'',pr:'all'},q=[];
 let d;
 const sec=E('div','rq-q');sec.id='boundaries';
 E('style',0,`#boundaries{scroll-margin-top:5rem;border-top:1px solid #d9dee5;padding:1.2rem 0;font-variant-numeric:tabular-nums;max-width:100%}
@@ -571,13 +571,13 @@ E('p','bd-m',`Queries with a shared neighbor ${r.support_queries}/${r.n}, record
 
 n='Audio correspondence indices are shuffled within each recording over 1999 draws. V-JEPA vision and MPNet text stay fixed. Rows restrict candidates before ranking. Bars share one scale. This is not evidence of shared meaning.'
 }else if(v==1){
-const f=(a,p)=>u.find(r=>r.cohort!='ego'&&r.condition=='all'&&r.analysis==a&&r.pair==p);
+sel('Pairs',[['all','All pairs'],['dur05','Duration ratio ≤1.05'],['dur01','Duration ratio ≤1.01'],['dur05_class','Same sound class, ratio ≤1.05'],['dur05_class_far','Same class, ratio ≤1.05, gap ≥10 s']],'pr');const f=(a,p)=>u.find(r=>r.cohort!='ego'&&r.condition==st.pr&&r.analysis==a&&r.pair==p);
 P.forEach(p=>{const a=f('raw',p),b=f('residual',p),e=E('div','bd-g',0,body);E('strong',0,PL[p],e);
 if(!a||!b)return none(e);
 [[a,'Raw',B],[b,'Duration corrected',O]].forEach(([r,t,c])=>bar(e,t,+r.mean,1,c,p1(r.mean)).append(E('i','bd-x')));
-const dp=(b.mean-a.mean)*100;E('p','bd-m',`Share of times the correct pair beats a swapped pair from the same recording. 50% is chance. Correction changes it by ${dp>0?'+':''}${dp.toFixed(1)} percentage points. ${a.n_pairs} pairs · ${a.n_events} events · ${a.n_recordings} recordings · ${a.n_clusters} clusters · ties ${p1(a.tie_fraction)} raw, ${p1(b.tie_fraction)} corrected`,e);
+const dp=(b.mean-a.mean)*100;E('p','bd-m',`Share of times the correct pair beats a swapped pair from the same recording. 50% is chance. Correction changes it by ${dp>0?'+':''}${dp.toFixed(1)} percentage points. ${a.n_pairs} pairs · ${a.n_events} events · ${a.n_recordings} recordings · ${a.n_clusters} clusters · ties ${p1(a.tie_fraction)} raw, ${p1(b.tie_fraction)} corrected`,e);E('p','bd-m',a.lo&&a.hi&&b.lo&&b.hi?`95% participant-bootstrap intervals, conditional on reference draws. Raw ${p1(a.lo)} to ${p1(a.hi)}. Duration corrected ${p1(b.lo)} to ${p1(b.hi)}.`:'Fewer than eight participants. Descriptive only.',e);
 });
-n='Corrected reduces a duration component, fit on training data from annotated event lengths, in audio and vision. Text is unchanged. Dashed line marks 50% chance. Descriptive only.'
+n='Corrected reduces a duration component, fit on training data from annotated event lengths, in audio and vision. Text is unchanged. Dashed line marks 50% chance. Pairs need a minimum gap of 50 ms. Raw and duration corrected rows use the same pairs for each setting. Changing the filter may change which participants are included. Each fit uses paired training landmarks 5×256. Descriptive only.'
 }else{
 const tcs=[cs[0],s.some(r=>r.cohort=='ego')&&'ego'].filter(Boolean);
 if(!tcs.includes(st.tc))st.tc=tcs[0];
@@ -590,11 +590,56 @@ E('p','bd-m',`Transfer p05–95 range ${p1(t.p05)} to ${p1(t.p95)}. Local broken
 E('p','bd-m',`Transfer ${+t.mean<+l.mean?'falls below':'matches or exceeds'} local references.`,e)});
 n='Each of 20 repeats draws 5×256 paired training landmarks. The range shows spread across draws and is not a confidence interval.'
 }
-E('p','bd-m',n,body);
-E('p','bd-m',`${el} is descriptive with seven participants and uses real narration. Exact repeated audio and vision rows are excluded from every test. CLAP is language-supervised.`,body);
+E('p','bd-m',n,body);const ca=E('a',0,'Results table (CSV)',E('p','bd-m',0,body));ca.href='./rq12/'+['outsider','duration_swap','stability'][v]+'.csv';
+E('p','bd-m',`${el} is descriptive with ${(x=>x?`n = ${x.n} queries from ${x.participants} participants`:'the available rows')(o.find(r=>r.cohort=='epic'&&r.audio=='eat'&&r.candidate=='all'))} and uses real narration. Exact repeated audio and vision rows are excluded from every test. QC exclusions are restricted to the filtered test cohort. CLAP is language-supervised.`,body);
 requestAnimationFrame(()=>requestAnimationFrame(()=>q.forEach(f=>f())))
 }
 Promise.all(['outsider','duration_swap','stability'].map(n=>fetch('./rq12/'+n+'.csv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(csv)))
 .then(a=>{d={o:a[0],u:a[1],s:a[2]};draw();if(location.hash==='#boundaries')requestAnimationFrame(()=>sec.scrollIntoView())})
 .catch(()=>{body.textContent='The result files could not be loaded.'});
+})();
+
+;(function () {
+  var host = document.querySelector('#boundaries');
+  if (!host) return;
+
+  function el(tag, css, text) {
+    var e = document.createElement(tag);
+    if (css) e.style.cssText = css;
+    if (text) e.textContent = text;
+    return e;
+  }
+  function link(href, text) {
+    var a = el('a', 'color:#0b57d0;text-decoration:underline;', text);
+    a.href = href;
+    return a;
+  }
+
+  var p = 'margin:0.8em 0;line-height:1.6;';
+  var d = el('details', 'margin:1.5em 0;padding:0.8em 1.2em;background:#fff;border:1px solid #d9dde3;border-radius:8px;font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:1rem;color:#1f2328;');
+  d.appendChild(el('summary', 'cursor:pointer;font-weight:600;line-height:1.5;', 'Do the same layers maximize agreement and retrieval?'));
+
+  var box = el('div', 'margin-top:0.6em;');
+  box.appendChild(el('p', p, 'On 512 EPIC test events, EAT-base and V-JEPA align most strongly at layers 5 and 9. Paired retrieval peaks at layers 11 and 11. Both choices were made on this test set, so the comparison is exploratory.'));
+
+  var fig = el('figure', 'margin:1em 0;');
+  var a = link('./rq12/layer_summary.pdf');
+  var img = el('img', 'width:100%;height:auto;display:block;');
+  img.src = './rq12/layer_summary.png';
+  img.alt = 'Layer summary figure';
+  a.appendChild(img);
+  fig.appendChild(a);
+  box.appendChild(fig);
+
+  box.appendChild(el('p', p, 'FOSCTTM is the fraction of incorrect matches ranked ahead of the true match. Lower is better.'));
+  box.appendChild(el('p', p, 'Across the same 512 events, switching from verb labels to multi-clause text reduces this error from 32.2% to 26.8% for V-JEPA × MPNet and from 43.6% to 41.3% for EAT-large × MPNet. Unique texts rise from 105 to 475, so this changes more than linguistic detail.'));
+
+  var f = el('p', p);
+  f.appendChild(link('./rq12/layer_summary.csv', 'layer_summary.csv'));
+  f.appendChild(document.createTextNode(' · '));
+  f.appendChild(link('./rq12/text_variants.csv', 'text_variants.csv'));
+  box.appendChild(f);
+
+  d.appendChild(box);
+  host.appendChild(d);
 })();

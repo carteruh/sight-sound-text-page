@@ -200,14 +200,14 @@
       "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
     },
     {
-      "bytes": 48677,
+      "bytes": 51859,
       "path": "rq12.js",
-      "sha256": "1c335673c458ae552802797e3696525c8c39250c127a58ab33800b60fac052d2"
+      "sha256": "80c06f9292759471b6e87b9cbf5522d3387b1612c2510b83cc26534ab6c99bfd"
     },
     {
-      "bytes": 10487,
+      "bytes": 11093,
       "path": "rqdata.js",
-      "sha256": "ff7ae38a305b58617dcc1105384a67b88ae0fc0756e6c610a75067e9519ccb10"
+      "sha256": "8d253a44da4d8c10ab73fe41b6a1c06a9e3258020e20ebdf48c978ac5c7514db"
     },
     {
       "bytes": 4263,
@@ -393,6 +393,26 @@
       "bytes": 23976,
       "path": "rq12/stability.csv",
       "sha256": "029f738f3b535c4b9eb48fd6a152873f2783c352e7c2af0e0abc52460800e4b4"
+    },
+    {
+      "bytes": 1352,
+      "path": "rq12/layer_summary.csv",
+      "sha256": "671b8214c35b84ddd7497ea94fb23b17e0b1f9444e62b88b05422c7cf1898c90"
+    },
+    {
+      "bytes": 39008,
+      "path": "rq12/layer_summary.pdf",
+      "sha256": "90154da4d6a8592b7b90f9613a4c6e4d76f57d11c00385b68a4756e58580c556"
+    },
+    {
+      "bytes": 96278,
+      "path": "rq12/layer_summary.png",
+      "sha256": "bd7706156c56d5a14756a3eb6bc16fd75f5ba777d970b8afd402e8a1b380deac"
+    },
+    {
+      "bytes": 5039,
+      "path": "rq12/text_variants.csv",
+      "sha256": "5fdb60b2350a81480fdfaaa35fd635c7d242fe1edac3a028dc12489f35b3c4b7"
     }
   ],
   "references": [
