@@ -1,0 +1,121 @@
+dataset,encoder,encoder_label,language_supervised,target,snr_label,foscttm_xy_mean,source
+music,eat,EAT,False,vjepa,inf,0.2103,site/prh/scale-gradient.json
+music,eat,EAT,False,vjepa,+20,0.2718,site/prh/scale-gradient.json
+music,eat,EAT,False,vjepa,+10,0.334,site/prh/scale-gradient.json
+music,eat,EAT,False,vjepa,+5,0.3724,site/prh/scale-gradient.json
+music,eat,EAT,False,vjepa,0,0.4194,site/prh/scale-gradient.json
+music,eat,EAT,False,vjepa,-5,0.4553,site/prh/scale-gradient.json
+music,eat,EAT,False,qwen,inf,0.1327,site/prh/scale-gradient.json
+music,eat,EAT,False,qwen,+20,0.1577,site/prh/scale-gradient.json
+music,eat,EAT,False,qwen,+10,0.2357,site/prh/scale-gradient.json
+music,eat,EAT,False,qwen,+5,0.2859,site/prh/scale-gradient.json
+music,eat,EAT,False,qwen,0,0.3438,site/prh/scale-gradient.json
+music,eat,EAT,False,qwen,-5,0.4004,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,vjepa,inf,0.1904,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,vjepa,+20,0.2338,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,vjepa,+10,0.3002,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,vjepa,+5,0.341,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,vjepa,0,0.3838,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,vjepa,-5,0.4222,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,qwen,inf,0.134,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,qwen,+20,0.1402,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,qwen,+10,0.1895,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,qwen,+5,0.2408,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,qwen,0,0.3062,site/prh/scale-gradient.json
+music,eat_large,EAT-Large,False,qwen,-5,0.3532,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,vjepa,inf,0.2314,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,vjepa,+20,0.2846,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,vjepa,+10,0.3186,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,vjepa,+5,0.35,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,vjepa,0,0.3741,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,vjepa,-5,0.4034,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,qwen,inf,0.1359,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,qwen,+20,0.1436,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,qwen,+10,0.1912,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,qwen,+5,0.2284,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,qwen,0,0.2686,site/prh/scale-gradient.json
+music,sslam,SSLAM,False,qwen,-5,0.315,site/prh/scale-gradient.json
+music,clap,CLAP,True,vjepa,inf,0.2103,site/prh/scale-gradient.json
+music,clap,CLAP,True,vjepa,+20,0.2175,site/prh/scale-gradient.json
+music,clap,CLAP,True,vjepa,+10,0.262,site/prh/scale-gradient.json
+music,clap,CLAP,True,vjepa,+5,0.2859,site/prh/scale-gradient.json
+music,clap,CLAP,True,vjepa,0,0.3177,site/prh/scale-gradient.json
+music,clap,CLAP,True,vjepa,-5,0.372,site/prh/scale-gradient.json
+music,clap,CLAP,True,qwen,inf,0.0891,site/prh/scale-gradient.json
+music,clap,CLAP,True,qwen,+20,0.1011,site/prh/scale-gradient.json
+music,clap,CLAP,True,qwen,+10,0.1434,site/prh/scale-gradient.json
+music,clap,CLAP,True,qwen,+5,0.1737,site/prh/scale-gradient.json
+music,clap,CLAP,True,qwen,0,0.209,site/prh/scale-gradient.json
+music,clap,CLAP,True,qwen,-5,0.2624,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,inf,0.225,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,+20,0.2511,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,+10,0.2917,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,+5,0.3197,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,0,0.3506,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,-5,0.3897,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,qwen,inf,0.0846,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,qwen,+20,0.087,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,qwen,+10,0.1109,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,qwen,+5,0.1333,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,qwen,0,0.1908,site/prh/scale-gradient.json
+music,dasheng_tokenizer,Dasheng tokenizer,True,qwen,-5,0.2588,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,vjepa,inf,0.2481,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,vjepa,+20,0.363,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,vjepa,+10,0.4191,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,vjepa,+5,0.4386,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,vjepa,0,0.4493,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,vjepa,-5,0.466,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,qwen,inf,0.2256,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,qwen,+20,0.3355,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,qwen,+10,0.3959,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,qwen,+5,0.4281,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,qwen,0,0.4595,site/prh/scale-gradient.json
+greatest-hits,eat,EAT,False,qwen,-5,0.4786,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,vjepa,inf,0.2432,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,vjepa,+20,0.3728,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,vjepa,+10,0.4322,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,vjepa,+5,0.4542,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,vjepa,0,0.4823,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,vjepa,-5,0.499,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,qwen,inf,0.2063,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,qwen,+20,0.3493,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,qwen,+10,0.4289,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,qwen,+5,0.4508,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,qwen,0,0.4774,site/prh/scale-gradient.json
+greatest-hits,eat_large,EAT-Large,False,qwen,-5,0.4884,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,vjepa,inf,0.2504,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,vjepa,+20,0.3602,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,vjepa,+10,0.4174,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,vjepa,+5,0.4456,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,vjepa,0,0.4768,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,vjepa,-5,0.5052,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,qwen,inf,0.1907,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,qwen,+20,0.2733,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,qwen,+10,0.3609,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,qwen,+5,0.4092,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,qwen,0,0.4474,site/prh/scale-gradient.json
+greatest-hits,sslam,SSLAM,False,qwen,-5,0.4753,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,vjepa,inf,0.2806,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,vjepa,+20,0.2983,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,vjepa,+10,0.3193,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,vjepa,+5,0.3426,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,vjepa,0,0.3756,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,vjepa,-5,0.4164,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,qwen,inf,0.2227,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,qwen,+20,0.2611,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,qwen,+10,0.2883,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,qwen,+5,0.3189,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,qwen,0,0.3587,site/prh/scale-gradient.json
+greatest-hits,clap,CLAP,True,qwen,-5,0.4011,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,inf,0.2424,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,+20,0.2821,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,+10,0.3208,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,+5,0.355,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,0,0.3821,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,vjepa,-5,0.4095,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,qwen,inf,0.1726,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,qwen,+20,0.2654,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,qwen,+10,0.331,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,qwen,+5,0.3769,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,qwen,0,0.4095,site/prh/scale-gradient.json
+greatest-hits,dasheng_tokenizer,Dasheng tokenizer,True,qwen,-5,0.4404,site/prh/scale-gradient.json

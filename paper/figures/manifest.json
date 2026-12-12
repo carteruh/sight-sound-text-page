@@ -100,9 +100,9 @@
       "sha256": "28db524cb721bc94a42610f1c91d809a57bafa3589aee3e60628a1e9954350ea"
     },
     {
-      "bytes": 10834,
+      "bytes": 11191,
       "path": "index.html",
-      "sha256": "4cd826cb5c800791f6c7c2d3faa4447fb5ccf3597f9ffb059ede6c9b92c1956b"
+      "sha256": "f4fd0b36c3d86b26ba3996f275eca5088bfcdc98d955a548c6c9a1bff94a5697"
     },
     {
       "bytes": 15824,
@@ -198,6 +198,81 @@
       "bytes": 14341,
       "path": "figures/inputs/geometry-retrieval.json",
       "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
+    },
+    {
+      "bytes": 30184,
+      "path": "rq12.js",
+      "sha256": "77faccaa752950459934450fb1fe0dda1f6801e6e9e083ddd1fcddfc002476c3"
+    },
+    {
+      "bytes": 7391,
+      "path": "rqdata.js",
+      "sha256": "34d760c879bc0725ab139bd8de70f98b5da8f1fa30d4679c94094c516b5b33a1"
+    },
+    {
+      "bytes": 4263,
+      "path": "rq12/ambiguity.csv",
+      "sha256": "c0db23d7c70f9904b8207daa4a57c84c7ffa6c58e1d1d841ee00d82e23eefd84"
+    },
+    {
+      "bytes": 1937,
+      "path": "rq12/controls.csv",
+      "sha256": "ac8495779620c7f56705dc2c67c62b8b3459934539ea394c00dad9a1b538d340"
+    },
+    {
+      "bytes": 5622,
+      "path": "rq12/factors.csv",
+      "sha256": "733b63a11149eea8a62d8dbe12b5d4862c046eaa8f4778c1ad327b3ea4f0fde6"
+    },
+    {
+      "bytes": 35054,
+      "path": "rq12/rq12_agreement_cka.pdf",
+      "sha256": "55910dfbbba981f517468b23a72bfce7a95093589a995f6de6427c0c9f1da9a7"
+    },
+    {
+      "bytes": 145384,
+      "path": "rq12/rq12_agreement_cka.png",
+      "sha256": "44f6c277a6dc4db0243d2fd150e9895fb6b369a3c59e1170d5504fa91dff68fe"
+    },
+    {
+      "bytes": 9511,
+      "path": "rq12/rq12_noise_foscttm.csv",
+      "sha256": "09e9480a4dc75774e524bc64f7f395f39b9a4efd10e8740f3ddf540c48aa0af3"
+    },
+    {
+      "bytes": 33868,
+      "path": "rq12/rq12_noise_foscttm.pdf",
+      "sha256": "dd2981c2505f5f3611fe386605b808b5e9cced7b079a717874a522d6f6958efa"
+    },
+    {
+      "bytes": 211911,
+      "path": "rq12/rq12_noise_foscttm.png",
+      "sha256": "35178413a0d491aac0d2bbb610f7c4ccabe7a8d9d8f1cddf552c7ba6889eac90"
+    },
+    {
+      "bytes": 573,
+      "path": "rq12/scale.csv",
+      "sha256": "27688cbd6135eb30ae1580ce80e35900aa01f847d214f061d16bf9198d8a274f"
+    },
+    {
+      "bytes": 2108,
+      "path": "rq12/synchrony.csv",
+      "sha256": "b45c6aa23e38b2de76dbebb32ef5c2d4c05b4f750e0f126ce17f57b839e01e45"
+    },
+    {
+      "bytes": 6782,
+      "path": "rq12/methods.md",
+      "sha256": "4696f7a6052901718adac5dabff8c01c3e8800067fa58480f864423e08a57f7a"
+    },
+    {
+      "bytes": 716,
+      "path": "rq12/triads.csv",
+      "sha256": "3240016e48b11dd4cb18f78d2e86b5a51452dbcd8926bc98e3d10d019ad579fe"
+    },
+    {
+      "bytes": 1814,
+      "path": "rq12/verified.csv",
+      "sha256": "6888a4ff4d01f21e8f1f6c5f0cdeb2a43a72367901f5798cc294b59067f831ac"
     }
   ],
   "references": [

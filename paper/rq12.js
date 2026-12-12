@@ -1,0 +1,381 @@
+import {study} from './rqdata.js'
+
+const NS='http://www.w3.org/2000/svg',B='#0070e0',K='#141414',fin=Number.isFinite
+const h=(t,a={},...c)=>{const e=document.createElement(t);for(const k in a)typeof a[k]=='function'?e.addEventListener(k,a[k]):e.setAttribute(k,a[k]);e.append(...c.filter(x=>x!=null));return e}
+const s=(t,a={},x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e}
+const f=v=>fin(v)?(v<0?'−':'+')+Math.abs(v).toFixed(3):'not reported'
+const fp=p=>fin(p)?(p<.001?'below 0.001':p.toFixed(3)):'not reported'
+const ok=u=>{try{const x=new URL(u,location.href);return/^https?:$/.test(x.protocol)?x.href:null}catch{return null}}
+const D={music:'MUSIC','greatest-hits':'Greatest Hits','epic-kitchens':'EPIC-Kitchens',ego4dsounds:'Ego4D Sounds','epic-contact':'EPIC-Contact'}
+const MAIN=['music','greatest-hits','epic-kitchens','ego4dsounds'],SINGLE=['music','ego4dsounds']
+const NM={eat:'EAT',sslam:'SSLAM',vjepa:'V-JEPA',qwen:'Qwen'}
+const COLS=[['Sound–Sight',a=>a+'->vjepa'],['Sound–Text',a=>a+'->qwen'],['Sight–Text',()=>'vjepa->qwen']]
+// ponytail: fixed illustrative permutations, fixed points allowed on purpose
+const PW=[[0,1,2,3,4,5],[1,2,0,5,3,4],[0,2,1,4,3,5],[2,1,0,3,5,4]]
+const PG=[[0,1,2,3,4,5],[3,0,5,1,2,4],[1,4,2,5,0,3],[5,3,1,0,4,2]]
+const rows=Array.isArray(study?.rows)?study.rows:[]
+const MX=Math.max(.05,...rows.map(r=>r.cka).filter(fin))
+const st={audio:'eat',ds:'greatest-hits',col:0,step:0}
+const row=(d,c)=>rows.find(r=>r.dataset==d&&r.pair==COLS[c][1](st.audio))
+const pn=c=>COLS[c][1](st.audio).split('->').map(x=>NM[x]).join(' → ')
+
+const q=new URLSearchParams(location.search),qd=q.get('dataset'),qp=q.get('pair')
+if(MAIN.includes(qd))st.ds=qd
+if(['eat->vjepa','sslam->vjepa','eat->qwen','sslam->qwen','vjepa->qwen'].includes(qp)){const[a,b]=qp.split('->');if(a=='vjepa')st.col=2;else{st.audio=a;st.col=b=='qwen'?1:0}}
+
+let root=document.getElementById('rq-study')
+if(!root){const sec=h('section',{class:'rs-band',id:'findings'},root=h('div',{class:'rs-wrap',id:'rq-study'}))
+const hero=['.rs-hero','#hero','.hero','header'].map(x=>document.querySelector(x)).find(Boolean)
+hero?hero.after(sec):(document.querySelector('main')||document.body).prepend(sec)}
+
+const CSS=`#findings{scroll-margin-top:68px}#rq-study section.rq-q h3{margin:0}#rq-study section.rq-q{margin-top:22px}@media (max-width:600px){
+#regimes code{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;max-width:100%}
+#geometry label:has(select),#rotation label:has(select),#anchors label:has(select),#explorer label:has(select),#anchors div:has(>label>select){display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+#geo-pair-sel,#ch3-pair-sel,#ac-pair-sel,#mq-pair-sel,#mq-clip-select,#nb-query-select{display:block;flex:1 1 100%;width:100%;min-width:0;max-width:100%;box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;text-overflow:ellipsis}
+#rq-study .rq-x:has(table:not(.rq-t)){overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+
+#rq-study .rq-q:first-of-type{margin-top:0}
+
+}
+
+#rq-study{--k:#141414;--b:#0070e0;--r:#e2e2e2;color:var(--k);background:#fff;max-width:1150px;margin:0 auto;padding:0px 20px 18px;font-variant-numeric:tabular-nums}
+#rq-study *{box-sizing:border-box}
+#rq-study .rq-q{border-top:1px solid var(--k);padding-top:14px;margin-top:48px}
+#rq-study .rq-ey{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--b);margin:0}
+#rq-study h2{font-size:clamp(26px,4.2vw,40px);font-weight:500;line-height:1.12;letter-spacing:-.01em;margin:8px 0 16px;max-width:39ch}
+#rq-study h3{font-size:18px;font-weight:500;margin:40px 0 4px}
+#rq-study p,#rq-study li{line-height:1.55;max-width:84ch}
+#rq-study .rq-lead{font-size:18px}
+#rq-study .rq-m{color:var(--muted,#6b6b6b);font-size:13px}
+#rq-study .rq-x{overflow-x:auto;border-top:1px solid var(--r)}
+#rq-study table{border-collapse:collapse;width:100%;min-width:320px}
+#rq-study th,#rq-study td{padding:6px 3px;border-bottom:1px solid var(--r);text-align:left;font-size:13px;font-weight:400;vertical-align:middle}
+#rq-study thead th{vertical-align:bottom}
+#rq-study .rq-c{width:100%;min-height:44px;border:2px solid transparent;font:inherit;color:var(--k);cursor:pointer}
+#rq-study .rq-c.rq-w{color:#fff}
+#rq-study .rq-c[aria-pressed=true]{border-color:var(--k);box-shadow:inset 0 0 0 2px #fff}
+#rq-study sup{font-size:9px;margin-left:2px}
+#rq-study .rq-seg{display:flex;align-items:center;gap:6px;margin:4px 0 12px}
+#rq-study .rq-btn{font:inherit;font-size:13px;padding:6px 14px;min-height:36px;border:1px solid var(--k);background:#fff;color:var(--k);cursor:pointer}
+#rq-study .rq-btn[aria-pressed=true]{background:var(--k);color:#fff}
+#rq-study :focus-visible{outline:2px solid var(--b);outline-offset:2px}
+#rq-study .rq-g{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:16px}
+#rq-study figure{margin:0}
+#rq-study svg{display:block;width:100%;height:auto;overflow:visible}
+#rq-study svg text{font-size:12px;fill:var(--k);font-family:inherit}
+#rq-study .rq-ln{animation:rq-in .6s ease}
+@keyframes rq-in{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){#rq-study .rq-ln{animation:none}}
+#rq-study .rq-tag{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;padding:1px 6px;margin:0 0 8px;color:var(--muted,#6b6b6b)}
+#rq-study th .rq-tag{margin:2px 0 0;display:table}
+#rq-study .rq-ctl{display:flex;gap:6px;margin-top:8px}
+#rq-study .rq-tr{position:relative;height:12px;border-bottom:1px solid var(--r);margin:2px 6px 4px}
+#rq-study .rq-tr i{position:absolute;top:2px;width:9px;height:9px;margin-left:-4.5px;border-radius:50%}
+#rq-study .rq-dm{background:var(--b)}
+#rq-study .rq-dw{background:#fff;border:1.5px solid var(--k)}
+#rq-study a{color:var(--b)}
+#rq-study .rq-f a{display:block;color:inherit;text-decoration:none}
+#rq-study .rq-f a:hover span{color:var(--b)}
+#rq-study .rq-f img{display:block;width:100%;border:1px solid var(--r);margin-bottom:8px}
+#rq-study .rq-st{padding-left:18px;font-size:14px}`
+
+let tm=null
+const stop=()=>{clearInterval(tm);tm=null}
+const segs=[],cells=[],nTd={},thS=[]
+const seg=()=>h('div',{class:'rq-seg',role:'group','aria-label':'Audio model'},h('span',{class:'rq-m','aria-hidden':'true'},'Audio model'),...['eat','sslam'].map(a=>{const b=h('button',{type:'button',class:'rq-btn',click:()=>{st.audio=a;upd()}},NM[a]);segs.push([b,a]);return b}))
+
+const tbl=h('table',{},h('thead',{},h('tr',{},h('th',{scope:'col'},'Dataset'),h('th',{scope:'col'},'n',h('br'),h('span',{class:'rq-m'},'held out')),...COLS.map((c,i)=>h('th',{scope:'col'},c[0],h('br'),thS[i]=h('span',{class:'rq-m'}))))),
+ h('tbody',{},...MAIN.map(d=>h('tr',{},h('th',{scope:'row'},D[d]),nTd[d]=h('td'),...COLS.map((_,c)=>{const b=h('button',{type:'button',class:'rq-c',click:()=>{Object.assign(st,{ds:d,col:c,step:0});upd()}});cells.push([b,d,c]);return h('td',{},b)})))))
+
+const sv=s('svg',{viewBox:'0 0 360 132',role:'img'}),nl=s('svg',{viewBox:'0 0 360 80',role:'img'})
+const cap=h('p',{class:'rq-m'}),note=h('p',{class:'rq-m'}),ttl=h('p',{class:'rq-ey'}),stx=h('ul',{class:'rq-st'})
+const cmp=h('div',{class:'rq-x',tabindex:0,role:'region','aria-label':'Repeated recording comparison'})
+const mv=d=>()=>{stop();st.step=(st.step+d)%4;sch()}
+const pb=h('button',{type:'button',class:'rq-btn',click:()=>{tm?stop():tm=setInterval(()=>{st.step=(st.step+1)%4;sch()},1800);sch()}})
+
+function sch(){
+ const one=SINGLE.includes(st.ds),P=(one?PG:PW)[st.step],X=i=>one?30+i*60:[40,90,140,220,270,320][i],G=one?P.map((_,i)=>[i]):[[0,1,2],[3,4,5]],fx=P.filter((t,i)=>t==i).length
+ sv.replaceChildren(...G.flatMap((g,j)=>[s('rect',{x:X(g[0])-24,y:22,width:X(g.at(-1))-X(g[0])+48,height:102,fill:'none',stroke:'#cfcfcf'}),s('text',{x:X(g[0])-20,y:16},one?'R'+(j+1):'Recording '+'AB'[j])]),
+  ...P.map((t,i)=>s('line',{class:'rq-ln',x1:X(i),y1:46,x2:X(t),y2:100,stroke:t==i?B:K,'stroke-width':t==i?2.2:1.2,'stroke-dasharray':t==i?'none':'4 3'})),
+  ...P.flatMap((_,i)=>[s('circle',{cx:X(i),cy:40,r:7,fill:B}),s('rect',{x:X(i)-7,y:100,width:14,height:14,fill:K})]))
+ const t=`Step ${st.step+1} of 4. `+(st.step?(one?'Global shuffle, links may cross recordings':'Within-recording shuffle, links stay inside their recording')+(fx?` and ${fx} of 6 stay fixed, which a permutation allows`:'')+'.':'Matched. Each link connects two views of the same event.')
+ cap.textContent=t;sv.setAttribute('aria-label','Simulated schematic. '+t)
+ cap.setAttribute('aria-live',tm?'off':'polite');pb.textContent=tm?'Pause':'Play'
+}
+
+function rq2(){
+ const r=row(st.ds,st.col),one=SINGLE.includes(st.ds),c=r?.cka,w=one?null:r?.within
+ ttl.textContent=`Selected · ${D[st.ds]} · ${COLS[st.col][0]} · ${pn(st.col)}`
+ note.textContent=one?`${D[st.ds]} has one clip per recording, so nothing can be shuffled within a recording. Schematic only.`:'Pairs are shuffled only among events of the same recording. Shuffled pairs can still share the object or actor, so the gap cannot isolate physical contact. A small gap does not mean the modalities fail to align.'
+ const vs=[0,c,w].filter(fin),lo=Math.min(...vs),hi=Math.max(...vs,.05),pd=(hi-lo)*.12,X=v=>20+(v-lo+pd)/(hi-lo+2*pd)*320,
+  lab=(v,y,t)=>s('text',{x:X(v),y,'text-anchor':X(v)<80?'start':X(v)>280?'end':'middle'},t)
+ nl.replaceChildren(s('line',{x1:20,x2:340,y1:38,y2:38,stroke:'#bbb'}),s('line',{x1:X(0),x2:X(0),y1:31,y2:45,stroke:K}),lab(0,76,'0 · chance level'),
+  ...(fin(c)&&fin(w)?[s('line',{x1:X(w),x2:X(c),y1:38,y2:38,stroke:B,'stroke-width':6,opacity:.25})]:[]),
+  ...(fin(c)?[s('circle',{cx:X(c),cy:38,r:6,fill:B}),lab(c,22,'matched '+f(c))]:[]),
+  ...(fin(w)?[s('circle',{cx:X(w),cy:38,r:5,fill:'#fff',stroke:K,'stroke-width':1.5}),lab(w,60,'within mean '+f(w))]:[]))
+ nl.setAttribute('aria-label',`Measured. Matched ${f(c)}`+(one?'':`, within-recording mean ${f(w)}`))
+ const L=t=>h('li',{},t)
+ stx.replaceChildren(...(r?[L(`Matched CKA ${f(c)} on ${r.n??'an unreported number of'} held-out clips`),...(one?[]:[L(`Within-recording shuffle mean ${f(w)}, difference ${f(fin(w)?c-w:null)}`),L(`Within-recording p after Holm correction across ten tests ${fp(r.wp)}`),L(`The mean covers all ${r.n??'n/a'} clips. `+(fin(r.movable)?`${r.movable} are eligible to move. Singleton recordings and groups with identical features on either side stay fixed.`:'Movable count not reported.'))])]:[L('No result is reported for this cell.')]))
+}
+
+function cmpR(){
+ const dot=(v,k)=>fin(v)?h('i',{class:k,style:`left:${Math.min(1,Math.max(0,v/MX))*100}%`}):null
+ cmp.replaceChildren(h('table',{},h('thead',{},h('tr',{},h('th',{scope:'col'},'Dataset'),...COLS.map((x,i)=>h('th',{scope:'col'},x[0],h('br'),h('span',{class:'rq-m'},pn(i)))))),
+  h('tbody',{},...['greatest-hits','epic-kitchens','epic-contact'].map(d=>h('tr',{},h('th',{scope:'row'},D[d],d=='epic-contact'?h('span',{class:'rq-tag'},'Supplement'):null),...COLS.map((_,i)=>{const r=row(d,i);return h('td',{},...(r?[h('div',{class:'rq-tr','aria-hidden':'true'},dot(r.cka,'rq-dm'),dot(r.within,'rq-dw')),`${f(r.cka)} → ${f(r.within)}`,h('br'),h('span',{class:'rq-m'},`${d=='epic-contact'?'raw':'Holm'} p ${fp(r.wp)}`)]:['no data']))}))))))
+}
+
+function upd(){
+ segs.forEach(([b,a])=>b.setAttribute('aria-pressed',a==st.audio))
+ thS.forEach((e,i)=>e.textContent=pn(i))
+ for(const d of MAIN){const ns=[...new Set(COLS.map((_,c)=>row(d,c)?.n).filter(fin))];nTd[d].textContent=ns.length?ns.join(' / '):'n/a'}
+ for(const[b,d,c]of cells){const r=row(d,c),v=r?.cka,a=fin(v)?.06+.84*Math.max(0,v)/MX:0,sig=fin(r?.p)&&r.p<.05
+  b.style.background=a?`rgba(0,78,160,${a.toFixed(2)})`:'#fff'
+  b.classList.toggle('rq-w',a>.53)
+  b.setAttribute('aria-pressed',d==st.ds&&c==st.col)
+  b.setAttribute('aria-label',`${D[d]} ${COLS[c][0]} ${pn(c)} CKA ${r?f(v):'no data'}${sig?' Holm significant':''}`)
+  b.replaceChildren(r?f(v):'no data',...(sig?[h('sup',{'aria-hidden':'true'},'◆')]:[]))}
+ rq2();sch();cmpR()
+}
+
+const fig=(study?.figures||[]).slice(0,2).map(g=>{const pdf=ok(g.pdf),png=ok(g.png);return h('figure',{class:'rq-f'},pdf?h('a',{href:pdf,download:''},png?h('img',{src:png,alt:'',loading:'eager'}):null,h('span',{},g.title+' · vector PDF')):h('p',{},g.title+' · PDF not available'))})
+const dl=(study?.downloads||[]).map(d=>{const u=ok(d.url);return h('li',{},u?h('a',{href:u,download:''},d.title):d.title+' · link not available')})
+
+root.replaceChildren(h('style',{},CSS),
+ h('div',{class:'rq-q'},h('p',{class:'rq-ey'},'RQ1 · Cross-modal alignment'),h('h2',{},'What do sight, sound and language share?'),h('p',{class:'rq-lead'},study?.rq1||'Summary not reported.'),seg(),h('div',{class:'rq-x'},tbl),
+  h('p',{class:'rq-m'},'Centered kernel alignment (CKA) shows whether two frozen encoders group held-out clips similarly. No mapping is fit, so chance sits near zero. Darker blue means stronger alignment, on one scale shared by every cell.'),
+  h('p',{class:'rq-m'},'Select a cell to see its recording control below. MUSIC and Greatest Hits use class labels. EPIC and Ego4D use narrations.')),
+ h('div',{class:'rq-q'},h('p',{class:'rq-ey'},'RQ2 · Event specificity'),h('h2',{},'What survives a change of event?'),h('p',{class:'rq-lead'},study?.rq2||'Summary not reported.'),ttl,note,
+  h('div',{class:'rq-g'},
+   h('figure',{},h('p',{class:'rq-tag'},'Simulated schematic · not raw trials'),sv,h('div',{class:'rq-ctl'},pb,h('button',{type:'button',class:'rq-btn',click:mv(3)},'Back'),h('button',{type:'button',class:'rq-btn',click:mv(1)},'Next')),cap,
+    h('p',{class:'rq-m'},'Circles mark first-modality clips and squares mark second-modality clips. Solid blue links are matched pairs, dashed links are shuffled.')),
+   h('figure',{},h('p',{class:'rq-tag'},'Measured'),nl,stx)),
+  h('h3',{},'Greatest Hits, EPIC-Kitchens and EPIC-Contact side by side'),
+  h('p',{class:'rq-m'},'Each cell reads matched → within-recording mean, with the filled dot matched and the open dot shuffled on the RQ1 scale. All datasets are shown for the selected encoder.'),
+  seg(),cmp,
+  h('p',{class:'rq-m'},'EPIC-Contact is a separate-protocol supplement of 505 heldout clips from 41 videos and 6 heldout people. Audio and video share the same variable window length, which could explain part of their agreement. Its p values are raw, from 200 shuffles versus 1000 for the core tests.')),
+ h('div',{class:'rq-q'},h('p',{class:'rq-ey'},'Downloads'),h('h2',{},'Figures and tables'),h('div',{class:'rq-g'},...fig),h('ul',{class:'rq-st'},...dl)))
+
+upd()
+
+;(async()=>{
+const host=document.getElementById('rq-study');
+if(!host)return;
+const old=document.getElementById('rq-noise');
+if(old)old.remove();
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+const rm=window.matchMedia('(prefers-reduced-motion: reduce)');
+
+const css=`
+#rq-noise{box-sizing:border-box;max-width:1150px;min-width:0;margin:2.5rem auto;padding:1.1rem 0 0;border-top:1px solid #141414;background:#fff;color:#141414;font:inherit}
+#rq-noise *{box-sizing:border-box}
+#rq-noise h3{margin:0 0 .5rem;font-size:clamp(1.25rem,2.6vw,1.65rem);font-weight:600;line-height:1.2}
+#rq-noise p{margin:0 0 .6rem;max-width:72ch;font-size:.95rem}
+#rq-noise .rq-ctl{display:flex;flex-wrap:wrap;gap:.7rem 1.1rem;align-items:flex-end;margin:1rem 0 .8rem;padding:.7rem 0;border-top:1px solid #141414;border-bottom:1px solid #141414}
+#rq-noise label{display:flex;flex-direction:column;gap:.15rem;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase}
+#rq-noise select,#rq-noise button{font:inherit;font-size:.9rem;color:#141414;background:#fff;border:1px solid #141414;border-radius:0;padding:.3rem .6rem;cursor:pointer}
+#rq-noise .rq-btns{display:flex;gap:.4rem;margin-left:auto}
+#rq-noise .rq-play{background:#006ac9;border-color:#006ac9;color:#fff;min-width:5rem}
+#rq-noise :focus-visible{outline:2px solid #006ac9;outline-offset:2px}
+#rq-noise .rq-scene{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.2rem 1rem}
+#rq-noise .rq-snr{font-size:1.6rem;font-weight:600;font-variant-numeric:tabular-nums}
+#rq-noise .rq-note{font-size:.8rem;color:#4a4a4a}
+#rq-noise input[type=range]{display:block;width:100%;margin:.5rem 0 0;accent-color:#006ac9;cursor:pointer}
+#rq-noise .rq-ticks{display:flex;justify-content:space-between;padding:0 2px}
+#rq-noise .rq-ticks button{border:0;padding:.15rem .1rem;font-size:.72rem;color:#4a4a4a;background:none}
+#rq-noise .rq-ticks button[aria-current=true]{color:#141414;font-weight:700;text-decoration:underline}
+#rq-noise .rq-row{display:grid;grid-template-columns:minmax(74px,150px) 1fr minmax(58px,92px);gap:.6rem;align-items:center;padding:.4rem 0;border-top:1px solid #dcdcdc}
+#rq-noise .rq-axis{border-top:1px solid #141414;margin-top:.8rem;padding:.2rem 0;font-size:.7rem;color:#4a4a4a}
+#rq-noise .rq-axis .rq-ax{position:relative;height:1.1rem}
+#rq-noise .rq-axis span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+#rq-noise .rq-name{font-size:.88rem;line-height:1.2}
+#rq-noise .rq-sub{display:block;font-size:.68rem;color:#4a4a4a}
+#rq-noise .rq-track{position:relative;height:24px;border-left:1px solid #141414;background:repeating-linear-gradient(90deg,#e4e4e4 0,#e4e4e4 1px,transparent 1px 19.2308%)}
+#rq-noise .rq-track:after{content:"";position:absolute;top:-2px;bottom:-2px;left:96.1538%;border-left:1px dashed #141414}
+#rq-noise .rq-bar{position:absolute;left:0;top:4px;bottom:4px;width:0;background:#006ac9;transition:width .7s cubic-bezier(.3,.7,.2,1)}
+#rq-noise .rq-bar.lang,#rq-noise .rq-sw.lang{background-color:#b5502a;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.4) 0 2px,transparent 2px 6px)}
+#rq-noise .rq-clean{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#141414;transition:left .3s}
+#rq-noise .rq-val{text-align:right;font-variant-numeric:tabular-nums;font-size:.92rem;font-weight:600;line-height:1.15}
+#rq-noise .rq-val small{display:block;font-weight:400;font-size:.68rem;color:#4a4a4a}
+#rq-noise .rq-leg{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;margin:.7rem 0 0;padding-top:.6rem;border-top:1px solid #141414;font-size:.78rem}
+#rq-noise .rq-leg span{display:inline-flex;align-items:center;gap:.4rem}
+#rq-noise .rq-sw{display:inline-block;width:16px;height:10px;background:#006ac9}
+#rq-noise .rq-ln{display:inline-block;width:2px;height:14px;background:#141414}
+#rq-noise .rq-ln.d{width:0;background:none;border-left:1px dashed #141414}
+#rq-noise .rq-cap{margin:1.2rem 0 0;padding-top:.6rem;border-top:1px solid #141414;max-width:78ch;font-size:.85rem}
+#rq-noise .rq-cap b{font-variant:small-caps;letter-spacing:.04em}
+@media (max-width:520px){#rq-noise .rq-row{grid-template-columns:minmax(70px,92px) 1fr 54px;gap:.4rem}#rq-noise .rq-name{font-size:.78rem}#rq-noise .rq-btns{margin-left:0}}
+@media (prefers-reduced-motion:reduce){#rq-noise .rq-bar,#rq-noise .rq-clean{transition:none}}
+`;
+const root=el('section');
+root.id='rq-noise';
+root.appendChild(el('style',null,css));
+root.appendChild(el('h3',null,'How much does background noise hurt retrieval?'));
+root.appendChild(el('p',null,'A paired map is fit on clean data, then tested after adding EPIC ambience to the audio. Each point is the mean across three mixes. FOSCTTM is the fraction of candidates closer than the true match, so 0 is perfect retrieval and 0.5 is chance. Lower is better.'));
+var f=host.querySelector('.rq-f'),q=f&&f.closest('.rq-q');host.insertBefore(root,q&&q.parentNode===host?q:null);
+
+let rows;
+try{
+  const r=await fetch('./rq12/rq12_noise_foscttm.csv');
+  if(!r.ok)throw new Error(r.status);
+  const L=(await r.text()).trim().split(/\r?\n/);
+  const H=L.shift().split(',').map(s=>s.trim());
+  rows=L.filter(Boolean).map(l=>{const c=l.split(',');const o={};H.forEach((h,k)=>o[h]=(c[k]||'').trim());return o;});
+}catch(e){
+  root.appendChild(el('p','rq-note','The noise data could not be loaded.'));
+  return;
+}
+
+const SNR=['inf','+20','+10','+5','0','-5'];
+const SN=['Clean','+20 dB','+10 dB','+5 dB','0 dB','\u22125 dB'];
+const norm=s=>{s=s.toLowerCase().replace(/\s|db/g,'').replace('\u2212','-');return /^\d+$/.test(s)&&s!=='0'?'+'+s:s;};
+const D=new Map(),meta={},dsets=[],tgts=[];
+rows.forEach(o=>{
+  D.set([o.dataset,o.target,o.encoder,norm(o.snr_label)].join('|'),parseFloat(o.foscttm_xy_mean));
+  if(!meta[o.encoder])meta[o.encoder]={label:o.encoder_label||o.encoder,lang:/^(true|1|yes|y)$/i.test(o.language_supervised)};
+  if(!dsets.includes(o.dataset))dsets.push(o.dataset);
+  if(!tgts.includes(o.target))tgts.push(o.target);
+});
+const encs=['eat','sslam','eat_large','clap','dasheng_tokenizer'].filter(e=>meta[e]);
+const dName=d=>d.replace(/[-_]/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+const tName=t=>({vjepa:'V-JEPA',qwen:'Qwen'}[t]||t);
+
+const ctl=el('div','rq-ctl');
+const mkSel=(txt,vals,fmt)=>{const l=el('label',null,txt);const s=el('select');vals.forEach(v=>{const o=el('option',null,fmt(v));o.value=v;s.appendChild(o);});l.appendChild(s);ctl.appendChild(l);return s;};
+const selD=mkSel('Dataset',dsets,dName);if(!/music/i.test(new URLSearchParams(location.search).get('dataset')||''))selD.value='greatest-hits';
+const selT=mkSel('Target',tgts,tName);
+const btns=el('div','rq-btns');
+const play=el('button','rq-play','Play');
+play.type='button';
+const replay=el('button',null,'Replay');
+replay.type='button';
+btns.append(play,replay);
+ctl.appendChild(btns);
+root.appendChild(ctl);
+
+const scene=el('div','rq-scene');
+const snrOut=el('div','rq-snr');
+const note=el('div','rq-note');
+scene.append(snrOut,note);
+root.appendChild(scene);
+const range=el('input');
+range.type='range';range.min=0;range.max=5;range.step=1;range.value=4;
+range.setAttribute('aria-label','Signal-to-noise ratio, clean to \u22125 dB');
+root.appendChild(range);
+const ticks=el('div','rq-ticks');
+const tb=SN.map((s,k)=>{const b=el('button',null,s);b.type='button';b.onclick=()=>{stop();set(k);};ticks.appendChild(b);return b;});
+root.appendChild(ticks);
+
+const axis=el('div','rq-row rq-axis');
+const ax=el('div','rq-ax');
+[0,.1,.2,.3,.4,.5].forEach(v=>{const s=el('span',null,v===.5?'0.5 chance':String(v));s.style.left=(v/.52*100)+'%';if(v===.5)s.style.transform='translateX(-80%)';ax.appendChild(s);});
+axis.append(el('div'),ax,el('div'));
+root.appendChild(axis);
+
+const R=encs.map(e=>{
+  const row=el('div','rq-row');
+  const nm=el('div','rq-name',meta[e].label);
+  nm.appendChild(el('span','rq-sub',meta[e].lang?'language-aligned':'unimodal'));
+  const tr=el('div','rq-track');
+  tr.setAttribute('aria-hidden','true');
+  const bar=el('div','rq-bar'+(meta[e].lang?' lang':''));
+  const cl=el('div','rq-clean');
+  tr.append(bar,cl);
+  const val=el('div','rq-val');
+  row.append(nm,tr,val);
+  root.appendChild(row);
+  return {e,bar,cl,val};
+});
+
+const leg=el('div','rq-leg');
+const lg=(sw,t)=>{const s=el('span');s.append(sw,document.createTextNode(t));leg.appendChild(s);};
+lg(el('i','rq-sw'),'Unimodal audio encoder (EAT, SSLAM, EAT large)');
+const sl=el('i','rq-sw lang');
+lg(sl,'Language-aligned (CLAP, Dasheng tokenizer)');
+lg(el('i','rq-ln'),'Same encoder, clean');
+lg(el('i','rq-ln d'),'Chance (0.5)');
+root.appendChild(leg);
+
+const cap=el('p','rq-cap');
+cap.append(el('b',null,'Separate intervention. '),document.createTextNode('At 0 dB on Greatest Hits, reusing a background within each recording raises EAT\u2013video CKA from 0.015 to 0.085. Within-recording retrieval stays near chance (0.495 vs 0.498) when the map is refit with noisy audio.'));
+root.appendChild(cap);
+
+let i=4,timer=null;
+const pct=v=>Math.max(0,Math.min(1,v/.52))*100+'%';
+function render(){
+  const d=selD.value,t=selT.value;
+  R.forEach(r=>{
+    const v=D.get([d,t,r.e,SNR[i]].join('|')),c=D.get([d,t,r.e,'inf'].join('|'));
+    const ok=Number.isFinite(v);
+    r.bar.style.width=ok?pct(v):'0%';
+    r.cl.style.left=Number.isFinite(c)?pct(c):'0%';
+    r.cl.style.display=Number.isFinite(c)?'':'none';
+    r.val.textContent=ok?v.toFixed(3):'n/a';
+    if(ok&&Number.isFinite(c)){const s=el('small',null,i?(v-c>=0?'+':'\u2212')+Math.abs(v-c).toFixed(3):'reference');r.val.appendChild(s);}
+  });
+}
+function set(n){
+  i=n;range.value=n;
+  range.setAttribute('aria-valuetext',SN[n]);
+  snrOut.textContent=n?'SNR '+SN[n]:'Clean';
+  note.textContent=n?'EPIC ambience added to the audio':'No added noise';
+  tb.forEach((b,k)=>k===n?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+  render();
+}
+function stop(){clearTimeout(timer);timer=null;play.textContent='Play';}
+function step(){
+  set(i+1);
+  if(i>=5)stop();else timer=setTimeout(step,rm.matches?1400:1000);
+}
+function start(){
+  play.textContent='Pause';
+  timer=setTimeout(step,rm.matches?1000:600);
+}
+play.onclick=()=>{
+  if(timer){stop();return;}
+  if(i>=5)set(0);
+  start();
+};
+replay.onclick=()=>{stop();set(0);start();};
+range.oninput=()=>{stop();set(+range.value);};
+selD.onchange=selT.onchange=render;
+set(4);
+})();
+
+;(()=>{
+const R=document.getElementById('rq-study');if(!R)return;
+const qs=R.querySelectorAll('.rq-q'),last=qs[qs.length-1];if(!last)return;
+const S=document.createElement('style');
+S.textContent='#rq-study .rq-t{border-collapse:collapse;font-size:.86em;margin:.4em 0;width:100%}#rq-study .rq-t th,#rq-study .rq-t td{padding:.22em .6em;text-align:right;border-bottom:1px solid rgba(128,128,128,.25);white-space:nowrap}#rq-study .rq-t th:first-child,#rq-study .rq-t td:first-child{text-align:left}#rq-study .rq-t thead th{border-bottom:1.5px solid currentColor;font-weight:600}#rq-study .rq-d summary{cursor:pointer;font-size:.92em;margin:.3em 0}#rq-study .rq-d .rq-m{margin:.3em 0}';
+R.appendChild(S);
+const T=(h,rows)=>'<div class="rq-x"><table class="rq-t"><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const sec=(title,take,sum,body,note)=>{
+const s=document.createElement('section');s.className='rq-q';
+s.innerHTML='<h3>'+title+'</h3><p class="rq-m">'+take+'</p><details class="rq-d"><summary>'+sum+'</summary>'+body+'<p class="rq-m">'+note+'</p></details>';
+last.parentNode.insertBefore(s,last)};
+sec('Do all three modalities share the same neighbors?','Only EAT on EPIC clears the 5% Holm threshold across four tests (3.86% matched versus 2.57% shuffled).','Show table',T(['Corpus','EAT','SSLAM'],[['Music','14.25','14.44'],['Greatest Hits','14.73 vs 14.21 (p .440)','16.00 vs 15.00 (p .245)'],['EPIC','3.86 vs 2.57 (p .040)','3.25 vs 3.05 (p .440)'],['Ego4D','5.80','4.60']]),'Each value is the percent of top-10 neighbors shared across audio, sight, and text at once. EAT and SSLAM are each paired with fixed V-JEPA for sight and Qwen for text. Matched overlap is compared with a within-recording audio shuffle that keeps sight and text fixed, using 1999 draws. Ties count as fractions. Singleton groups cannot be shuffled, so Music and Ego4D have no within comparison. The p values are Holm adjusted across the four tests. Rankings across corpora are not meaningful because n differs.'),sec('Greatest Hits class preference',
+'For the same material, EAT ranks a matching action higher 63% of the time. Across actions, V-JEPA ranks a matching material higher 79% of the time.',
+'Same-label ranking by cosine, n = 63 across 23 recordings',
+T(['Check','EAT','SSLAM','V-JEPA'],[
+['Action at fixed material','.627 [.548, .708]','.638 [.573, .702]','.480 [.417, .541]'],
+['Material across actions','.599 [.536, .659]','.596 [.539, .655]','.794 [.736, .849]']]),
+'Values give the probability that a same-label train clip outranks an other-label clip by cosine, with chance at .5. Entries are mean class preference with bootstrap 95% intervals conditioned on the gallery. Text encoders are excluded because labels are verbalized.');
+sec('Signal timing',
+'Motion and audio change line up at the same moment more than at nearby moments only in Greatest Hits. In the other corpora the 95% intervals include zero.',
+'Video change against audio spectral flux, lag-corrected correlation',
+T(['Corpus','n','Δ correlation','95% CI'],[
+['Greatest Hits','63/23','.223','[.075, .371]'],
+['EPIC','83/37','.015','[−.084, .119]'],
+['Ego4D sounds','49/49','−.059','[−.129, .006]'],
+['MUSIC','40/40','−.015','[−.083, .050]']]),
+'Δ correlation is the correlation at zero lag minus the mean correlation at ±320 ms. Video change is a camera-translation-compensated motion proxy. n gives clips / recordings. No learned embeddings or contact timestamps are used. Intervals are bootstrap 95% across recordings. One Ego4D sounds cut is excluded.');
+sec('Does the narration describe one event?','On EPIC, events with a single overlapping narration show a larger paired gain than events with multiple narrations. This is descriptive only.','Show details',T(['Narration','Paired minus mismatched [95% CI]','n','Recordings'],[['Single overlapping','+.061 [.032,.095]','46/49','27'],['Multiple','+.013 [−.030,.063]','32/34','19']]),'Pearson correlation between the EAT and Qwen similarity profiles against the paired training anchors, on EPIC. Mismatch is the mean over the other events of the same recording, in both directions. n is eligible / total. Sensitivity only, with no significance test for the subgroup difference.'),
+sec('Pooled stress test',
+'Matched events show higher CKA than other events from the same source in every pair, though the gaps are small.',
+'Matched against other event within source, CKA by encoder pair',
+T(['Dataset','Encoder pair','Matched → other','Gap','5–95% range'],[
+['Ego4D union 51,376','EAT × V-JEPA','.128 → .106','+.022','[.008, .037]'],
+['Ego4D union 51,376','EAT × MPNet','.074 → .063','+.011','[.002, .021]'],
+['Ego4D union 51,376','V-JEPA × MPNet','.137 → .109','+.027','[.016, .038]'],
+['EPIC 50,000','EAT × Qwen','.018 → .001','+.017','[.008, .030]']]),
+'Each corpus uses 128 draws of 192 eligible recordings with two events each, pooled across recordings. Ranges describe draw variability and are not confidence intervals. Text encoders differ across corpora and event windows may overlap.');
+})();
