@@ -503,3 +503,98 @@ G('./rq12/qc_cka.csv').then(function(a){return Promise.all([a,G('./rq12/qc_stric
 .then(go).catch(function(e){var p=h('p','rqrp-small','Could not load replication data. '+e.message);p.setAttribute('role','alert');out.replaceChildren(p)})
 .then(function(){if(location.hash==='#replication')sec.scrollIntoView()});
 })();
+
+;(function(){
+const D=document,R=D.getElementById('replication');
+if(!R)return;
+const L={pilot:'EPIC pilot',partial:'EPIC subset',full:'EPIC',ego:'Ego4D',epic:'EPIC'},
+P=['eat~vjepa','clap~vjepa','vjepa~mpnet'],C=['all','other_recording','other_participant'],
+T=['Recording and participant','Event duration','Reference transfer'],B='#165eb8',O='#bf5700',
+E=(t,c,x,p)=>{const e=D.createElement(t);if(c)e.className=c;if(x!=null&&x!==0)e.textContent=x;if(p)p.append(e);return e},
+pc=v=>(v*100).toFixed(4)+'%',p1=v=>(v*100).toFixed(1)+'%',hp=v=>(+v).toFixed(3),PL={'eat~vjepa':'EAT × V-JEPA','clap~vjepa':'CLAP × V-JEPA','vjepa~mpnet':'V-JEPA × MPNet'},CL={all:'All candidates',other_recording:'Other recordings',other_participant:'Other participants'},
+csv=t=>{const l=t.trim().split(/\r?\n/),h=l[0].split(',');return l.slice(1).map(r=>{const c=r.split(',');return Object.fromEntries(h.map((k,i)=>[k,c[i]]))})},
+st={v:0,ds:'ego',au:'eat',tc:''},q=[];
+let d;
+const sec=E('div','rq-q');sec.id='boundaries';
+E('style',0,`#boundaries{scroll-margin-top:5rem;border-top:1px solid #d9dee5;padding:1.2rem 0;font-variant-numeric:tabular-nums;max-width:100%}
+#boundaries *{box-sizing:border-box;min-width:0}
+#boundaries .bd-t{display:flex;flex-wrap:wrap;gap:.3rem;margin:.8rem 0}
+#boundaries .bd-t button{font:inherit;font-size:.85rem;padding:.35rem .7rem;background:#fff;border:1px solid ${B};color:${B};cursor:pointer}
+#boundaries .bd-t button[aria-selected=true]{background:${B};color:#fff}
+#boundaries :focus-visible{outline:2px solid ${O};outline-offset:2px}
+#boundaries .bd-c{display:flex;flex-wrap:wrap;gap:.6rem 1rem;font-size:.85rem}
+#boundaries select{font:inherit;margin-left:.3rem;max-width:100%}
+#boundaries .bd-g{border-top:1px solid #d9dee5;padding:.6rem 0}
+#boundaries strong{display:block}
+#boundaries .bd-r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.1rem .6rem;align-items:center;font-size:.85rem;margin:.2rem 0}
+#boundaries .bd-r>span:first-child{grid-column:1/-1}
+#boundaries .bd-k{position:relative;height:.6rem;background:#eef1f5}
+#boundaries .bd-f{height:100%;width:0;transition:width .6s ease}
+#boundaries .bd-n{white-space:nowrap}
+#boundaries .bd-m{font-size:.8rem;color:#444;margin:.2rem 0}
+#boundaries .bd-x{position:absolute;top:-2px;bottom:-2px;left:50%;border-left:1px dashed #333}
+#boundaries img{max-width:100%;height:auto}
+@media(prefers-reduced-motion:reduce){#boundaries .bd-f{transition:none}}`,sec);
+E('div','rq-ey','Stricter controls',sec);
+E('h2',0,'Does agreement travel beyond the recording?',sec);
+E('p',0,'Three checks ask whether audio, vision and text keep agreeing once easier explanations are removed.',sec);
+const tl=E('div','bd-t',0,sec),ct=E('div','bd-c',0,sec),body=E('div',0,0,sec),ft=E('p','bd-m',0,sec);
+tl.setAttribute('role','tablist');body.setAttribute('role','tabpanel');
+E('p','bd-m','Loading…',body);
+[['PDF','./rq12/boundaries.pdf'],['Markdown','./rq12/boundaries.md']].forEach(([t,h])=>{const a=E('a',0,t,ft);a.href=h;ft.append(' ')});
+const dt=E('details',0,0,sec);E('summary',0,'Figure',dt);
+const im=E('img',0,0,dt);im.src='./rq12/boundaries.png';im.alt='Figure summarizing the stricter controls';
+R.before(sec);
+const j=D.querySelector('.rqrp-jump a');
+if(j){const a=E('a',j.className,'Stricter controls');a.href='#boundaries';a.style.fontSize='.85em';j.after(' ',a)}
+const tb=T.map((t,i)=>{const b=E('button',0,t,tl);b.type='button';b.setAttribute('role','tab');b.onclick=()=>go(i);
+b.onkeydown=e=>{const x={ArrowRight:1,ArrowLeft:2}[e.key];if(x){e.preventDefault();go((i+x)%3);tb[(i+x)%3].focus()}};return b});
+const go=i=>{st.v=i;draw()},
+sel=(t,o,k)=>{const l=E('label',0,t,ct),s=E('select',0,0,l);o.forEach(([v,x])=>{E('option',0,x,s).value=v});s.value=st[k];s.onchange=()=>{st[k]=s.value;draw()}},
+bar=(p,t,v,m,c,x)=>{const r=E('div','bd-r',0,p);E('span',0,t,r);const k=E('div','bd-k',0,r),f=E('div','bd-f',0,k);f.style.background=c;E('span','bd-n',x,r);q.push(()=>f.style.width=Math.max(0,Math.min(100,v/m*100))+'%');return k},
+none=e=>E('p','bd-m','No row in file.',e);
+function draw(){
+if(!d)return;
+tb.forEach((b,i)=>{b.setAttribute('aria-selected',i==st.v);b.tabIndex=i==st.v?0:-1});
+ct.textContent='';body.textContent='';q.length=0;
+const {o,u,s}=d,v=st.v,cs=[...new Set(s.filter(r=>r.cohort!='ego').map(r=>r.cohort))],el=L[cs[0]]||'EPIC';let n;
+E('h3',0,T[v],body);
+if(v==0){
+sel('Dataset',[['ego','Ego4D'],['epic',el]],'ds');sel('Audio',[['eat','EAT'],['clap','CLAP']],'au');
+const rs=C.map(c=>o.find(r=>r.cohort==st.ds&&r.audio==st.au&&r.candidate==c)),
+m=Math.max(1e-9,...rs.flatMap(r=>r?[+r.observed,+r.within_mean]:[]));
+const r0=rs.find(Boolean);E('p',0,`Overlap is the share of top-10 neighbor slots that audio, vision and text have in common. It is compared with the same measure after audio correspondence indices are shuffled within each recording.`,body);if(r0)E('p','bd-m',`${st.ds=='ego'?'Ego4D':el}: ${r0.n} queries · ${r0.recordings} recordings · ${r0.participants} participants`,body);
+rs.forEach((r,i)=>{const e=E('div','bd-g',0,body);E('strong',0,CL[C[i]],e);
+if(!r)return none(e);
+bar(e,'Observed',+r.observed,m,B,pc(r.observed));bar(e,'Within-recording shuffle mean',+r.within_mean,m,O,pc(r.within_mean));
+E('p','bd-m',`Queries with a shared neighbor ${r.support_queries}/${r.n}, recordings with one ${r.support_recs}/${r.recordings} · Holm p ${hp(r.holm_p)}`,e)});
+
+n='Audio correspondence indices are shuffled within each recording over 1999 draws. V-JEPA vision and MPNet text stay fixed. Rows restrict candidates before ranking. Bars share one scale. This is not evidence of shared meaning.'
+}else if(v==1){
+const f=(a,p)=>u.find(r=>r.cohort!='ego'&&r.condition=='all'&&r.analysis==a&&r.pair==p);
+P.forEach(p=>{const a=f('raw',p),b=f('residual',p),e=E('div','bd-g',0,body);E('strong',0,PL[p],e);
+if(!a||!b)return none(e);
+[[a,'Raw',B],[b,'Duration corrected',O]].forEach(([r,t,c])=>bar(e,t,+r.mean,1,c,p1(r.mean)).append(E('i','bd-x')));
+const dp=(b.mean-a.mean)*100;E('p','bd-m',`Share of times the correct pair beats a swapped pair from the same recording. 50% is chance. Correction changes it by ${dp>0?'+':''}${dp.toFixed(1)} percentage points. ${a.n_pairs} pairs · ${a.n_events} events · ${a.n_recordings} recordings · ${a.n_clusters} clusters · ties ${p1(a.tie_fraction)} raw, ${p1(b.tie_fraction)} corrected`,e);
+});
+n='Corrected reduces a duration component, fit on training data from annotated event lengths, in audio and vision. Text is unchanged. Dashed line marks 50% chance. Descriptive only.'
+}else{
+const tcs=[cs[0],s.some(r=>r.cohort=='ego')&&'ego'].filter(Boolean);
+if(!tcs.includes(st.tc))st.tc=tcs[0];
+sel('Test cohort',tcs.map(c=>[c,c=='ego'?'Ego4D':el]),'tc');
+const f=(p,t)=>s.find(r=>r.cohort==st.tc&&r.condition=='all'&&r.pair==p&&r.type==t);
+P.forEach(p=>{const l=f(p,'local'),t=f(p,'transfer'),b=f(p,'local_broken'),e=E('div','bd-g',0,body);E('strong',0,PL[p],e);
+if(!l||!t)return none(e);
+bar(e,'Local references',+l.mean,1,B,p1(l.mean));bar(e,'Transfer references from other corpus',+t.mean,1,O,p1(t.mean));
+E('p','bd-m',`Transfer p05–95 range ${p1(t.p05)} to ${p1(t.p95)}. Local broken pairing ${b?p1(b.mean):'not in file'}. ${l.n_repeats} repeats · ${l.n_pairs} pairs · ${l.n_recordings} recordings · ${l.n_participants} participants`,e);
+E('p','bd-m',`Transfer ${+t.mean<+l.mean?'falls below':'matches or exceeds'} local references.`,e)});
+n='Each of 20 repeats draws 5×256 paired training landmarks. The range shows spread across draws and is not a confidence interval.'
+}
+E('p','bd-m',n,body);
+E('p','bd-m',`${el} is descriptive with seven participants and uses real narration. Exact repeated audio and vision rows are excluded from every test. CLAP is language-supervised.`,body);
+requestAnimationFrame(()=>requestAnimationFrame(()=>q.forEach(f=>f())))
+}
+Promise.all(['outsider','duration_swap','stability'].map(n=>fetch('./rq12/'+n+'.csv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(csv)))
+.then(a=>{d={o:a[0],u:a[1],s:a[2]};draw();if(location.hash==='#boundaries')requestAnimationFrame(()=>sec.scrollIntoView())})
+.catch(()=>{body.textContent='The result files could not be loaded.'});
+})();

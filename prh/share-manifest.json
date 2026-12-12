@@ -4,7 +4,7 @@
   "analysis": "share-manifest",
   "mode": "public-safe",
   "analytic_only": true,
-  "generated_utc": "2026-12-12T22:31:38Z",
+  "generated_utc": "2026-12-12T23:10:45Z",
   "source_commit": "668c37168657ff93c6ba6fdf5cbb040919358549",
   "source_short_commit": "668c371",
   "git_dirty": false,
@@ -3024,14 +3024,14 @@
   },
   "leak_audit": {
     "passed": true,
-    "files_scanned": 74,
+    "files_scanned": 86,
     "ego4d_narration_matches": 0,
     "media_files_found": 0
   },
   "cloudflare_25mib_compliant": true,
   "max_file_bytes": 6002036,
-  "total_bytes": 22528601,
-  "file_count": 73,
+  "total_bytes": 23220223,
+  "file_count": 85,
   "files": [
     {
       "path": ".nojekyll",
@@ -3140,8 +3140,8 @@
     },
     {
       "path": "paper/figures/manifest.json",
-      "bytes": 11990,
-      "sha256": "7914df27143bb592dd86f808e36169c867c9e7de740730dac241136dbed979fc"
+      "bytes": 13851,
+      "sha256": "18be06d9d860c424b4a453e628d174203a403d89d64271cfa68a3609d37b0866"
     },
     {
       "path": "paper/figures/retrieval.pdf",
@@ -3190,8 +3190,8 @@
     },
     {
       "path": "paper/rq12.js",
-      "bytes": 40518,
-      "sha256": "0921fbc3c251c737c01fc868b880ec8c86d75320fd03d388b779cfd95dbbb1d0"
+      "bytes": 48677,
+      "sha256": "1c335673c458ae552802797e3696525c8c39250c127a58ab33800b60fac052d2"
     },
     {
       "path": "paper/rq12/ambiguity.csv",
@@ -3199,9 +3199,44 @@
       "sha256": "c0db23d7c70f9904b8207daa4a57c84c7ffa6c58e1d1d841ee00d82e23eefd84"
     },
     {
+      "path": "paper/rq12/boundaries.md",
+      "bytes": 5765,
+      "sha256": "b2fe6a59225a9e2927e66728518c06f0a720da868d995735b8edf0508a36f338"
+    },
+    {
+      "path": "paper/rq12/boundaries.pdf",
+      "bytes": 32547,
+      "sha256": "f2ab671d45b2ebcfcc90ea09ba469eb744daf2c5ae1d6ca6d0ea7dda6356fc4a"
+    },
+    {
+      "path": "paper/rq12/boundaries.png",
+      "bytes": 400732,
+      "sha256": "fb8041bfd9d888230bf18ed41c40ba8eb8df17a976a674f705683e47cea33f44"
+    },
+    {
       "path": "paper/rq12/controls.csv",
       "bytes": 1937,
       "sha256": "ac8495779620c7f56705dc2c67c62b8b3459934539ea394c00dad9a1b538d340"
+    },
+    {
+      "path": "paper/rq12/draw_groups.csv",
+      "bytes": 168773,
+      "sha256": "7995cd3bc46fe898e06ff040efd3a338d98687bbba38f4debee36efde760464e"
+    },
+    {
+      "path": "paper/rq12/duration.csv",
+      "bytes": 366,
+      "sha256": "f6c80acc6f97a9d5279f960a6165be3891bc17ecce1a299c0b3c74c81b96e3b9"
+    },
+    {
+      "path": "paper/rq12/duration_cka.csv",
+      "bytes": 1454,
+      "sha256": "7770848bfc0615b981cf8d7c9f86600204ef8d105c1852f168425815490ea8e9"
+    },
+    {
+      "path": "paper/rq12/duration_swap.csv",
+      "bytes": 18079,
+      "sha256": "ed5f9159cbd3b8d6fff5ce84de6faad1b7a046ebcbc389b1519fc660c81ec944"
     },
     {
       "path": "paper/rq12/factors.csv",
@@ -3222,6 +3257,26 @@
       "path": "paper/rq12/neighbors.csv",
       "bytes": 1199,
       "sha256": "b00b162cd39952cf2f91edf802e629eb0875c0ffc8ee162f58dfc321478da01b"
+    },
+    {
+      "path": "paper/rq12/outsider.csv",
+      "bytes": 2058,
+      "sha256": "f0c593402538346bbfb870748b9af3d2f4b901e036639cf21c0942f8d683051e"
+    },
+    {
+      "path": "paper/rq12/pool_assignment.csv",
+      "bytes": 21257,
+      "sha256": "8150ef4bec52ce405b6df3a9819f16b99aa1c91850c019e478ef9a784f276c20"
+    },
+    {
+      "path": "paper/rq12/pool_cka.csv",
+      "bytes": 4632,
+      "sha256": "9a0dcfd4b9bf87c0bfab7a4109f8b0c7c128ba1956905a6f8f8de5c7e97e6ac6"
+    },
+    {
+      "path": "paper/rq12/pool_coverage.csv",
+      "bytes": 370,
+      "sha256": "752c921724b94e2aa8dcbbd4bae2269ee949acd652e505e7c8c4fc587324bc44"
     },
     {
       "path": "paper/rq12/qc.csv",
@@ -3299,6 +3354,11 @@
       "sha256": "0e8feff5d26ebc7f9c5fdd6e70e0e544c3688c5e405ed16b5b75061c28913d04"
     },
     {
+      "path": "paper/rq12/stability.csv",
+      "bytes": 23976,
+      "sha256": "029f738f3b535c4b9eb48fd6a152873f2783c352e7c2af0e0abc52460800e4b4"
+    },
+    {
       "path": "paper/rq12/strict.csv",
       "bytes": 8534,
       "sha256": "4874722933cc5b473d239dc98062c6d1f6813abf6be2bc44699938431e50c7d7"
@@ -3320,8 +3380,8 @@
     },
     {
       "path": "paper/rqdata.js",
-      "bytes": 8894,
-      "sha256": "7c7fc44e87dffe2a86dcc99dd4008eaf716240da59d9b2043df3f5b087f2d904"
+      "bytes": 10487,
+      "sha256": "ff7ae38a305b58617dcc1105384a67b88ae0fc0756e6c610a75067e9519ccb10"
     },
     {
       "path": "paper/samples.js",
@@ -3404,11 +3464,22 @@
     "files": [
       "paper/rq12.js",
       "paper/rq12/ambiguity.csv",
+      "paper/rq12/boundaries.md",
+      "paper/rq12/boundaries.pdf",
+      "paper/rq12/boundaries.png",
       "paper/rq12/controls.csv",
+      "paper/rq12/draw_groups.csv",
+      "paper/rq12/duration.csv",
+      "paper/rq12/duration_cka.csv",
+      "paper/rq12/duration_swap.csv",
       "paper/rq12/factors.csv",
       "paper/rq12/heldout.csv",
       "paper/rq12/methods.md",
       "paper/rq12/neighbors.csv",
+      "paper/rq12/outsider.csv",
+      "paper/rq12/pool_assignment.csv",
+      "paper/rq12/pool_cka.csv",
+      "paper/rq12/pool_coverage.csv",
       "paper/rq12/qc.csv",
       "paper/rq12/qc_cka.csv",
       "paper/rq12/qc_local_source.csv",
@@ -3424,6 +3495,7 @@
       "paper/rq12/rq12_noise_foscttm.png",
       "paper/rq12/scale.csv",
       "paper/rq12/sensitive.csv",
+      "paper/rq12/stability.csv",
       "paper/rq12/strict.csv",
       "paper/rq12/synchrony.csv",
       "paper/rq12/triads.csv",

@@ -268,6 +268,11 @@ export const study = {
       "title": "Event agreement and duration controls",
       "pdf": "./rq12/replication.pdf",
       "png": "./rq12/replication.png"
+    },
+    {
+      "title": "Stricter controls",
+      "pdf": "./rq12/boundaries.pdf",
+      "png": "./rq12/boundaries.png"
     }
   ],
   "downloads": [
@@ -354,6 +359,54 @@ export const study = {
     {
       "title": "Overlap before duplicate exclusions \u00b7 CSV",
       "url": "./rq12/neighbors.csv"
+    },
+    {
+      "title": "Stricter controls \u00b7 Methods and interpretation",
+      "url": "./rq12/boundaries.md"
+    },
+    {
+      "title": "Duration, transfer and recording controls \u00b7 PDF",
+      "url": "./rq12/boundaries.pdf"
+    },
+    {
+      "title": "Duration, transfer and recording controls \u00b7 PNG",
+      "url": "./rq12/boundaries.png"
+    },
+    {
+      "title": "Coverage and train\u2013test collisions \u00b7 CSV",
+      "url": "./rq12/pool_coverage.csv"
+    },
+    {
+      "title": "Pooled EPIC geometry and constrained null \u00b7 CSV",
+      "url": "./rq12/pool_cka.csv"
+    },
+    {
+      "title": "Duration prediction probes \u00b7 CSV",
+      "url": "./rq12/duration.csv"
+    },
+    {
+      "title": "Geometry after adjusting for duration \u00b7 CSV",
+      "url": "./rq12/duration_cka.csv"
+    },
+    {
+      "title": "Event matching after adjusting for duration \u00b7 CSV",
+      "url": "./rq12/duration_swap.csv"
+    },
+    {
+      "title": "Three-way overlap across recordings and participants \u00b7 CSV",
+      "url": "./rq12/outsider.csv"
+    },
+    {
+      "title": "Transfer across corpora and variation across reference sets \u00b7 CSV",
+      "url": "./rq12/stability.csv"
+    },
+    {
+      "title": "All 20 landmark repeat groups \u00b7 CSV",
+      "url": "./rq12/draw_groups.csv"
+    },
+    {
+      "title": "Single-group assignment and paired transfer differences \u00b7 CSV",
+      "url": "./rq12/pool_assignment.csv"
     }
   ]
 };

@@ -200,14 +200,14 @@
       "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
     },
     {
-      "bytes": 40518,
+      "bytes": 48677,
       "path": "rq12.js",
-      "sha256": "0921fbc3c251c737c01fc868b880ec8c86d75320fd03d388b779cfd95dbbb1d0"
+      "sha256": "1c335673c458ae552802797e3696525c8c39250c127a58ab33800b60fac052d2"
     },
     {
-      "bytes": 8894,
+      "bytes": 10487,
       "path": "rqdata.js",
-      "sha256": "7c7fc44e87dffe2a86dcc99dd4008eaf716240da59d9b2043df3f5b087f2d904"
+      "sha256": "ff7ae38a305b58617dcc1105384a67b88ae0fc0756e6c610a75067e9519ccb10"
     },
     {
       "bytes": 4263,
@@ -333,6 +333,66 @@
       "bytes": 8534,
       "path": "rq12/strict.csv",
       "sha256": "4874722933cc5b473d239dc98062c6d1f6813abf6be2bc44699938431e50c7d7"
+    },
+    {
+      "bytes": 5765,
+      "path": "rq12/boundaries.md",
+      "sha256": "b2fe6a59225a9e2927e66728518c06f0a720da868d995735b8edf0508a36f338"
+    },
+    {
+      "bytes": 32547,
+      "path": "rq12/boundaries.pdf",
+      "sha256": "f2ab671d45b2ebcfcc90ea09ba469eb744daf2c5ae1d6ca6d0ea7dda6356fc4a"
+    },
+    {
+      "bytes": 400732,
+      "path": "rq12/boundaries.png",
+      "sha256": "fb8041bfd9d888230bf18ed41c40ba8eb8df17a976a674f705683e47cea33f44"
+    },
+    {
+      "bytes": 168773,
+      "path": "rq12/draw_groups.csv",
+      "sha256": "7995cd3bc46fe898e06ff040efd3a338d98687bbba38f4debee36efde760464e"
+    },
+    {
+      "bytes": 366,
+      "path": "rq12/duration.csv",
+      "sha256": "f6c80acc6f97a9d5279f960a6165be3891bc17ecce1a299c0b3c74c81b96e3b9"
+    },
+    {
+      "bytes": 1454,
+      "path": "rq12/duration_cka.csv",
+      "sha256": "7770848bfc0615b981cf8d7c9f86600204ef8d105c1852f168425815490ea8e9"
+    },
+    {
+      "bytes": 18079,
+      "path": "rq12/duration_swap.csv",
+      "sha256": "ed5f9159cbd3b8d6fff5ce84de6faad1b7a046ebcbc389b1519fc660c81ec944"
+    },
+    {
+      "bytes": 2058,
+      "path": "rq12/outsider.csv",
+      "sha256": "f0c593402538346bbfb870748b9af3d2f4b901e036639cf21c0942f8d683051e"
+    },
+    {
+      "bytes": 21257,
+      "path": "rq12/pool_assignment.csv",
+      "sha256": "8150ef4bec52ce405b6df3a9819f16b99aa1c91850c019e478ef9a784f276c20"
+    },
+    {
+      "bytes": 4632,
+      "path": "rq12/pool_cka.csv",
+      "sha256": "9a0dcfd4b9bf87c0bfab7a4109f8b0c7c128ba1956905a6f8f8de5c7e97e6ac6"
+    },
+    {
+      "bytes": 370,
+      "path": "rq12/pool_coverage.csv",
+      "sha256": "752c921724b94e2aa8dcbbd4bae2269ee949acd652e505e7c8c4fc587324bc44"
+    },
+    {
+      "bytes": 23976,
+      "path": "rq12/stability.csv",
+      "sha256": "029f738f3b535c4b9eb48fd6a152873f2783c352e7c2af0e0abc52460800e4b4"
     }
   ],
   "references": [
