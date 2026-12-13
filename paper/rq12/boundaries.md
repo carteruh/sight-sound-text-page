@@ -35,7 +35,7 @@ On Ego4DSounds, EAT and V-JEPA have matched CKA .5566. Shuffling within recordin
 
 ## What would count as evidence of shared event information?
 
-Independent encoders could agree because their neighborhoods contain the same participants, because clips have similar lengths, or because the event itself is distinctive. We test these explanations separately. **Only the neighbor analysis is free of paired training references.** CLAP serves as a language-supervised comparison. MPNet represents the narrations and V-JEPA represents vision.
+Independent encoders could agree because their neighborhoods contain the same participants, because clips have similar lengths, or because the event itself is distinctive. We test these explanations separately. **The raw CKA and neighbor analyses use no paired training references.** The two-choice assignment task uses a bank of paired examples. CLAP serves as a language-supervised comparison. MPNet represents the narrations and V-JEPA represents vision.
 
 [Figure (PDF)](boundaries.pdf) · [Coverage](pool_coverage.csv) · [Neighbor tests](outsider.csv) · [Duration results](duration_swap.csv) · [Transfer](stability.csv)
 

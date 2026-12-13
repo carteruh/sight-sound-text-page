@@ -4,7 +4,7 @@
   "analysis": "share-manifest",
   "mode": "public-safe",
   "analytic_only": true,
-  "generated_utc": "2026-12-13T02:34:06Z",
+  "generated_utc": "2026-12-13T02:35:23Z",
   "source_commit": "668c37168657ff93c6ba6fdf5cbb040919358549",
   "source_short_commit": "668c371",
   "git_dirty": false,
@@ -3030,7 +3030,7 @@
   },
   "cloudflare_25mib_compliant": true,
   "max_file_bytes": 6002036,
-  "total_bytes": 23654943,
+  "total_bytes": 23655009,
   "file_count": 98,
   "files": [
     {
@@ -3141,7 +3141,7 @@
     {
       "path": "paper/figures/manifest.json",
       "bytes": 15900,
-      "sha256": "91b7f1ae26cf9998d399710cd9957040f015622c671b296251cde0cd9160b0cf"
+      "sha256": "a6f42ae05d3e9a543f3086b6571e0d347ee72b293bb9ff265e418bc0441a12b3"
     },
     {
       "path": "paper/figures/retrieval.pdf",
@@ -3200,8 +3200,8 @@
     },
     {
       "path": "paper/rq12/boundaries.md",
-      "bytes": 10407,
-      "sha256": "94016288d892ca88410fa3fa8f3891c8cd2acd72dc9e55a84125267904c3a4d2"
+      "bytes": 10473,
+      "sha256": "a3500ef35a6aa898abf9ff4aa4ae17c19835f7a9f1c63710880843fc829d6e65"
     },
     {
       "path": "paper/rq12/boundaries.pdf",
