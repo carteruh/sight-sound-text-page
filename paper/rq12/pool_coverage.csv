@@ -1,4 +1,4 @@
 pool,modality,n_available,n_recs,n_participants,n_narrated,dup_count,max_dup_group,n_filtered,n_filtered_recs,n_filtered_participants,dup_groups,common_clap_vj_dup_events,train_n,train_test_collisions
-0,eat,2703,22,7,2128,343,47,1709,21,7,84,493,40000,47
-0,clap,2703,22,7,2128,493,491,1709,21,7,2,493,40000,491
-0,vjepa,2703,22,7,2128,493,491,1709,21,7,2,493,10229,0
+full,eat,10000,87,7,7972,551,66,7358,85,7,129,722,40000,66
+full,clap,10000,87,7,7972,724,716,7358,85,7,5,722,40000,716
+full,vjepa,10000,87,7,7972,724,716,7358,85,7,5,722,40000,716

@@ -537,7 +537,8 @@ E('style',0,`#boundaries{scroll-margin-top:5rem;border-top:1px solid #d9dee5;pad
 @media(prefers-reduced-motion:reduce){#boundaries .bd-f{transition:none}}`,sec);
 E('div','rq-ey','Stricter controls',sec);
 E('h2',0,'Does agreement travel beyond the recording?',sec);
-E('p',0,'Three checks ask whether audio, vision and text keep agreeing once easier explanations are removed.',sec);
+E('p',0,'Only 6 of 9,672 Ego4DSounds queries share a top-ten neighbor across EAT, V-JEPA and text when the neighbor must come from another recording. All test participants come from one site.',sec);
+E('p','bd-m','The exploratory EPIC analysis covers 7,358 events in 85 recordings from seven people. All 1,296 retained test events with archived comparisons passed the CLAP and V-JEPA checks. Some training references failed, and 6,062 retained events lack an archived comparison. See the audit in the Markdown report.',sec);
 const tl=E('div','bd-t',0,sec),ct=E('div','bd-c',0,sec),body=E('div',0,0,sec),ft=E('p','bd-m',0,sec);
 tl.setAttribute('role','tablist');body.setAttribute('role','tabpanel');
 E('p','bd-m','Loading…',body);
@@ -642,4 +643,120 @@ Promise.all(['outsider','duration_swap','stability'].map(n=>fetch('./rq12/'+n+'.
 
   d.appendChild(box);
   host.appendChild(d);
+})();
+
+(() => {
+  const host = document.getElementById('boundaries');
+  if (!host) return;
+  const E = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const A = (h, x) => { const a = E('a', '', x); a.href = h; return a; };
+  const parse = t => { const [h, ...r] = t.trim().split(/\r?\n/).map(l => l.split(',')); return r.map(c => Object.fromEntries(h.map((k, i) => [k, c[i]]))); };
+  const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.text(); }).then(parse);
+  const num = (r, k, s = 1) => (r && r[k] !== undefined && r[k] !== '' && Number.isFinite(+r[k])) ? +r[k] * s : NaN;
+  const pc = v => Number.isFinite(v) ? v.toFixed(1) + '%' : 'not available';
+  const pp = v => Number.isFinite(v) ? (v >= 0 ? '+' : '') + v.toFixed(1) : 'n/a';
+  const URLS = ['./rq12/rematch.csv', './rq12/holdout_rematch.csv', './rq12/rematch_quality.csv'];
+
+  const css = E('style', '', `
+#landmarks{scroll-margin-top:5.5rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff;color:#1a1a1a;margin:2rem 0;padding:1rem 0;line-height:1.5}
+#landmarks h2{font-size:1.35rem;margin:0 0 .5rem}
+#landmarks a{color:#0b4fa8}
+#landmarks .lm-ctl{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0}
+#landmarks .lm-ctl label{display:flex;flex-direction:column;font-size:.9rem;font-weight:600;gap:.25rem}
+#landmarks select{font:inherit;padding:.3rem .5rem;border:1px solid #595959;border-radius:4px;background:#fff;color:#1a1a1a}
+#landmarks .lm-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media (max-width:700px){#landmarks .lm-grid{grid-template-columns:1fr}}
+#landmarks .lm-card{border:1px solid #c8c8c8;border-radius:6px;padding:.8rem;background:#fff}
+#landmarks h3{font-size:1.05rem;margin:0 0 .5rem}
+#landmarks .lm-row{display:grid;grid-template-columns:7.5rem 1fr 4.5rem;align-items:center;gap:.5rem;font-size:.9rem;margin:.3rem 0}
+#landmarks .lm-track{position:relative;height:16px;background:#ececec;border-radius:3px}
+#landmarks .lm-track::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:#1a1a1a}
+#landmarks .lm-bar{height:100%;width:0;border-radius:3px;transition:width .7s ease}
+#landmarks .lm-a{background:#1f5fbf}
+#landmarks .lm-d{background:#b34700}
+#landmarks .lm-r{background:#6b6b6b}
+#landmarks .lm-val{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+#landmarks .lm-axis{display:flex;justify-content:space-between;font-size:.75rem;color:#4d4d4d;margin:0 4.5rem 0 8rem}
+@media (max-width:520px){#landmarks .lm-axis{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;font-size:.69rem;margin:0 3.8rem 0 6.4rem}
+#landmarks .lm-axis span:nth-child(2){text-align:center;width:2.6rem}
+#landmarks .lm-axis span:last-child{text-align:right}
+#landmarks .lm-row{grid-template-columns:6rem 1fr 3.4rem;gap:.4rem}}
+#landmarks .lm-small{font-size:.85rem;color:#333;margin:.5rem 0 0}
+#landmarks figure{margin:1rem 0}
+#landmarks img{max-width:100%;height:auto;border:1px solid #c8c8c8}
+@media (prefers-reduced-motion:reduce){#landmarks .lm-bar{transition:none}}`);
+
+  const sec = E('section'); sec.id = 'landmarks';
+  sec.append(css, E('h2', '', 'Can the wrong event still be a useful reference?'));
+  sec.append(
+    E('p', '', 'In 64 EPIC recordings outside the pilot, EAT and V-JEPA paired two sounds with two videos correctly 78.8% of the time. Wrong references matched by length reached 77.7%, versus 50.4% for random costs. When the two test events differed in length by at most 5%, the scores were 58.5%, 49.3% and 50.4%.'),
+    E('p', '', 'Within each draw, all three methods use the same 256 training examples and hold the audio references fixed. Each video is linked either to its correct audio (aligned) or to another participant\u2019s audio. That link comes from the minimum total absolute log-duration difference (matched by length) or from random costs. All methods score the same pairs from within a recording. Chance is 50%.'));
+
+  const mk = (label, opts) => {
+    const s = E('select'); opts.forEach(([v, t]) => s.append(new Option(t, v)));
+    const l = E('label', '', label); l.append(s); return [l, s];
+  };
+  const [bl, bank] = mk('Test recordings', [['hold', 'Outside pilot'], ['pooled', 'Pooled']]);
+  const [cl, cond] = mk('Test pair restriction', [['all', 'All eligible pairs'], ['dur05', '\u22645%'], ['dur01', '\u22641%'], ['dur05_class', '\u22645% same class']]);
+  const ctl = E('div', 'lm-ctl'); ctl.append(bl, cl);
+  const out = E('div'); out.setAttribute('aria-live', 'polite');
+  const note = E('p', 'lm-small');
+  const foot = E('p', 'lm-small', 'These exploratory comparisons reuse seven participants and a training bank. Each participant counts equally. The range shows variation across 20 groups of five draws. Nine groups used no known discrepant references and gave a similar pattern. See the extraction audit for coverage.');
+
+  foot.append(' ', A('./rq12/boundaries.md', 'Protocol and audit'));
+  const fig = E('details');
+  fig.append(E('summary', '', 'Print-ready figures and source files'));
+  [['event_geometry', 'Event geometry. Whiskers are leave-one-participant-out ranges.'],
+   ['duration_pairs', 'Duration pairs. This figure uses the initial 5 draws on all recordings and does not show the 20 group results above.']].forEach(([n, c]) => {
+    const f = E('figure'), a = A(`./rq12/${n}.pdf`); const i = E('img'); i.src = `./rq12/${n}.png`; i.alt = c; i.loading = 'lazy';
+    a.append(i); f.append(a, E('figcaption', 'lm-small', c + ' '), E('p', 'lm-small'));
+    f.lastChild.append(A(`./rq12/${n}.png`, 'PNG'), ' and ', A(`./rq12/${n}.pdf`, 'PDF'));
+    fig.append(f);
+  });
+  const src = E('p', 'lm-small', 'Source data ');
+  [...URLS, './rq12/participant.csv'].forEach((u, i) => { if (i) src.append(' and '); src.append(A(u, u.split('/').pop())); });
+  fig.append(src);
+  sec.append(ctl, out, note, foot, fig);
+  host.append(sec);
+
+  const intro = host.querySelector('p') || host.insertBefore(E('p'), host.firstChild);
+  intro.append(' See also ', A('#landmarks', 'Can the wrong event still be a useful reference?'), '.');
+
+  let D = null;
+  const card = (rows, pair, title, sc) => {
+    const L = v => rows.find(r => r.kind === 'level' && r.pair === pair && r.condition === cond.value && r.variant === v);
+    const df = rows.find(r => r.kind === 'diff' && r.pair === pair && r.condition === cond.value && r.variant === 'aligned-duration');
+    const c = E('div', 'lm-card'); c.append(E('h3', '', title));
+    if (!L('aligned') && !df) { c.append(E('p', '', 'No data for this choice.')); return c; }
+    [['aligned', 'Aligned', 'lm-a'], ['duration', 'Matched by length', 'lm-d'], ['random', 'Random', 'lm-r']].forEach(([v, t, k]) => {
+      const m = num(L(v), 'mean', sc), row = E('div', 'lm-row'), tr = E('div', 'lm-track'), b = E('div', 'lm-bar ' + k);
+      tr.append(b); tr.setAttribute('role', 'img'); tr.setAttribute('aria-label', `${t} ${pc(m)}`);
+      row.append(E('span', '', t), tr, E('span', 'lm-val', pc(m)));
+      requestAnimationFrame(() => requestAnimationFrame(() => { b.style.width = Number.isFinite(m) ? Math.max(0, Math.min(100, m)) + '%' : '0'; }));
+      c.append(row);
+    });
+    const ax = E('div', 'lm-axis'); ['0%', '50% chance', '100%'].forEach(x => ax.append(E('span', '', x))); c.append(ax);
+    const a = L('aligned');
+    c.append(E('p', 'lm-small', `Aligned minus matched by length ${pp(num(df, 'mean', sc))} points, with a 5th to 95th percentile range of ${pp(num(df, 'p05', sc))} to ${pp(num(df, 'p95', sc))}.`),
+      E('p', 'lm-small', `${a ? Number(a.n_pairs).toLocaleString('en-US') : 'n/a'} pairs, ${a ? a.n_recordings : 'n/a'} recordings, ${a ? a.n_participants : 'n/a'} participants.`));
+    return c;
+  };
+  const render = () => {
+    const rows = bank.value === 'pooled' ? D[0] : D[1];
+    // ponytail: assumes means are fractions unless any level mean exceeds 1.5, then percent
+    const sc = rows.some(r => r.kind === 'level' && +r.mean > 1.5) ? 1 : 100;
+    const g = E('div', 'lm-grid');
+    g.append(card(rows, 'eat~vjepa', 'EAT vs V-JEPA', sc), card(rows, 'clap~vjepa', 'CLAP vs V-JEPA', sc));
+    out.replaceChildren(g);
+    const q = ['duration', 'random'].map(v => D[2].find(r => r.variant === v));
+    const fr = q.map(r => { const f = num(r, 'frac_le_1.05'); return Number.isFinite(f) ? (f > 1 ? f : f * 100) : NaN; });
+    const same = q.map(r => num(r, 'n_same_person'));
+    const ok = same.every(n => n === 0);
+    note.textContent = `Training rematch fraction within 5% is ${pc(fr[0])} for matched by length and ${pc(fr[1])} for random. ` +
+      (ok ? 'Verified zero same-person training matches in both controls.' : 'Check needed because same-person training matches were not confirmed as zero in both controls.');
+  };
+  [bank, cond].forEach(s => s.addEventListener('change', () => D && render()));
+  out.textContent = 'Loading data\u2026';
+  Promise.all(URLS.map(get)).then(d => { D = d; render(); if (location.hash === '#landmarks') sec.scrollIntoView(); })
+    .catch(e => { out.textContent = `Data could not be loaded (${e.message}). The source links below may still work.`; });
 })();

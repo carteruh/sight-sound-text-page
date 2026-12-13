@@ -278,6 +278,16 @@ export const study = {
       "title": "Layer agreement and retrieval",
       "pdf": "./rq12/layer_summary.pdf",
       "png": "./rq12/layer_summary.png"
+    },
+    {
+      "title": "Agreement and event gaps",
+      "pdf": "./rq12/event_geometry.pdf",
+      "png": "./rq12/event_geometry.png"
+    },
+    {
+      "title": "Pair assignment and duration",
+      "pdf": "./rq12/duration_pairs.pdf",
+      "png": "./rq12/duration_pairs.png"
     }
   ],
   "downloads": [
@@ -428,6 +438,42 @@ export const study = {
     {
       "title": "Language detail across 10 model pairs \u00b7 CSV",
       "url": "./rq12/text_variants.csv"
+    },
+    {
+      "title": "Participant and recording shuffles \u00b7 CSV",
+      "url": "./rq12/participant.csv"
+    },
+    {
+      "title": "Reassigned training references, all recordings \u00b7 CSV",
+      "url": "./rq12/rematch.csv"
+    },
+    {
+      "title": "Reassigned training references, outside pilot \u00b7 CSV",
+      "url": "./rq12/holdout_rematch.csv"
+    },
+    {
+      "title": "Training duration balance \u00b7 CSV",
+      "url": "./rq12/rematch_quality.csv"
+    },
+    {
+      "title": "Nonpilot test coverage \u00b7 CSV",
+      "url": "./rq12/holdout_coverage.csv"
+    },
+    {
+      "title": "Agreement and event gaps \u00b7 PDF",
+      "url": "./rq12/event_geometry.pdf"
+    },
+    {
+      "title": "Agreement and event gaps \u00b7 PNG",
+      "url": "./rq12/event_geometry.png"
+    },
+    {
+      "title": "Pair assignment and duration \u00b7 PDF",
+      "url": "./rq12/duration_pairs.pdf"
+    },
+    {
+      "title": "Pair assignment and duration \u00b7 PNG",
+      "url": "./rq12/duration_pairs.png"
     }
   ]
 };

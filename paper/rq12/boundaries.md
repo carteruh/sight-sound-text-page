@@ -1,6 +1,37 @@
 # Three tests of recording dependence
 
-**Pilot coverage.** EPIC video shard 0 covers 2,703 of 10,000 held-out events. The filtered comparison contains 1,709 events from 21 recordings and seven participants. Only 1,707 events enter the 198,676 eligible pairs. EPIC rates are descriptive. After duration adjustment EAT × V-JEPA drops from 80.5% to 64.0% and CLAP × V-JEPA from 85.1% to 74.0%. With Ego4D references EAT × V-JEPA averages 43.4% on the EPIC pilot across 20 repeat groups. The direction of that result cautions against assuming that the alignment transfers across datasets.
+## What the expanded EPIC sample shows
+
+All four video shards cover the same 50,000 EPIC-SOUNDS events as the audio bank. Of 10,000 held-out events in 87 recordings, 7,972 have a real overlapping narration. After removing repeated audio and visual features, 7,358 events in 85 recordings from seven participants remain. Of these, 7,350 contribute to 827,523 eligible within-recording pairs. The pair counts describe comparisons, not independent samples. All EPIC estimates are descriptive.
+
+**Important extraction limitation.** The merged bank failed its original comparison against an earlier extraction. Among 7,321 common events, 32 CLAP vectors and 46 V-JEPA vectors have cosine similarity below .90. Mean similarities of .9966 and .9956 hide these outliers. A later mean and first-percentile check used different limits. Among 1,325 overlaps on the test side, 28 failed for each encoder. None failed among the 1,296 overlaps retained after filtering. We lack archived comparisons for the other 6,062 retained test items and for EAT. Four CLAP and 18 V-JEPA failures remain among the 5,996 overlapping training items. Excluding repeats does not certify parity. We treat these results as exploratory within this bank. No encoder ranking follows from them.
+
+**Matching on duration nearly reproduces the full score.** Across 20 groups of references, EAT and V-JEPA identify the correct assignment for 78.8% of eligible pairs. When the training references pair each audio event with a *different participant's video* of similar duration, accuracy is still 77.8%. Random-cost pairing across participants gives 50.3%. When the two test events differ by at most 5% in duration, the corresponding rates are 56.8%, 49.1% and 50.0%. This is compatible with a substantial duration cue. Correlated action content and extraction effects can both contribute.
+
+### Recordings outside the pilot
+
+We developed the control on the first video shard. We wrote down the comparison before running this control on the other recordings. Earlier audio and text diagnostics had used the wider cohort. This is an internal check with the same seven participants and training bank. Of the 7,297 candidates outside the pilot, 5,649 survive the full quality mask in 64 recordings, with no pilot recording overlap. Each row below uses identical test pairs across all three columns.
+
+**Sensitivity to the extraction audit.** Removing a group of five draws whenever it used any known CLAP or V-JEPA failure left nine of 20 groups. On the same recordings outside the pilot, EAT with V-JEPA scored 78.8% with aligned references, 77.8% with length-matched incorrect references and 50.8% with random costs. With test lengths within 5%, those scores were 59.1%, 49.3% and 52.0%. This check only covers known discrepancies.
+
+| Audio against V-JEPA | Test condition | Pairs | Aligned | Different person, similar length | Different person, random costs |
+|---|---|---:|---:|---:|---:|
+| EAT | All | 628,847 | 78.8% | 77.7% | 50.4% |
+| EAT | Within 5% | 19,579 | 58.5% | 49.3% | 50.4% |
+| EAT | Within 5%, same class | 2,881 | 54.3% | 51.2% | 49.8% |
+| CLAP | All | 628,847 | 82.9% | 73.5% | 51.4% |
+| CLAP | Within 5% | 19,579 | 64.3% | 47.8% | 49.5% |
+| CLAP | Within 5%, same class | 2,881 | 61.5% | 53.4% | 50.9% |
+
+Each draw keeps the same 256 audio and video references across variants. The length control rearranges video columns by a one-to-one assignment minimizing the sum of absolute log duration differences with tiny uniform tie noise. Random costs use independent uniform draws. Both prohibit within-participant pairings. Of 25,600 training assignments per control, zero use the same person and 92.9% versus 2.8% have a duration ratio at most 1.05. On recordings outside the pilot the EAT advantage for length over random costs is 27.3 percentage points (5th to 95th percentiles across draw groups 12.7 to 40.4). The advantage is positive for all seven participants averaged over draws. At length-matched test durations it falls to −1.1 points (−9.4 to 6.0). These ranges describe reference sensitivity. They are not participant confidence intervals.
+
+[All recordings](rematch.csv) · [Outside pilot](holdout_rematch.csv) · [Coverage](holdout_coverage.csv) · [Training matches](rematch_quality.csv) · [Duration figure](duration_pairs.pdf)
+
+### Participant and recording structure
+
+On Ego4DSounds, EAT and V-JEPA have matched CKA .5566. Shuffling within recordings gives .5473. Permitting swaps across recordings within each participant gives .5417. The first drop is .0093 (exploratory 95% participant jackknife interval .0061 to .0125) and remains .0088 to .0097 across individual participant deletions. These expectations average all permitted permutations analytically, including fixed points. We independently checked the calculation by direct enumeration on a small synthetic example. The 82 test participants represent one collection site. The EPIC result for the same encoders is .2614 matched and .0019 after shuffling within recordings. Removing the training-fitted duration component reduces matched CKA to .0345.
+
+[Participant diagnostics](participant.csv) · [Geometry figure](event_geometry.pdf)
 
 ## What would count as evidence of shared event information?
 

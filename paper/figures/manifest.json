@@ -200,14 +200,14 @@
       "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
     },
     {
-      "bytes": 51859,
+      "bytes": 61447,
       "path": "rq12.js",
-      "sha256": "80c06f9292759471b6e87b9cbf5522d3387b1612c2510b83cc26534ab6c99bfd"
+      "sha256": "ffe6078dc9bbe566916d7f0652edaf0df4c82d8408c36bbee14bea1ed6b328e8"
     },
     {
-      "bytes": 11093,
+      "bytes": 12401,
       "path": "rqdata.js",
-      "sha256": "8d253a44da4d8c10ab73fe41b6a1c06a9e3258020e20ebdf48c978ac5c7514db"
+      "sha256": "53c464347faba038e0b73b1c2c6c1970ea5617cdc840d79043a70f8408ff2871"
     },
     {
       "bytes": 4263,
@@ -335,64 +335,64 @@
       "sha256": "4874722933cc5b473d239dc98062c6d1f6813abf6be2bc44699938431e50c7d7"
     },
     {
-      "bytes": 5765,
+      "bytes": 10407,
       "path": "rq12/boundaries.md",
-      "sha256": "b2fe6a59225a9e2927e66728518c06f0a720da868d995735b8edf0508a36f338"
+      "sha256": "94016288d892ca88410fa3fa8f3891c8cd2acd72dc9e55a84125267904c3a4d2"
     },
     {
-      "bytes": 32547,
+      "bytes": 32584,
       "path": "rq12/boundaries.pdf",
-      "sha256": "f2ab671d45b2ebcfcc90ea09ba469eb744daf2c5ae1d6ca6d0ea7dda6356fc4a"
+      "sha256": "4755f289396ab2e25be7dfd485edee4b34faaa1efc3a8e869cbcc6864088bcfb"
     },
     {
-      "bytes": 400732,
+      "bytes": 395362,
       "path": "rq12/boundaries.png",
-      "sha256": "fb8041bfd9d888230bf18ed41c40ba8eb8df17a976a674f705683e47cea33f44"
+      "sha256": "5755593f05c3af9eeda16b3b5bf2149cfd198c8f8fd908dd004ee5f054fe996e"
     },
     {
-      "bytes": 168773,
+      "bytes": 166757,
       "path": "rq12/draw_groups.csv",
-      "sha256": "7995cd3bc46fe898e06ff040efd3a338d98687bbba38f4debee36efde760464e"
+      "sha256": "11feed07b898e4dd71a178ee4c65f868ec900455939b84f68e5e36f02b016af2"
     },
     {
-      "bytes": 366,
+      "bytes": 367,
       "path": "rq12/duration.csv",
-      "sha256": "f6c80acc6f97a9d5279f960a6165be3891bc17ecce1a299c0b3c74c81b96e3b9"
+      "sha256": "06209950375a08bec147e86f38d1d7070bb899ede8111b84778c7b7a630c3bc9"
     },
     {
-      "bytes": 1454,
+      "bytes": 1456,
       "path": "rq12/duration_cka.csv",
-      "sha256": "7770848bfc0615b981cf8d7c9f86600204ef8d105c1852f168425815490ea8e9"
+      "sha256": "711dc0b11176f5d71ced85567f7725d29c0adfca3c7c69c182679d5dbbb5cca5"
     },
     {
-      "bytes": 18079,
+      "bytes": 18351,
       "path": "rq12/duration_swap.csv",
-      "sha256": "ed5f9159cbd3b8d6fff5ce84de6faad1b7a046ebcbc389b1519fc660c81ec944"
+      "sha256": "dce18fe589931db40f9bebf9f1c03e9d5591e6aaacb5f5ac6ba5f66f39ab1999"
     },
     {
-      "bytes": 2058,
+      "bytes": 2053,
       "path": "rq12/outsider.csv",
-      "sha256": "f0c593402538346bbfb870748b9af3d2f4b901e036639cf21c0942f8d683051e"
+      "sha256": "8be99876d1657feb0a72d828f9df8027428e42b9af41e04be6f502d7700f562f"
     },
     {
-      "bytes": 21257,
+      "bytes": 21289,
       "path": "rq12/pool_assignment.csv",
-      "sha256": "8150ef4bec52ce405b6df3a9819f16b99aa1c91850c019e478ef9a784f276c20"
+      "sha256": "31a9265cbe9179451b6cf70dcf061a14fe0ef3a83d24ece03fceeacbb038330f"
     },
     {
-      "bytes": 4632,
+      "bytes": 4779,
       "path": "rq12/pool_cka.csv",
-      "sha256": "9a0dcfd4b9bf87c0bfab7a4109f8b0c7c128ba1956905a6f8f8de5c7e97e6ac6"
+      "sha256": "07d150dc870ee932fdc2fe32317bde3fa89075d07f70ce8b0c1612987d7730e7"
     },
     {
-      "bytes": 370,
+      "bytes": 385,
       "path": "rq12/pool_coverage.csv",
-      "sha256": "752c921724b94e2aa8dcbbd4bae2269ee949acd652e505e7c8c4fc587324bc44"
+      "sha256": "1ca6992f1c556dd3ca3db417c92d94dc99926c7e519f8602955e410c19fc51d3"
     },
     {
-      "bytes": 23976,
+      "bytes": 23956,
       "path": "rq12/stability.csv",
-      "sha256": "029f738f3b535c4b9eb48fd6a152873f2783c352e7c2af0e0abc52460800e4b4"
+      "sha256": "65e583eed5b80315d0c053a194e1ed52d41ed38d4ec28e11f34435a3957410a5"
     },
     {
       "bytes": 1352,
@@ -413,6 +413,51 @@
       "bytes": 5039,
       "path": "rq12/text_variants.csv",
       "sha256": "5fdb60b2350a81480fdfaaa35fd635c7d242fe1edac3a028dc12489f35b3c4b7"
+    },
+    {
+      "bytes": 15970,
+      "path": "rq12/duration_pairs.pdf",
+      "sha256": "580ca638dcba6c24b4dd44794d45ecb52b40efce9b066be2f7eed01cc748a298"
+    },
+    {
+      "bytes": 120627,
+      "path": "rq12/duration_pairs.png",
+      "sha256": "692666fa935eb094bea94a9e75a4656dd08132046301969acbae716e21de134f"
+    },
+    {
+      "bytes": 24910,
+      "path": "rq12/event_geometry.pdf",
+      "sha256": "fea62664126c74fd3d9d829269b73fcf8d8e9377328e20255363c5cc6a770d67"
+    },
+    {
+      "bytes": 98360,
+      "path": "rq12/event_geometry.png",
+      "sha256": "e382e36a2234ba78ff21d946aa4c3f1c9a037e383b843fe4ce334ec9f2acb6b0"
+    },
+    {
+      "bytes": 94,
+      "path": "rq12/holdout_coverage.csv",
+      "sha256": "af84dd494c882b4b42a091551912931be02bd2d068e7bfe014e78ce57d1ea656"
+    },
+    {
+      "bytes": 7700,
+      "path": "rq12/holdout_rematch.csv",
+      "sha256": "cc3d87389901264e0985644b55f8b5f727a6bf232d54d8d2bed2b76d78fd4354"
+    },
+    {
+      "bytes": 2972,
+      "path": "rq12/participant.csv",
+      "sha256": "df81d316284b412b8a902166ac7dfe66e12d10b0c2d977d34353f49d5b0662b5"
+    },
+    {
+      "bytes": 7705,
+      "path": "rq12/rematch.csv",
+      "sha256": "555ea960ca9438d9e31ea238edc700a15616ea6513e3f8af3bdeaad765f69112"
+    },
+    {
+      "bytes": 235,
+      "path": "rq12/rematch_quality.csv",
+      "sha256": "19c40f82ce79242f0441666c5de6479db33a728c15d305fc32e75e42401f74b1"
     }
   ],
   "references": [
