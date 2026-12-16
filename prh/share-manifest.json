@@ -4,7 +4,7 @@
   "analysis": "share-manifest",
   "mode": "public-safe",
   "analytic_only": false,
-  "generated_utc": "2026-12-16T07:21:15Z",
+  "generated_utc": "2026-12-16T17:49:00Z",
   "source_commit": "668c37168657ff93c6ba6fdf5cbb040919358549",
   "source_short_commit": "668c371",
   "git_dirty": false,
@@ -3021,7 +3021,7 @@
   },
   "cloudflare_25mib_compliant": true,
   "max_file_bytes": 6002036,
-  "total_bytes": 42838426,
+  "total_bytes": 42848135,
   "file_count": 259,
   "files": [
     {
@@ -3261,8 +3261,8 @@
     },
     {
       "path": "paper/explore.html",
-      "sha256": "3ccad7fbfc1c495018767a1e64526c4af7c8b2e5ab80c10f325dd0ea9126863f",
-      "bytes": 561421
+      "sha256": "0df46c46fd10227b28c55f10c97627f6903fcce965de4c75f51098623a1a263b",
+      "bytes": 566467
     },
     {
       "path": "paper/explorer.js",
@@ -3371,8 +3371,8 @@
     },
     {
       "path": "paper/index.html",
-      "sha256": "8dbc312120a1c9e376ee23798886c18d904b1937ce77c61d7ae93dff6cac3501",
-      "bytes": 21283
+      "sha256": "4424cb48bd143a9fac0a3610dd2be6c9c78eeca013d3b86311d669e3f22d3fbd",
+      "bytes": 21404
     },
     {
       "path": "paper/interference.csv",
@@ -3761,8 +3761,8 @@
     },
     {
       "path": "paper/reader.css",
-      "sha256": "bbd9d01cbb3bd0daed2cfec288f1ccb048f876f0b83d43355822862bd3857e0e",
-      "bytes": 56307
+      "sha256": "6f3e5e7203878b9df0ed534ca664fc81bc5a1c58d9b0f18b93ec92dce0759436",
+      "bytes": 60849
     },
     {
       "path": "paper/reader.js",

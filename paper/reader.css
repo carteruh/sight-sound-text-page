@@ -353,7 +353,8 @@ details[open] summary { margin-bottom: 0.4rem; }
   .rankbar { flex-basis: 100%; }
 }
 @media (max-width: 420px) {
-  .hide-xs { display: none; }
+  .topnav { gap: .7rem; padding-inline: .85rem; }
+  .topnav a { font-size: .9rem; }
   /* The report link drops to a short line under the title, so the title keeps its width. */
   .hero-top { flex-wrap: wrap; }
 }
@@ -720,12 +721,69 @@ main details > summary { line-height: 1.4; padding: .28rem 0; }
 }
 
 .route-guide { font-size: 1rem; color: var(--soft); }
-.evidence-notes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.35rem 3.25rem; margin: 1.5rem 0 1.8rem; }
-.evidence-notes article { border-top: 2px solid var(--teal); padding-top: .9rem; }
-.evidence-notes h3 { font-size: 1.32rem; margin: 0 0 .65rem; }
-.evidence-notes p { margin: 0; line-height: 1.58; }
+/* Reading the evidence. Every bar starts at zero on the same 0–16 point scale. */
+#conclusions { --length: #00645f; --recording: #a6411b; text-wrap: pretty; }
+#conclusions h2, #conclusions h3 { text-wrap: balance; }
+#conclusions .answer-lead { max-width: 42rem; font: 1.23rem/1.5 var(--serif); margin-bottom: 0; }
+.answer-intro { display: grid; grid-template-columns: 1fr 18.5rem; align-items: center; gap: 1.8rem; }
+.answer-intro h2 { font-size: clamp(1.65rem, 3.2vw, 2.24rem); margin-bottom: .8rem; }
+.lid-link { text-align: center; font-size: .92rem; font-weight: 600; }
+.lid-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; margin-bottom: .5rem; }
+.lid-pair > span { display: block; background: var(--paper); color: var(--ink); padding-bottom: .2rem; font-size: .9rem; border-radius: .28rem; overflow: hidden; }
+.lid-pair > span + span { background: var(--teal); color: white; }
+.lid-pair video { display: block; width: 100%; height: 5.9rem; margin-bottom: .22rem; object-fit: cover; object-position: 50% 57.8%; pointer-events: none; }
+.clue-study { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: 2.2rem; align-items: center; margin: 1.8rem 0 1.2rem; }
+.clue-story h3, .answer-close h3 { font-size: 1.5rem; margin: 0 0 .65rem; }
+.clue-story p, .evidence-notes p, .answer-close p { line-height: 1.55; }
+.clue-story p:last-child, .evidence-notes p:last-child, .answer-close p:last-child { margin-bottom: 0; }
+.clue-figure { background: var(--paper); margin: 0; padding: 1.35rem 1.4rem; border: 1px solid var(--line); border-radius: .65rem; font-size: 1rem; }
+.clue-figure h4 { margin: 0 0 .45rem; line-height: 1.35; font-size: 1.1rem; font-weight: 670; }
+.clue-figure > p { color: var(--soft); font-size: .96rem; }
+.clue-legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .88rem; font-weight: 615; }
+.clue-legend span { display: flex; gap: .5rem; align-items: center; }
+.clue-legend span:first-child, .clue-track { color: var(--length); }
+.clue-legend span:last-child, .clue-track:last-child { color: var(--recording); }
+.clue-legend span::before { content: ''; display: block; width: .86rem; height: .68rem; background: currentColor; flex-shrink: 0; }
+.clue-legend span:last-child::before, .clue-track:last-child i { background-image: repeating-linear-gradient(125deg, transparent 0 4px, #fff6 4px 6px); }
+.clue-bars { margin: .8rem 0; }
+.clue-row { display: grid; grid-template-columns: 8.4rem minmax(0,1fr); align-items: center; gap: .2rem .7rem; border-top: 1px solid var(--line); padding: .62rem 0; }
+.clue-row:last-child { border-bottom: 1px solid var(--line); }
+.clue-row > b { grid-row: 1 / 3; display: flex; align-items: center; justify-content: space-between; font-weight: 615; }
+.clue-row > b span { color: var(--soft); margin-inline: .22rem; }
+.clue-track { display: flex; font-size: .98rem; font-weight: 665; gap: .55rem; align-items: center; line-height: 1.25; }
+.clue-track i { display: block; background-color: currentColor; width: calc((100% - 3.8rem) * var(--gain) / 16); height: .78rem; }
+.clue-figure figcaption { font-size: .9rem; color: var(--soft); line-height: 1.48; margin: 0; }
+#conclusions .clue-reading { max-width: none; border-left: 3px solid var(--length); padding-left: 1.1rem; margin: 1.5rem 0 2.15rem; }
+.evidence-notes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.7rem 3rem; margin: 1.3rem 0 1.8rem; }
+.evidence-notes article { border-top: 1px solid var(--line-strong); padding-top: 1rem; }
+.evidence-notes h3 { font-size: 1.37rem; line-height: 1.22; margin: 0 0 .65rem; }
+.answer-close { padding: 1.45rem 1.65rem; background: var(--mist); color: #172f2b; }
+.answer-close p { max-width: 54rem; }
+@media (max-width: 940px) {
+  .answer-intro { gap: 1.25rem; grid-template-columns: 1fr 16rem; }
+  .clue-study { grid-template-columns: 1fr; gap: 1rem; margin-top: 1.6rem; }
+  .clue-story, .answer-close p { max-width: 44rem; }
+  .evidence-notes { column-gap: 1.9rem; }
+}
+@media (max-width: 740px) {
+  .evidence-notes { grid-template-columns: 1fr; gap: 1.3rem; }
+  .answer-intro { grid-template-columns: 1fr; gap: .9rem; }
+  .lid-link { justify-self: center; width: min(100%, 21rem); }
+  .clue-figure, .answer-close { padding: 1.1rem; }
+  #conclusions .answer-lead { font-size: 1.14rem; }
+  #conclusions .clue-reading { padding-left: .85rem; margin-bottom: 1.5rem; }
+}
+@media (max-width: 520px) {
+  .clue-row { grid-template-columns: 1fr; gap: .2rem; }
+  .clue-row > b { grid-row: auto; justify-content: flex-start; margin-bottom: .25rem; }
+  .clue-figure, .answer-close { padding: .95rem; }
+  #conclusions .clue-figure { padding: .85rem; }
+  #conclusions .clue-story p, #conclusions .clue-reading, #conclusions article p, #conclusions .answer-close p { font-size: 1rem; line-height: 1.48; }
+  .clue-legend { font-size: .85rem; }
+  .clue-legend span { gap: .4rem; }
+}
 .paper-links p { max-width: 44rem; margin: 1rem 0; }
-@media(max-width:770px) { .evidence-notes { grid-template-columns: 1fr; } }
+
 
 .pick-neighbor[aria-pressed="true"] { outline: 2px solid var(--ink); outline-offset: 1px; }
 .neighbor-actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .7rem; margin-top: .85rem; }

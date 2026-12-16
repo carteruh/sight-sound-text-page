@@ -12,7 +12,7 @@
   <a class="brand" href="index.html">← Study</a>
   <a href="#cohorts">Results</a>
   <a href="#limits" class="hide-sm">Controls</a>
-  <a href="#conclusions" class="hide-xs">Takeaways</a>
+  <a href="#conclusions">Takeaways</a>
   <a href="#method" class="hide-sm">Method</a>
   <a href="#data">Data</a>
 </nav>
@@ -395,7 +395,7 @@
       <h3>In Greatest Hits, the recording already gives much of the answer</h3>
       <p>In Greatest Hits, the correct video beats 75.1% of alternatives overall and only <strong>53.8%</strong> of other hits in the same recording. On 78 EPIC-Kitchens queries, the same restriction changes the win rate from 74.0% to <strong>67.9%</strong>. All clips within each sample have the same length.</p>
     </div>
-    <h3 class="major">Which matters more, the recording or the duration?</h3>
+    <h3 class="major" id="cross-test">Which matters more, the recording or the duration?</h3>
     <p>Suppose we hear a short tap. We might rule out a long video before recognizing the tap itself. To separate length from recording, we keep the same 263 EPIC-Contact queries and sort their rivals into four groups. Every query has at least one rival in each group.</p>
     <figure class="fig panel atlas-fig" aria-labelledby="cross-caption">
       <div class="plot-header">
@@ -611,11 +611,11 @@
       <p class="plot-reading" id="kitchen-reading" aria-live="polite"></p>
       <figcaption id="kitchen-cap"><strong>Same 786 queries, three audio encoders.</strong> Each recording from a different EPIC-Contact training participant is cut to the exact length of the query. The original includes its own ambient sound. Both signals have equal energy in the mixture (0 dB). When we remove the original we play the competing recording at its own level. All three encoders receive the same 16 kHz source signal. CLAP then resamples it to 48 kHz. <a href="background.csv">Scores, intervals and donor ranges</a> · <a href="background-paired.csv">Encoder comparisons</a>.</figcaption>
     </figure>
-    <h3 class="major">An unrelated sound can give away the length</h3>
+    <h3 class="major" id="length-clue">An unrelated sound can give away the length</h3>
     <p>Keep the 257 EPIC-Contact events long enough to crop. Replace every sound with the middle of one unrelated kitchen recording. When we cut it to each event’s length, EAT still ranks the right video ahead of most rivals. Its rank error is <strong>34.9%</strong>, even though none of the original sound remains.</p>
     <p>Cut both streams to 1.5 seconds and the substitute gives <strong>50% by construction</strong>. Every query now plays the identical excerpt. The resulting list stays fixed and each video is correct once.</p>
     <p>When we mix the event with the competing sound, the penalty grows from 2.3 points at the original lengths to 6.0 at fixed length. That increase is 3.66 points using unrounded values (95% interval 1.45 to 6.11, six people). Cropping can also remove part of the action. <a href="background.pdf">Compare the windows</a> · <a href="fixed-interference.csv">All controls</a>.</p>
-    <h3 class="major">Fix the duration, then turn up the competing sound</h3>
+    <h3 class="major" id="field-noise">Fix the duration, then turn up the competing sound</h3>
     <p>Now use just the 45 Field events from one home. Cut each to 1.5 seconds and fit on the other session. Mix in kitchen excerpts from 24 people, one at a time. Each competing excerpt now has exactly the same duration for every query.</p>
     <figure class="fig panel atlas-fig" aria-labelledby="noise-cap">
       <div id="noise-chart"></div>
@@ -787,26 +787,83 @@
 
   <section id="conclusions" aria-labelledby="answer-title">
     <p class="eyebrow">08 &nbsp;·&nbsp; Takeaways</p>
-    <h2 id="answer-title">The choice of rivals changes the answer</h2>
+    <div class="answer-intro">
+      <div>
+        <h2 id="answer-title">Models can agree on the scene and miss the action</h2>
+        <p class="answer-lead">We gave the model the sound of a lid being lifted and asked it to find the matching video. The right video beat 13 of 15 alternatives. But the top three all showed the same pot, and the model chose a tap over the lift. How much did ruling out other scenes help?</p>
+      </div>
+      <a class="lid-link" href="index.html#film">
+        <span class="lid-pair" aria-hidden="true">
+          <span><video muted playsinline preload="metadata" src="media/field/002.mp4#t=0.916667"></video>1st · Tap</span>
+          <span><video muted playsinline preload="metadata" src="media/field/001.mp4#t=0.75"></video>3rd · Lift lid ✓</span>
+        </span>
+        <span><span aria-hidden="true">▶ &nbsp;</span>Watch the 40-second example</span>
+      </a>
+    </div>
+
+    <div class="clue-study">
+      <div class="clue-story">
+        <h3>What gives the wrong answer away?</h3>
+        <p><strong>Sound → video.</strong> Length helped more. A short sound can rule out a long video before the model recognizes the action.</p>
+        <p><strong>Sound → text.</strong> Length mattered here too. Words can hint at timing. A tap usually ends sooner than stirring.</p>
+        <p><strong>Video → text.</strong> The recording mattered more. Seeing a pan might rule out a sentence about a kettle. In the same cooking session, several sentences might mention the pan.</p>
+      </div>
+      <figure class="clue-figure" aria-labelledby="clue-title" aria-describedby="clue-caption">
+        <h4 id="clue-title">Which clue helps the model choose?</h4>
+        <p>Compare the true match with one alternative from the same recording, similar in length. Bars show how much more often the true match wins, in percentage points, when we change one condition.</p>
+        <div class="clue-legend">
+          <span>Different length, same recording</span>
+          <span>Other recording, similar length</span>
+        </div>
+        <div class="clue-bars">
+          <div class="clue-row">
+            <b>Sound <span>→</span> video</b>
+            <span class="clue-track"><span class="visually-hidden">Different length, same recording </span><i style="--gain:15.9"></i>+15.9</span>
+            <span class="clue-track"><span class="visually-hidden">Other recording, similar length </span><i style="--gain:2.4"></i>+2.4</span>
+          </div>
+          <div class="clue-row">
+            <b>Sound <span>→</span> text</b>
+            <span class="clue-track"><span class="visually-hidden">Different length, same recording </span><i style="--gain:8.7"></i>+8.7</span>
+            <span class="clue-track"><span class="visually-hidden">Other recording, similar length </span><i style="--gain:4.0"></i>+4.0</span>
+          </div>
+          <div class="clue-row">
+            <b>Video <span>→</span> text</b>
+            <span class="clue-track"><span class="visually-hidden">Different length, same recording </span><i style="--gain:5.5"></i>+5.5</span>
+            <span class="clue-track"><span class="visually-hidden">Other recording, similar length </span><i style="--gain:9.2"></i>+9.2</span>
+          </div>
+        </div>
+        <figcaption id="clue-caption">Arrows run from input to target. Length refers to the clip, even for text. Similar means within 5% of the shorter clip. <a href="#cross-test">See all comparisons</a>.</figcaption>
+      </figure>
+    </div>
+    <p class="clue-reading"><strong>Where does +15.9 come from?</strong> Across 263 EPIC-Contact events from four people, the correct video beat a similar-length video from the same recording <strong>55.6%</strong> of the time (chance is 50%). Against a different-length video from that recording, it won <strong>71.5%</strong>. Only the alternatives changed.</p>
+
     <div class="evidence-notes">
       <article>
-        <h3>Similarities can survive a mismatch</h3>
-        <p>In Greatest Hits, the sound and video similarity patterns barely change when hits trade partners within each recording. On EPIC-Contact, the same shuffle removes much of the agreement. Look at <a href="#agreement">what survives the shuffle</a> before interpreting a high score.</p>
+        <h3>High agreement can survive a shuffle</h3>
+        <p>Find each event’s three closest neighbors by sound, then by sight. In Greatest Hits, the two lists shared <strong>32% of entries</strong>. After <a href="#shuffle-title">shuffling videos within recordings</a>, they still shared <strong>31%</strong>.</p>
+        <p>Strikes on one surface can look and sound alike even if we pair the wrong hits. On EPIC-Contact, overlap fell from 5.9% to 1.5%. The lower score depended more on the original pairing, though clip length could still help.</p>
       </article>
       <article>
-        <h3>Duration helps more on some searches</h3>
-        <p>On 263 EPIC-Contact queries, matching the lengths of rivals matters more for <strong>sound → video</strong>. Requiring the same recording matters more for <strong>video → text</strong>. <a href="#cross-grid">Both comparisons</a> hold queries fixed. Only four people supply these examples.</p>
+        <h3>Hearing a difference can be easier than seeing it</h3>
+        <p>Imagine hearing a tap and picking another tap over a scrape. On 2,924 EPIC-Sounds examples, the audio model EAT chose the <a href="#sound-test">right category</a> <strong>66%</strong> of the time from two sounds and <strong>54%</strong> from two silent videos. CLAP scored 71% and 60%.</p>
+        <p>Two impacts can look alike and sound different. We cannot tell whether the camera missed the distinction or the model failed to connect it to sound.</p>
       </article>
       <article>
-        <h3>A familiar sound can lead to the wrong video</h3>
-        <p>On a separate EPIC sample, EAT chooses the right sound class 66% of the time among two sounds and 54% among two videos. CLAP narrows the gap. Even the <a href="#sound-test">same sound class</a> can span different objects, actions and materials.</p>
+        <h3>Why does video’s lead shrink?</h3>
+        <p>“Put down the spoon” describes a visible action. “Metal hits ceramic” describes a sound. Across 4,300 EPIC-Sounds events, the video model led EAT by <strong>16 percentage points</strong> on action narrations (74% vs. 58%). With <a href="#words">sound descriptions</a>, the gap was <strong>about 2 points</strong> (64% vs. 62%).</p>
+        <p>Most of the gap closed because video did worse. Sound descriptions can omit the visible action. They also repeat more often, so models may learn them like codes.</p>
       </article>
       <article>
-        <h3>Cleaner recordings do not settle the noise question</h3>
-        <p>The Field recordings come from one home. Adding a second kitchen hurts video matching in one session and changes little in the other. On EPIC-Contact, even a <a href="#added-sound">completely unrelated sound</a> helps identify a video if it gives away the length.</p>
+        <h3>A steady score can hide a weak start</h3>
+        <p>In one Field session (16 events), <a href="#field-noise">adding kitchen sound</a> at equal energy lowered the correct video’s win rate from <strong>70% to 60%</strong>. In the other (29 events) it stayed near <strong>53%</strong>. There was little advantage over guessing to lose.</p>
+        <p>Both sessions came from one home. Across datasets, actions, equipment and labels also change. We cannot attribute a score difference to noise alone.</p>
       </article>
     </div>
-    <p>In a new dataset, ask whether the camera and microphone both capture the contact, what the words describe, and which clues identify the recording. Distinguishing the event requires testing against alternatives that share those clues.</p>
+    <div class="answer-close">
+      <h3>How to test for the exact contact</h3>
+      <p>On 257 EPIC-Contact events, we <a href="#length-clue">replaced every sound</a> with unrelated kitchen audio cut to the original length. Across the full set, the right video still beat <strong>65% of alternatives</strong>. The model could score above chance without hearing the contact at all.</p>
+      <p><strong>Make the wrong answer share the easy clues.</strong> Can the model still pick a lift over a tap on the same pot, in the same kitchen, with both clips equally long? That would be stronger evidence it recognized the action.</p>
+    </div>
   </section>
 
   <section id="method" aria-labelledby="method-title">
