@@ -1,0 +1,277 @@
+{
+ "version": 1,
+ "datasets": {
+  "field": [
+   {
+    "text": "Lift the lid of a white pot and put it back.",
+    "video": "media/field/001.mp4",
+    "audio": "media/field/001.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Tap a white pot lid with a thin stick.",
+    "video": "media/field/002.mp4",
+    "audio": "media/field/002.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Tap the kitchen counter with a thin stick.",
+    "video": "media/field/003.mp4",
+    "audio": "media/field/003.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Move a thin stick across a white pot lid.",
+    "video": "media/field/004.mp4",
+    "audio": "media/field/004.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Open the oven door and close it.",
+    "video": "media/field/005.mp4",
+    "audio": "media/field/005.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Open the microwave door and close it.",
+    "video": "media/field/006.mp4",
+    "audio": "media/field/006.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Open the oven door and close it.",
+    "video": "media/field/007.mp4",
+    "audio": "media/field/007.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Turn over a cardboard box of food wrap on the counter.",
+    "video": "media/field/008.mp4",
+    "audio": "media/field/008.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Tap a box of foil and roll it onto its side.",
+    "video": "media/field/009.mp4",
+    "audio": "media/field/009.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Squeeze a flexible pouch of dishwasher detergent.",
+    "video": "media/field/010.mp4",
+    "audio": "media/field/010.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Press bubble wrap inside a cardboard box.",
+    "video": "media/field/011.mp4",
+    "audio": "media/field/011.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Press the side of a large plastic water jug.",
+    "video": "media/field/012.mp4",
+    "audio": "media/field/012.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Pull at the film around a pack of water bottles.",
+    "video": "media/field/013.mp4",
+    "audio": "media/field/013.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Squeeze a small plastic water bottle.",
+    "video": "media/field/014.mp4",
+    "audio": "media/field/014.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Move utensils in the dishwasher basket.",
+    "video": "media/field/015.mp4",
+    "audio": "media/field/015.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Move a white colander in the dishwasher rack.",
+    "video": "media/field/016.mp4",
+    "audio": "media/field/016.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Lift a travel cup and set it back on the counter.",
+    "video": "media/field/017.mp4",
+    "audio": "media/field/017.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Lift a spray bottle and set it back on the counter.",
+    "video": "media/field/018.mp4",
+    "audio": "media/field/018.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Turn the kitchen faucet on and off.",
+    "video": "media/field/019.mp4",
+    "audio": "media/field/019.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Shake a spice grinder and set it down.",
+    "video": "media/field/020.mp4",
+    "audio": "media/field/020.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Shake a bottle of liquid and return it to the shelf.",
+    "video": "media/field/021.mp4",
+    "audio": "media/field/021.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Rest a lid across a green container and lift it off.",
+    "video": "media/field/022.mp4",
+    "audio": "media/field/022.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Put the lid on a green container.",
+    "video": "media/field/023.mp4",
+    "audio": "media/field/023.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Pick up a ring of keys from the table and put it down.",
+    "video": "media/field/024.mp4",
+    "audio": "media/field/024.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Fold a pair of jeans on the table.",
+    "video": "media/field/025.mp4",
+    "audio": "media/field/025.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Fold a dark garment on the table.",
+    "video": "media/field/026.mp4",
+    "audio": "media/field/026.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Scrape a wooden spoon across the inside of a frying pan.",
+    "video": "media/field/027.mp4",
+    "audio": "media/field/027.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Move a wooden spoon against the kitchen counter.",
+    "video": "media/field/028.mp4",
+    "audio": "media/field/028.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Lift the glass lid of a metal pot and put it back.",
+    "video": "media/field/029.mp4",
+    "audio": "media/field/029.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Grip the knob on a white pot lid and let go.",
+    "video": "media/field/030.mp4",
+    "audio": "media/field/030.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Lift the lid of a white pot and put it back.",
+    "video": "media/field/031.mp4",
+    "audio": "media/field/031.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Open the oven door and close it.",
+    "video": "media/field/032.mp4",
+    "audio": "media/field/032.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Turn a stove knob and turn it back.",
+    "video": "media/field/033.mp4",
+    "audio": "media/field/033.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Turn a stove knob and turn it back.",
+    "video": "media/field/034.mp4",
+    "audio": "media/field/034.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Open the oven door and close it.",
+    "video": "media/field/035.mp4",
+    "audio": "media/field/035.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Wipe the kitchen counter with a cloth.",
+    "video": "media/field/036.mp4",
+    "audio": "media/field/036.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Wipe a wooden table with a cloth.",
+    "video": "media/field/037.mp4",
+    "audio": "media/field/037.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Put a slotted wooden spoon into a utensil holder.",
+    "video": "media/field/038.mp4",
+    "audio": "media/field/038.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Put a wooden spoon into a utensil holder.",
+    "video": "media/field/039.mp4",
+    "audio": "media/field/039.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Cut a small orange snack on a paper towel on the table.",
+    "video": "media/field/040.mp4",
+    "audio": "media/field/040.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Cut a small orange snack on a paper towel on the table.",
+    "video": "media/field/041.mp4",
+    "audio": "media/field/041.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Cut a small orange snack on a paper towel on the counter.",
+    "video": "media/field/042.mp4",
+    "audio": "media/field/042.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Tap a kitchen knife on the counter.",
+    "video": "media/field/043.mp4",
+    "audio": "media/field/043.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Tap a kitchen knife on the stovetop.",
+    "video": "media/field/044.mp4",
+    "audio": "media/field/044.mp4",
+    "credit": "Reviewed action description"
+   },
+   {
+    "text": "Scrub a kitchen knife with a sponge over the sink.",
+    "video": "media/field/045.mp4",
+    "audio": "media/field/045.mp4",
+    "credit": "Reviewed action description"
+   }
+  ]
+ }
+}

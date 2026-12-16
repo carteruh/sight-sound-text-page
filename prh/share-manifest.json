@@ -3,8 +3,8 @@
   "study": "contact-prh",
   "analysis": "share-manifest",
   "mode": "public-safe",
-  "analytic_only": true,
-  "generated_utc": "2026-12-13T02:35:23Z",
+  "analytic_only": false,
+  "generated_utc": "2026-12-16T00:31:01Z",
   "source_commit": "668c37168657ff93c6ba6fdf5cbb040919358549",
   "source_short_commit": "668c371",
   "git_dirty": false,
@@ -13,8 +13,8 @@
   "epic_text_redacted": true,
   "robots_noindex_injected": true,
   "share_manifest_meta_injected": true,
-  "media_included": false,
-  "media_included_count": 0,
+  "media_included": true,
+  "media_included_count": 45,
   "media_excluded_count": 472,
   "excluded_media_datasets": [
     "ego4dsounds",
@@ -2879,28 +2879,7 @@
     "prh/live-fit-progress.jsonl",
     "prh/geometry-retrieval.png"
   ],
-  "licensing_notes": {
-    "ego4dsounds": {
-      "dataset": "ego4dsounds",
-      "license": "Ego4D License (signed agreement; no public redistribution of raw video/audio or raw narrations)",
-      "media_free_default": "excluded"
-    },
-    "EK": {
-      "dataset": "epic-kitchens",
-      "license": "EPIC-KITCHENS / EPIC-SOUNDS CC BY-NC 4.0 (attribution, non-commercial)",
-      "media_free_default": "excluded"
-    },
-    "MUSIC": {
-      "dataset": "music",
-      "license": "YouTube-sourced audio/video (copyright-restricted; no public redistribution)",
-      "media_free_default": "excluded"
-    },
-    "gh": {
-      "dataset": "greatest-hits",
-      "license": "Greatest Hits / Vis (academic research dataset; non-commercial / attribution)",
-      "media_free_default": "excluded"
-    }
-  },
+  "licensing_notes": "The six-cohort release adds 45 clean field recording previews and no licensed event media. Clips from MUSIC, Greatest Hits, EPIC-Kitchens, Ego4D and EPIC-Contact stay private.",
   "ego4d_text_jsons": [
     "index.json",
     "raw-events-table.json",
@@ -2909,7 +2888,7 @@
     "similarity-matrices.json",
     "projections.json"
   ],
-  "restricted_text_notice": "Pure-analytical public-safe bundle (analytic_only: true): all 472 raw media clips are omitted, all canonical Ego4D narrations are deterministically mapped to 'Ego4D text #<k>' and EPIC narrations to 'EPIC text #<k>' across every exported JSON (preserving exact tie counts and same_label/sameTxt identity), source site/prh/*.json files were left untouched, exported SHA-256 digests were recomputed, and the post-export fail-closed leak audit verified 0 Ego4D narration matches and 0 raw media files.",
+  "restricted_text_notice": "EPIC-Kitchens and Ego4D narration stays redacted in the historical analysis files. The six-cohort release adds no EPIC or Ego4D text. Its only text is the 45 reviewed field descriptions in paper/media.json.",
   "redaction_summary": {
     "ego4d_cohort_sha256": "49927d4ce8e609a574910e42755f8293f9d501f056344bf2c508c3c1a394cfdf",
     "distinct_ego4d_narrations_indexed": 199,
@@ -3023,505 +3002,1292 @@
     }
   },
   "leak_audit": {
-    "passed": true,
-    "files_scanned": 99,
-    "ego4d_narration_matches": 0,
-    "media_files_found": 0
+    "historical": {
+      "passed": true,
+      "files_scanned": 99,
+      "ego4d_narration_matches": 0,
+      "media_files_found": 0
+    },
+    "six_cohort": {
+      "passed": true,
+      "scope": "files added by the six-cohort release and the notice in paper/analysis.html",
+      "media_files": 45,
+      "media_outside_field_whitelist": 0,
+      "field_previews_matching_approved_sha256": 45,
+      "absolute_paths_found": 0,
+      "text_in_scores_file": 0,
+      "historical_text_scanned_again": false
+    }
   },
   "cloudflare_25mib_compliant": true,
   "max_file_bytes": 6002036,
-  "total_bytes": 23655009,
-  "file_count": 98,
+  "total_bytes": 41791742,
+  "file_count": 253,
   "files": [
     {
       "path": ".nojekyll",
-      "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
     },
     {
       "path": "index.html",
-      "bytes": 285,
-      "sha256": "37012dee205b5984cbd4b399ffb9ead2d16f42db0b6adb26675f24ed44126384"
+      "sha256": "37012dee205b5984cbd4b399ffb9ead2d16f42db0b6adb26675f24ed44126384",
+      "bytes": 285
+    },
+    {
+      "path": "paper/action-plan.md",
+      "sha256": "f3af0a8fd49b71c43a9fe2b070d330a188fdafaded22f97e2128f32a82ec4d3d",
+      "bytes": 3515
+    },
+    {
+      "path": "paper/action.csv",
+      "sha256": "b2bb2f0087aa0bb345478e631216c8b48f6745dccd362416160114cb6567eb51",
+      "bytes": 5938
+    },
+    {
+      "path": "paper/analysis.html",
+      "sha256": "0c5387f280b142f694ae647e1d0c7e90c0e7b74caf43fbce4d6aaac5fdcd2955",
+      "bytes": 11546
     },
     {
       "path": "paper/anchors.js",
-      "bytes": 26724,
-      "sha256": "cab353eea57973dc8582c747ad60174b847c4e980c1d67768943f7fe61c19911"
+      "sha256": "cab353eea57973dc8582c747ad60174b847c4e980c1d67768943f7fe61c19911",
+      "bytes": 26724
     },
     {
       "path": "paper/app.js",
-      "bytes": 22720,
-      "sha256": "3c34dd5b849a3168e401b66315311307e1d4a4607cfb79cba75776637158d82f"
+      "sha256": "3c34dd5b849a3168e401b66315311307e1d4a4607cfb79cba75776637158d82f",
+      "bytes": 22720
     },
     {
       "path": "paper/archive.js",
-      "bytes": 22452,
-      "sha256": "32358e29704f8a8375c01a7afd9d4cb336cb7610874884e0cb17ba8571a612ea"
+      "sha256": "32358e29704f8a8375c01a7afd9d4cb336cb7610874884e0cb17ba8571a612ea",
+      "bytes": 22452
+    },
+    {
+      "path": "paper/background-paired.csv",
+      "sha256": "f07615e36228ecb1a12eec3c075ec7f75a6a92e975256fb9f190e9e2c469ab8b",
+      "bytes": 64081
+    },
+    {
+      "path": "paper/background-plan.md",
+      "sha256": "b8d87ca680053a24283310107c1895aee9c5384c5d64261a77d5f4d4bb545c42",
+      "bytes": 3372
+    },
+    {
+      "path": "paper/background.csv",
+      "sha256": "f3e60b640c78ea811141b23c55338cd618213b610e192ac508172fa0a317924e",
+      "bytes": 59330
+    },
+    {
+      "path": "paper/background.pdf",
+      "sha256": "fa8b036f401cfcfb781ef2e69ae2f1bdbf90acea2de053f7f06309ce2d073ad5",
+      "bytes": 33782
+    },
+    {
+      "path": "paper/background.png",
+      "sha256": "b43651a74b3cc182c043d8a3f2bbe31e60e101c53be9d036ae9cbeda4573e2f6",
+      "bytes": 138201
+    },
+    {
+      "path": "paper/bridge-checked.csv",
+      "sha256": "74ce70ab6c83b9dafc751eb5ffe194e04294c784ebbd0b921fe33d7ab65eaf16",
+      "bytes": 168598
+    },
+    {
+      "path": "paper/bridge.csv",
+      "sha256": "59155a5d6532071f4c606a555edc1c252c0e3f79cf566ff3fa5580a7d2e8b944",
+      "bytes": 233073
+    },
+    {
+      "path": "paper/budget.csv",
+      "sha256": "b9d6a574acadc422dd13ae0b4cd53a5b7fe3edfb79df5877fac86dadfdc3930a",
+      "bytes": 21609
+    },
+    {
+      "path": "paper/category-plan.md",
+      "sha256": "6994abd0a9c4244869ba3193101dc3a1e4b79352fe14739c5f0b57b15233239c",
+      "bytes": 4378
+    },
+    {
+      "path": "paper/category.csv",
+      "sha256": "e51573a03d2a0536c4ba0578dbd29f4785bfa6f1fee82584a353d8d27a0f5c87",
+      "bytes": 119444
+    },
+    {
+      "path": "paper/category.pdf",
+      "sha256": "84c81827a769292522860a3dfaadb18e5a9a4bd61057b1fa806e009d36282d02",
+      "bytes": 28171
+    },
+    {
+      "path": "paper/category.png",
+      "sha256": "0239d84b57a88b8541bff2721db65643051e28a88eaa963ad73d589740d0b02a",
+      "bytes": 126637
+    },
+    {
+      "path": "paper/centering-plan.md",
+      "sha256": "3182aa9f97f9db3a33d6720a8c1a77b3b5e674404cbf779d5f3de9ecb515f5a5",
+      "bytes": 2768
+    },
+    {
+      "path": "paper/centering.csv",
+      "sha256": "df45cb7079a1cbd52a6ba046f3f34bffaccb35696b0e16cab76c3da3c462f260",
+      "bytes": 27105
+    },
+    {
+      "path": "paper/checks.csv",
+      "sha256": "3c2c80024a6ff2ca7f4ee9c63ef9de56afc02941158869f83741f99d31c32f56",
+      "bytes": 10494
+    },
+    {
+      "path": "paper/cknna.csv",
+      "sha256": "dc7bfb1878fc36caee7ee8056bc60cae7d2ed7806dc4689a801f7c78949263d9",
+      "bytes": 4327
+    },
+    {
+      "path": "paper/clap-plan.md",
+      "sha256": "679f1ab7c09766f8755ab015d184438dadd54d9fb853daa5c752e030e2a7c330",
+      "bytes": 3392
+    },
+    {
+      "path": "paper/complement-plan.md",
+      "sha256": "a8d1110bad8965836c8f882b8e4925d9d1a5cd549bd7dd2073add56d5ee8fc34",
+      "bytes": 1959
+    },
+    {
+      "path": "paper/complement.csv",
+      "sha256": "80eadb9d99364688bb0a1297278fb1dfa93e8a8ecda1b2bfee7db9892dacaa9e",
+      "bytes": 16847
+    },
+    {
+      "path": "paper/complement.pdf",
+      "sha256": "bb0af0cb3a600cf532cb359195abdcfbc7b263a799bb9a4c07a699f8d2fbf195",
+      "bytes": 29187
+    },
+    {
+      "path": "paper/complement.png",
+      "sha256": "105c1df6075ee206458aa505ca34ecb0ecf3896d23ca160cfeb787298b3bd9f9",
+      "bytes": 115570
     },
     {
       "path": "paper/components.css",
-      "bytes": 19491,
-      "sha256": "1f3ad452f457310183bc867ebf3f96c0ad9f5ccd3d6789cbe5ea96c8ce9cf66b"
+      "sha256": "1f3ad452f457310183bc867ebf3f96c0ad9f5ccd3d6789cbe5ea96c8ce9cf66b",
+      "bytes": 19491
+    },
+    {
+      "path": "paper/contact-cue-plan.md",
+      "sha256": "b4222018b2b6cdd0c08de73519e8790b1a4223fd0d96fdcbc4125e8038226a66",
+      "bytes": 2948
+    },
+    {
+      "path": "paper/contact-cues.csv",
+      "sha256": "e6179a185db0a6205b84dd9ffceb3f81997c07a3b556d92725de3c6feda6f2c0",
+      "bytes": 122722
+    },
+    {
+      "path": "paper/contact-plan.md",
+      "sha256": "610359ef08448ab286671c77d94ff921d493de8d30f0da4cb3f740535e3a68ef",
+      "bytes": 3647
+    },
+    {
+      "path": "paper/contact-transfer.csv",
+      "sha256": "4609a9c1689227e6fce6ae0be2aa9816cdd29fa76bf9d4485d598f6f3fbc4640",
+      "bytes": 24486
+    },
+    {
+      "path": "paper/contact.pdf",
+      "sha256": "7f02b792e94ada930b5f7fd5dfbb1a3d9ba00a5d2d1e3c77ad81b2b4b9b5529b",
+      "bytes": 29142
+    },
+    {
+      "path": "paper/contact.png",
+      "sha256": "ad2606a28042bb565ef2c85df382376797710c2968b640fc5bd2ef9ff8f2cd3b",
+      "bytes": 131009
+    },
+    {
+      "path": "paper/crossed.csv",
+      "sha256": "ab2fdee792dad272589e06d14da01c738ceee2f6d4ff35543f437d45882e50bc",
+      "bytes": 5951
+    },
+    {
+      "path": "paper/descriptions.csv",
+      "sha256": "a8c0bbafcbf39dc64aa7aeaacb053bd5314a3fb497ce689441f02896aa0c3235",
+      "bytes": 7572
+    },
+    {
+      "path": "paper/diagnostics-plan.md",
+      "sha256": "373bcf7569d2513fbff49c64cac8b65ae317d2856495e298711b8255b0c5c0d7",
+      "bytes": 7075
+    },
+    {
+      "path": "paper/diagnostics.pdf",
+      "sha256": "1989c53168610ddffdff54c7b2d985f33690c70247b27255f54e11bbf98e4351",
+      "bytes": 27024
+    },
+    {
+      "path": "paper/diagnostics.png",
+      "sha256": "449893c4655571db51dbb2bc0a36857f14c7d43299aeeba45d3d83acbec36f5b",
+      "bytes": 149820
+    },
+    {
+      "path": "paper/differences.pdf",
+      "sha256": "c33b3300d0e940afbb17a3f33f8fac2bcdc2b55da990dc51cb97a579d5cf5370",
+      "bytes": 27288
+    },
+    {
+      "path": "paper/differences.png",
+      "sha256": "088a47720cb7175b72d4740ba09831683705c003e45fcd632120d4f31faee733",
+      "bytes": 91272
+    },
+    {
+      "path": "paper/duration.csv",
+      "sha256": "cc3d87389901264e0985644b55f8b5f727a6bf232d54d8d2bed2b76d78fd4354",
+      "bytes": 7700
+    },
+    {
+      "path": "paper/encoders.csv",
+      "sha256": "f131dfd77f371835165656b512ee6fbc785685ca7235df735f62b49f136cfb6f",
+      "bytes": 241149
     },
     {
       "path": "paper/events.css",
-      "bytes": 5766,
-      "sha256": "3f186e7c4d82414d0368f9c79c7572818b5f698da1f5eabaff7e0a221605194f"
+      "sha256": "3f186e7c4d82414d0368f9c79c7572818b5f698da1f5eabaff7e0a221605194f",
+      "bytes": 5766
     },
     {
       "path": "paper/events.js",
-      "bytes": 24394,
-      "sha256": "8405de511bb40ad8fe845bae521d14c08984ab5fa5ef2001d793ba8fe334b0be"
+      "sha256": "8405de511bb40ad8fe845bae521d14c08984ab5fa5ef2001d793ba8fe334b0be",
+      "bytes": 24394
     },
     {
       "path": "paper/explorer.js",
-      "bytes": 23809,
-      "sha256": "f3b108adcec925aaaaaecb866b8a637108c663869423d190bbef0187625a0274"
+      "sha256": "f3b108adcec925aaaaaecb866b8a637108c663869423d190bbef0187625a0274",
+      "bytes": 23809
     },
     {
       "path": "paper/export.js",
-      "bytes": 8479,
-      "sha256": "4f8f74be820ac7758eaec8c739531e1848c043974f7f5171302d20545b462d2c"
+      "sha256": "4f8f74be820ac7758eaec8c739531e1848c043974f7f5171302d20545b462d2c",
+      "bytes": 8479
+    },
+    {
+      "path": "paper/field-windows.csv",
+      "sha256": "84804b3e1e90fc63df9649baee7de9db1f11c26118cd291607ffcab33f1591da",
+      "bytes": 3385
     },
     {
       "path": "paper/figures.js",
-      "bytes": 92737,
-      "sha256": "b48a64b2366a893c64ebdeac9c217368b3e261635f32e2ad96238fac6cb68f9c"
+      "sha256": "b48a64b2366a893c64ebdeac9c217368b3e261635f32e2ad96238fac6cb68f9c",
+      "bytes": 92737
     },
     {
       "path": "paper/figures/anchors.pdf",
-      "bytes": 20447,
-      "sha256": "c58615e95fc24b4341a24941b6ea0cf59653b25aa5b4795ae85032288d0a3c1d"
+      "sha256": "c58615e95fc24b4341a24941b6ea0cf59653b25aa5b4795ae85032288d0a3c1d",
+      "bytes": 20447
     },
     {
       "path": "paper/figures/anchors.svg",
-      "bytes": 100840,
-      "sha256": "6c6ce061cc2d5d2b02318b6773c585166e3c37170b0e64669ba02df49d50e1ac"
+      "sha256": "6c6ce061cc2d5d2b02318b6773c585166e3c37170b0e64669ba02df49d50e1ac",
+      "bytes": 100840
     },
     {
       "path": "paper/figures/data.csv",
-      "bytes": 1282286,
-      "sha256": "09381541e6f99d6e1b0fc81eba6a8642ed598747cdf0e41fc21919a39d31df8a"
+      "sha256": "09381541e6f99d6e1b0fc81eba6a8642ed598747cdf0e41fc21919a39d31df8a",
+      "bytes": 1282286
     },
     {
       "path": "paper/figures/geometry-vs-retrieval.pdf",
-      "bytes": 17276,
-      "sha256": "bd32a40716dfd0ddaad2dd2650977c04d4c9bbed9de1a5f284abffbc5b5a5bf2"
+      "sha256": "bd32a40716dfd0ddaad2dd2650977c04d4c9bbed9de1a5f284abffbc5b5a5bf2",
+      "bytes": 17276
     },
     {
       "path": "paper/figures/geometry-vs-retrieval.svg",
-      "bytes": 23688,
-      "sha256": "8d5ddd93669cc64e73731b78e5235effb4498a8dd917bba9bd8f88af84c67e49"
+      "sha256": "8d5ddd93669cc64e73731b78e5235effb4498a8dd917bba9bd8f88af84c67e49",
+      "bytes": 23688
     },
     {
       "path": "paper/figures/geometry.pdf",
-      "bytes": 20500,
-      "sha256": "d9df4fd94fffed3671ea77ee0479040310ae764d3a52cd634328f89b47e60844"
+      "sha256": "d9df4fd94fffed3671ea77ee0479040310ae764d3a52cd634328f89b47e60844",
+      "bytes": 20500
     },
     {
       "path": "paper/figures/geometry.svg",
-      "bytes": 59362,
-      "sha256": "321e56f9399f369c56f08c063dcf50eda359aea8cb3895db9942231012933bad"
+      "sha256": "321e56f9399f369c56f08c063dcf50eda359aea8cb3895db9942231012933bad",
+      "bytes": 59362
     },
     {
       "path": "paper/figures/inputs/anchor-sensitivity.json",
-      "bytes": 909535,
-      "sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809"
+      "sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809",
+      "bytes": 909535
     },
     {
       "path": "paper/figures/inputs/geometry-retrieval.json",
-      "bytes": 14341,
-      "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
+      "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58",
+      "bytes": 14341
     },
     {
       "path": "paper/figures/inputs/index.json",
-      "bytes": 1272119,
-      "sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9"
+      "sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9",
+      "bytes": 1272119
     },
     {
       "path": "paper/figures/manifest.json",
-      "bytes": 15900,
-      "sha256": "a6f42ae05d3e9a543f3086b6571e0d347ee72b293bb9ff265e418bc0441a12b3"
+      "sha256": "6fb7912ca0d86a4a3c9e7b0ab78215acfb8a4e4c18934874c7fb6f5c02d10d2f",
+      "bytes": 15903
     },
     {
       "path": "paper/figures/retrieval.pdf",
-      "bytes": 21169,
-      "sha256": "a9b45c0d497287deb7472f3a9f79f66942fe66ffc9d5c6c7ed3a232ec6071e60"
+      "sha256": "a9b45c0d497287deb7472f3a9f79f66942fe66ffc9d5c6c7ed3a232ec6071e60",
+      "bytes": 21169
     },
     {
       "path": "paper/figures/retrieval.svg",
-      "bytes": 40348,
-      "sha256": "55c6a57decb8f869832cc3185bcfac205df15886decd332fb817ee91bc3dd594"
+      "sha256": "55c6a57decb8f869832cc3185bcfac205df15886decd332fb817ee91bc3dd594",
+      "bytes": 40348
+    },
+    {
+      "path": "paper/fixed-interference-plan.md",
+      "sha256": "dd68924d0b7ba08350676b93fa2e9758c98f56a1d4dfb4fd2c52cf495c93dc28",
+      "bytes": 2377
+    },
+    {
+      "path": "paper/fixed-interference.csv",
+      "sha256": "e27edf56077b411829dc1a4eb11095bdf7ec563164c78bb742daaa0971ca4f9d",
+      "bytes": 80039
+    },
+    {
+      "path": "paper/gallery.csv",
+      "sha256": "c4e87f0ec8b6316f549be6402ade978d548254cee46dbe1e83b9debed1499719",
+      "bytes": 19213
     },
     {
       "path": "paper/identifiability.js",
-      "bytes": 33524,
-      "sha256": "28db524cb721bc94a42610f1c91d809a57bafa3589aee3e60628a1e9954350ea"
+      "sha256": "28db524cb721bc94a42610f1c91d809a57bafa3589aee3e60628a1e9954350ea",
+      "bytes": 33524
     },
     {
       "path": "paper/index.html",
-      "bytes": 11191,
-      "sha256": "f4fd0b36c3d86b26ba3996f275eca5088bfcdc98d955a548c6c9a1bff94a5697"
+      "sha256": "66c914f35138bedbc04637a46e4af9c9fd031b75c3358a956d80a1078db51534",
+      "bytes": 560923
+    },
+    {
+      "path": "paper/interference.csv",
+      "sha256": "7d283b18a5e52194c50ca4d631c2f5b7e88e45dbfe9c51bdde1bf91e68ce2c2d",
+      "bytes": 4636
+    },
+    {
+      "path": "paper/language-geometry-plan.md",
+      "sha256": "b1a8c1081d3e051c22af8f4baeece36e69adac293c51f7c76e5ca214bb7e7110",
+      "bytes": 3564
+    },
+    {
+      "path": "paper/language-geometry.csv",
+      "sha256": "d8b71776076120ea5b3ab3f33fd8496edfbcf707f524ff96a810e79ace3694de",
+      "bytes": 4026
+    },
+    {
+      "path": "paper/language.pdf",
+      "sha256": "d57f96eacd079d23d95d077da57f45f094bb221c75b93300c9f33b7b676f7bf7",
+      "bytes": 28687
+    },
+    {
+      "path": "paper/language.png",
+      "sha256": "d9d5bf8d655af77637b6f6d18331635d322774976c9c2777970787e7bb244536",
+      "bytes": 118906
+    },
+    {
+      "path": "paper/length-swaps.csv",
+      "sha256": "87d7328145a1947bed5ebe64fe9208cf7e8d944db3968f08ef97e72e6c8ac2af",
+      "bytes": 1741
     },
     {
       "path": "paper/literature_scale.js",
-      "bytes": 15824,
-      "sha256": "73ed9df8ddbd41a8f7d64fc3f25883e843e79c7815f58b90b0d50a09d8064681"
+      "sha256": "73ed9df8ddbd41a8f7d64fc3f25883e843e79c7815f58b90b0d50a09d8064681",
+      "bytes": 15824
     },
     {
       "path": "paper/matrices.js",
-      "bytes": 20705,
-      "sha256": "8d118dba7c49da66e5fda2471e063f4ee2b098ec0c62755360242840e102f4b6"
+      "sha256": "8d118dba7c49da66e5fda2471e063f4ee2b098ec0c62755360242840e102f4b6",
+      "bytes": 20705
+    },
+    {
+      "path": "paper/means.csv",
+      "sha256": "1581a71e223d29dc2b46949b36b20e79bd8588700f329759694603bd863f9942",
+      "bytes": 976
+    },
+    {
+      "path": "paper/media.json",
+      "sha256": "7df8991e6ca87a4e90ee9bb90c2c00237ea87def4054462734a5471195cc5724",
+      "bytes": 8410
+    },
+    {
+      "path": "paper/media/field/001.mp4",
+      "sha256": "651f40c19ea822ad00568d87527b076165338a0666c0b4147d11f1c632bb8a14",
+      "bytes": 119105
+    },
+    {
+      "path": "paper/media/field/002.mp4",
+      "sha256": "dfc25706ab2a1b9996f3d35254f389824249114c4dd42446da4ee52dd7740fc1",
+      "bytes": 108735
+    },
+    {
+      "path": "paper/media/field/003.mp4",
+      "sha256": "519c78db5b729972946b7547ef2edbce8f4d3a345a3842d5622af9138fc1bbb8",
+      "bytes": 77625
+    },
+    {
+      "path": "paper/media/field/004.mp4",
+      "sha256": "ea84c7be87fc5d317bae8c85cbbd2e3bf38e903f658e14b3200c22196a2cb5c3",
+      "bytes": 73396
+    },
+    {
+      "path": "paper/media/field/005.mp4",
+      "sha256": "247aeef6bb65c5da8d25ad8b7558d3df04bc954f54fd0241aa54b9204f974eca",
+      "bytes": 329752
+    },
+    {
+      "path": "paper/media/field/006.mp4",
+      "sha256": "eb3661845ffb16a864142af6965974db3eff0c12cb8fb1ac8d69a579003cd0d9",
+      "bytes": 184196
+    },
+    {
+      "path": "paper/media/field/007.mp4",
+      "sha256": "80477470a2fbe323428bb45f7b4e17ffaa83cc6fea39abfe4988a856e70bcb72",
+      "bytes": 322813
+    },
+    {
+      "path": "paper/media/field/008.mp4",
+      "sha256": "e58ee73577cd7f56b7c23968ba4530d21c022edfbbe63906e3b7bfa1d6e25afc",
+      "bytes": 146986
+    },
+    {
+      "path": "paper/media/field/009.mp4",
+      "sha256": "3f7a3d5e695bad177594aee3bab25429a1050eae328ae8112dcbfe5deb8d0146",
+      "bytes": 160827
+    },
+    {
+      "path": "paper/media/field/010.mp4",
+      "sha256": "51708a2ddd9f23ebec6f31b039b7d225e96544b469a10bcd784c1b25b05a54ba",
+      "bytes": 120791
+    },
+    {
+      "path": "paper/media/field/011.mp4",
+      "sha256": "584e0cd6658955becaf6395124545071fe70c5a7a1e33c60d26b2afe820f8ee0",
+      "bytes": 107088
+    },
+    {
+      "path": "paper/media/field/012.mp4",
+      "sha256": "4aac46730588d78e14edab78e14701268cebbdd42f3568cc769c5969a057b134",
+      "bytes": 119363
+    },
+    {
+      "path": "paper/media/field/013.mp4",
+      "sha256": "ee6ad17057d99a189d07568632dadbffeb993360576b2611f7e811654cdabcb1",
+      "bytes": 209068
+    },
+    {
+      "path": "paper/media/field/014.mp4",
+      "sha256": "1cee4569e46e749062c279b7ed28b41da0df18a25b70f680c8c4540bbcd0483b",
+      "bytes": 131546
+    },
+    {
+      "path": "paper/media/field/015.mp4",
+      "sha256": "ce0d748ef44b8f5c2174b7d4f7dff87842faeb38647db3426f399a32924ac255",
+      "bytes": 214403
+    },
+    {
+      "path": "paper/media/field/016.mp4",
+      "sha256": "1bb9e8fe0adbed05f226973abd86518e3fadea01d706359991991623455c52e4",
+      "bytes": 250196
+    },
+    {
+      "path": "paper/media/field/017.mp4",
+      "sha256": "dc04e35c3a3fe13972016628cfd110bee0b1d760d43127079e4f4ef3d21367ad",
+      "bytes": 124143
+    },
+    {
+      "path": "paper/media/field/018.mp4",
+      "sha256": "b774c8c234196a26090d3cbb3c89fa169e6e37294ad16d28ae85c59cae5cec3c",
+      "bytes": 192546
+    },
+    {
+      "path": "paper/media/field/019.mp4",
+      "sha256": "31868ae5a793656af9aa18948993f7d77d23c4d7ecbc54fa90c93defa09b965a",
+      "bytes": 124780
+    },
+    {
+      "path": "paper/media/field/020.mp4",
+      "sha256": "345fda6421b6b5a8d6fadd026cd4f9adc52902578b79c13e58223ff22d3649c6",
+      "bytes": 191361
+    },
+    {
+      "path": "paper/media/field/021.mp4",
+      "sha256": "a912db505612527e860639f31ae0a81f8710ab89c77aac0052959ed079048903",
+      "bytes": 232474
+    },
+    {
+      "path": "paper/media/field/022.mp4",
+      "sha256": "c4bc234bf170dab8dbd6d11d2b9a0b2c954b14649efeee1831cf1c09f7ffe64d",
+      "bytes": 159725
+    },
+    {
+      "path": "paper/media/field/023.mp4",
+      "sha256": "ce5dd7091e9e501c26edd17efb336f9a6826a1c3a21d784016cbfedf7d83e17b",
+      "bytes": 181069
+    },
+    {
+      "path": "paper/media/field/024.mp4",
+      "sha256": "645d9b7413394b5b6fc0c00b08b27b3c8e0a4b59a3487337a6fa1bd90ca03d4f",
+      "bytes": 105152
+    },
+    {
+      "path": "paper/media/field/025.mp4",
+      "sha256": "0ddb9730f15e82c9b6ab1b2fa5f167a3e77ad6c30fe0b36ea06fbe6693cd0700",
+      "bytes": 452709
+    },
+    {
+      "path": "paper/media/field/026.mp4",
+      "sha256": "fab3b7f3ce1602793e2171ca10f0261ab7fcf94425f371600f5356095a00b9cc",
+      "bytes": 152113
+    },
+    {
+      "path": "paper/media/field/027.mp4",
+      "sha256": "b4e2f790eb612f6f7f50d2a60baef55aa76c16417f63c77e0f57caf9ad16a1ed",
+      "bytes": 154496
+    },
+    {
+      "path": "paper/media/field/028.mp4",
+      "sha256": "d6996105ab1db5c90edcb4e0795e0ef907d26874b38bbd31f9622714f4d2af32",
+      "bytes": 129539
+    },
+    {
+      "path": "paper/media/field/029.mp4",
+      "sha256": "5e07719d269ef69cd83e7e92413261c19ef995206e72c1ce3e0016e622270a6e",
+      "bytes": 167611
+    },
+    {
+      "path": "paper/media/field/030.mp4",
+      "sha256": "536f90f44765e8199c55fce6034c547449b0917a96031c7e8e1730fff42c2729",
+      "bytes": 92599
+    },
+    {
+      "path": "paper/media/field/031.mp4",
+      "sha256": "7329bed78e48ed01cc91b85066a66c5e0ef83a36de2d3d1c5d63d0ed92291c08",
+      "bytes": 126917
+    },
+    {
+      "path": "paper/media/field/032.mp4",
+      "sha256": "59906437b1edd727fe230372abaff0241f3eb19279ed844df329bc654e31798d",
+      "bytes": 317793
+    },
+    {
+      "path": "paper/media/field/033.mp4",
+      "sha256": "81addc1878e06029e009a92e075a0db89dbfd0b8df2d993860682973413813b5",
+      "bytes": 142076
+    },
+    {
+      "path": "paper/media/field/034.mp4",
+      "sha256": "23461585c6d30a6655a0d3796caa5dca57be0f6b28190b32b7deb6a7dc81d8d0",
+      "bytes": 153712
+    },
+    {
+      "path": "paper/media/field/035.mp4",
+      "sha256": "13524366f2d5d918bcabbcf8e19fa7a74d2f3f26de8b49cfa7d142bbe0aa7628",
+      "bytes": 324903
+    },
+    {
+      "path": "paper/media/field/036.mp4",
+      "sha256": "560c6539689c674176da0bc95280ba9e769979cc67ff7787c3a8a44f1220c3f4",
+      "bytes": 233838
+    },
+    {
+      "path": "paper/media/field/037.mp4",
+      "sha256": "e057013f44e818cabad69c49c2e328f6cff89e8a97cafc9de9de4f3e0103801f",
+      "bytes": 234145
+    },
+    {
+      "path": "paper/media/field/038.mp4",
+      "sha256": "c4a297b86b6b326b488007b32586a86d25e8f211e265b340d51871f0f5df69a3",
+      "bytes": 191141
+    },
+    {
+      "path": "paper/media/field/039.mp4",
+      "sha256": "75d77ff5a6ba013b31498eb91218556bc0f85c26909672cdc931d6c18da0c57e",
+      "bytes": 167696
+    },
+    {
+      "path": "paper/media/field/040.mp4",
+      "sha256": "3335e1bf92289b55541b3389c5263ce767bcd75285274af7409bf3c845dd110a",
+      "bytes": 129042
+    },
+    {
+      "path": "paper/media/field/041.mp4",
+      "sha256": "60439a5c88d56c5cef2b6ca10de167b15bca1fa2861e634aa6319fe2cefcdcb7",
+      "bytes": 136367
+    },
+    {
+      "path": "paper/media/field/042.mp4",
+      "sha256": "0cbfdc357a3d8bc6a023e50f64340f3e9ef0a58a2d0a40e2b5b04f3867e57fdd",
+      "bytes": 130801
+    },
+    {
+      "path": "paper/media/field/043.mp4",
+      "sha256": "f537c243d145c43c64c5d029c2abc8427c97a4fa2d2964ff0989277de67cf652",
+      "bytes": 72165
+    },
+    {
+      "path": "paper/media/field/044.mp4",
+      "sha256": "bc8e7799d36f86e3e0e7325131e56a09ef4dc18d8e59e8221efb541a2a597502",
+      "bytes": 178794
+    },
+    {
+      "path": "paper/media/field/045.mp4",
+      "sha256": "bdc9f75ef31db132d906a56c30f117480fc71f07f654395a7610dfaf51ce436a",
+      "bytes": 127710
+    },
+    {
+      "path": "paper/motion-geometry.csv",
+      "sha256": "bda3857f6091de7783aac742b8592a1d41200c5a0f11782e592c66fc28d8f13f",
+      "bytes": 4908
+    },
+    {
+      "path": "paper/motion-plan.md",
+      "sha256": "9d922ba1a3f1fe1f19b742f699ce4aded9f21125689aa0a5d456b7cb73335792",
+      "bytes": 9484
+    },
+    {
+      "path": "paper/motion.pdf",
+      "sha256": "4325c5a03db480d89af8ed33bf6a7a4a97b5971e0ff3883a503a0d3d6128aea2",
+      "bytes": 29753
+    },
+    {
+      "path": "paper/motion.png",
+      "sha256": "0755b1e9acc4905f0d4307581aa8e83de57e9d63823a6fd0fef2bc9e04d84c90",
+      "bytes": 140218
+    },
+    {
+      "path": "paper/neighbor-scale-plan.md",
+      "sha256": "063f65925c9dd74cd44622a8d8ea1d812a57f18d94dab9ff23c23d5236998fb5",
+      "bytes": 1510
+    },
+    {
+      "path": "paper/neighbor-scale.csv",
+      "sha256": "30c9f4196a346cea8a4c6a7e383b57f75b3cc5f08171b77c633887f16d780b69",
+      "bytes": 9729
+    },
+    {
+      "path": "paper/neighbors-large.csv",
+      "sha256": "8be99876d1657feb0a72d828f9df8027428e42b9af41e04be6f502d7700f562f",
+      "bytes": 2053
+    },
+    {
+      "path": "paper/neighbors.csv",
+      "sha256": "fda69dd8f1ae8d96fb740e02307a30319540aa129c9c2bec99f16154dc95967e",
+      "bytes": 6128
+    },
+    {
+      "path": "paper/noise.csv",
+      "sha256": "62650cd62fa927d7b4599856f721a1afd38ef29cfd1cff02a9f04695af0d7369",
+      "bytes": 15988
+    },
+    {
+      "path": "paper/null-draws.csv",
+      "sha256": "b60b17676c4c34f8e1a343a4b8396c750d205e2771bec96dd5a196e7112e396f",
+      "bytes": 8028
+    },
+    {
+      "path": "paper/null-plan.md",
+      "sha256": "64f464e2f664189bae811e00df8773f68ff2e257fa8db31f95cd30cbfb353126",
+      "bytes": 1179
+    },
+    {
+      "path": "paper/null.csv",
+      "sha256": "1c7ab44f5c102cc74f7fc727832f0dadcf45d0555810215e2255ae8591687044",
+      "bytes": 4782
+    },
+    {
+      "path": "paper/overview.pdf",
+      "sha256": "a630adfbe5c087f66f10d586cabd6d9d3879fc1d42f1b16d352811f75b53cb53",
+      "bytes": 250888
+    },
+    {
+      "path": "paper/paired-archive.csv",
+      "sha256": "8b382bad299ddd8f3109eb98f7f7af553090d69abe63310d9977dd2d7e8c38b1",
+      "bytes": 23432
     },
     {
       "path": "paper/paper.css",
-      "bytes": 15088,
-      "sha256": "722f57ccfb71a744f5f057bf6f9adbfa3956fc517cdf5fe4debfa4164eea412a"
+      "sha256": "722f57ccfb71a744f5f057bf6f9adbfa3956fc517cdf5fe4debfa4164eea412a",
+      "bytes": 15088
+    },
+    {
+      "path": "paper/probe.csv",
+      "sha256": "90f2850cb4f952fd1d53b3b8e68ffdc79a1f8a4560bd37fa92f853c78e188678",
+      "bytes": 1782
     },
     {
       "path": "paper/projection.js",
-      "bytes": 23956,
-      "sha256": "1a10ffe896eb58ba9f50116bd0cb69af915e5728ef7a725c4049825f6829175d"
+      "sha256": "1a10ffe896eb58ba9f50116bd0cb69af915e5728ef7a725c4049825f6829175d",
+      "bytes": 23956
+    },
+    {
+      "path": "paper/protocol.md",
+      "sha256": "3349ba2918a8c7612128ad53e02f59576b71242b57f1802ef6f2b9b20cb3a8f1",
+      "bytes": 26095
+    },
+    {
+      "path": "paper/rank-plan.md",
+      "sha256": "c561593da3b14449e21f8529f73e13e2eb4c242c69a51a985fc0dd075e14b3e5",
+      "bytes": 4439
     },
     {
       "path": "paper/raw_table.js",
-      "bytes": 14345,
-      "sha256": "74c5d73ff55ea4ff92f76afb1268a7431458e08f25b99b30bbaca333c86f17ec"
+      "sha256": "74c5d73ff55ea4ff92f76afb1268a7431458e08f25b99b30bbaca333c86f17ec",
+      "bytes": 14345
+    },
+    {
+      "path": "paper/reader.css",
+      "sha256": "bbd9d01cbb3bd0daed2cfec288f1ccb048f876f0b83d43355822862bd3857e0e",
+      "bytes": 56307
+    },
+    {
+      "path": "paper/reader.js",
+      "sha256": "3ec0e7c0a570c1d6f87535740583b8ce23a838414cc71f4ee17744eefba71c51",
+      "bytes": 223402
+    },
+    {
+      "path": "paper/reassignment.csv",
+      "sha256": "48ec2e86378159adddbcbd8e7a7dda6a6010bbe112d1a4bf7a5c83d6cb132979",
+      "bytes": 2947
+    },
+    {
+      "path": "paper/recording.csv",
+      "sha256": "df81d316284b412b8a902166ac7dfe66e12d10b0c2d977d34353f49d5b0662b5",
+      "bytes": 2972
+    },
+    {
+      "path": "paper/repeats.csv",
+      "sha256": "ac4deae7617fc3ee1f74f66e895ce0b622522f595b1429d5bf623d171b37d9c8",
+      "bytes": 3910
+    },
+    {
+      "path": "paper/replay.csv",
+      "sha256": "efdb02d8f9323b4901211c9afc35a0b88b7594f86fa892104f3d1b175550fbe2",
+      "bytes": 21331
+    },
+    {
+      "path": "paper/results.csv",
+      "sha256": "e5a17b83529f7cf4aeb984d0cce94ee38f655a381747c0410c6a0b02d2ea1e56",
+      "bytes": 8789
+    },
+    {
+      "path": "paper/results.md",
+      "sha256": "1ddb7a9173bfc142b2864a78250e3ecd68ff49690d61971c7a7461dabcb068d7",
+      "bytes": 14389
+    },
+    {
+      "path": "paper/retrieval.csv",
+      "sha256": "eadd4ddac5e59b3cdf9ac2b3af65ce1ca7a6175ba55fb071b83e93ff008c6b25",
+      "bytes": 32616
+    },
+    {
+      "path": "paper/rivals.csv",
+      "sha256": "f4341b91b79ef433a67f1e76b758d1bd80ad104cc2ebde1a804a7d94eea73354",
+      "bytes": 65374
+    },
+    {
+      "path": "paper/rosetta.csv",
+      "sha256": "8afd907968b0899c8fbbd52ae07f3cb9ec55027858c8533d6d2be7b454f54e2d",
+      "bytes": 10764
+    },
+    {
+      "path": "paper/rotation-plan.md",
+      "sha256": "7608cb53e645b29e09826b12bf711d982cf78a73de5aa67bfb93922e0ad2f42c",
+      "bytes": 3015
+    },
+    {
+      "path": "paper/rotation.csv",
+      "sha256": "4e1736b8a02d3f827db37f425a9928d0ffb4ab160a3d56ab32d2454c5e7159e0",
+      "bytes": 27806
     },
     {
       "path": "paper/rq12.js",
-      "bytes": 61447,
-      "sha256": "ffe6078dc9bbe566916d7f0652edaf0df4c82d8408c36bbee14bea1ed6b328e8"
+      "sha256": "ffe6078dc9bbe566916d7f0652edaf0df4c82d8408c36bbee14bea1ed6b328e8",
+      "bytes": 61447
     },
     {
       "path": "paper/rq12/ambiguity.csv",
-      "bytes": 4263,
-      "sha256": "c0db23d7c70f9904b8207daa4a57c84c7ffa6c58e1d1d841ee00d82e23eefd84"
+      "sha256": "c0db23d7c70f9904b8207daa4a57c84c7ffa6c58e1d1d841ee00d82e23eefd84",
+      "bytes": 4263
     },
     {
       "path": "paper/rq12/boundaries.md",
-      "bytes": 10473,
-      "sha256": "a3500ef35a6aa898abf9ff4aa4ae17c19835f7a9f1c63710880843fc829d6e65"
+      "sha256": "a3500ef35a6aa898abf9ff4aa4ae17c19835f7a9f1c63710880843fc829d6e65",
+      "bytes": 10473
     },
     {
       "path": "paper/rq12/boundaries.pdf",
-      "bytes": 32584,
-      "sha256": "4755f289396ab2e25be7dfd485edee4b34faaa1efc3a8e869cbcc6864088bcfb"
+      "sha256": "4755f289396ab2e25be7dfd485edee4b34faaa1efc3a8e869cbcc6864088bcfb",
+      "bytes": 32584
     },
     {
       "path": "paper/rq12/boundaries.png",
-      "bytes": 395362,
-      "sha256": "5755593f05c3af9eeda16b3b5bf2149cfd198c8f8fd908dd004ee5f054fe996e"
+      "sha256": "5755593f05c3af9eeda16b3b5bf2149cfd198c8f8fd908dd004ee5f054fe996e",
+      "bytes": 395362
     },
     {
       "path": "paper/rq12/controls.csv",
-      "bytes": 1937,
-      "sha256": "ac8495779620c7f56705dc2c67c62b8b3459934539ea394c00dad9a1b538d340"
+      "sha256": "ac8495779620c7f56705dc2c67c62b8b3459934539ea394c00dad9a1b538d340",
+      "bytes": 1937
     },
     {
       "path": "paper/rq12/draw_groups.csv",
-      "bytes": 166757,
-      "sha256": "11feed07b898e4dd71a178ee4c65f868ec900455939b84f68e5e36f02b016af2"
+      "sha256": "11feed07b898e4dd71a178ee4c65f868ec900455939b84f68e5e36f02b016af2",
+      "bytes": 166757
     },
     {
       "path": "paper/rq12/duration.csv",
-      "bytes": 367,
-      "sha256": "06209950375a08bec147e86f38d1d7070bb899ede8111b84778c7b7a630c3bc9"
+      "sha256": "06209950375a08bec147e86f38d1d7070bb899ede8111b84778c7b7a630c3bc9",
+      "bytes": 367
     },
     {
       "path": "paper/rq12/duration_cka.csv",
-      "bytes": 1456,
-      "sha256": "711dc0b11176f5d71ced85567f7725d29c0adfca3c7c69c182679d5dbbb5cca5"
+      "sha256": "711dc0b11176f5d71ced85567f7725d29c0adfca3c7c69c182679d5dbbb5cca5",
+      "bytes": 1456
     },
     {
       "path": "paper/rq12/duration_pairs.pdf",
-      "bytes": 15970,
-      "sha256": "580ca638dcba6c24b4dd44794d45ecb52b40efce9b066be2f7eed01cc748a298"
+      "sha256": "580ca638dcba6c24b4dd44794d45ecb52b40efce9b066be2f7eed01cc748a298",
+      "bytes": 15970
     },
     {
       "path": "paper/rq12/duration_pairs.png",
-      "bytes": 120627,
-      "sha256": "692666fa935eb094bea94a9e75a4656dd08132046301969acbae716e21de134f"
+      "sha256": "692666fa935eb094bea94a9e75a4656dd08132046301969acbae716e21de134f",
+      "bytes": 120627
     },
     {
       "path": "paper/rq12/duration_swap.csv",
-      "bytes": 18351,
-      "sha256": "dce18fe589931db40f9bebf9f1c03e9d5591e6aaacb5f5ac6ba5f66f39ab1999"
+      "sha256": "dce18fe589931db40f9bebf9f1c03e9d5591e6aaacb5f5ac6ba5f66f39ab1999",
+      "bytes": 18351
     },
     {
       "path": "paper/rq12/event_geometry.pdf",
-      "bytes": 24910,
-      "sha256": "fea62664126c74fd3d9d829269b73fcf8d8e9377328e20255363c5cc6a770d67"
+      "sha256": "fea62664126c74fd3d9d829269b73fcf8d8e9377328e20255363c5cc6a770d67",
+      "bytes": 24910
     },
     {
       "path": "paper/rq12/event_geometry.png",
-      "bytes": 98360,
-      "sha256": "e382e36a2234ba78ff21d946aa4c3f1c9a037e383b843fe4ce334ec9f2acb6b0"
+      "sha256": "e382e36a2234ba78ff21d946aa4c3f1c9a037e383b843fe4ce334ec9f2acb6b0",
+      "bytes": 98360
     },
     {
       "path": "paper/rq12/factors.csv",
-      "bytes": 5622,
-      "sha256": "733b63a11149eea8a62d8dbe12b5d4862c046eaa8f4778c1ad327b3ea4f0fde6"
+      "sha256": "733b63a11149eea8a62d8dbe12b5d4862c046eaa8f4778c1ad327b3ea4f0fde6",
+      "bytes": 5622
     },
     {
       "path": "paper/rq12/heldout.csv",
-      "bytes": 2210,
-      "sha256": "e6ab1fecdf5099550bbad265917cd54f509bd8e50c275ef9b4785f0aae3131d9"
+      "sha256": "e6ab1fecdf5099550bbad265917cd54f509bd8e50c275ef9b4785f0aae3131d9",
+      "bytes": 2210
     },
     {
       "path": "paper/rq12/holdout_coverage.csv",
-      "bytes": 94,
-      "sha256": "af84dd494c882b4b42a091551912931be02bd2d068e7bfe014e78ce57d1ea656"
+      "sha256": "af84dd494c882b4b42a091551912931be02bd2d068e7bfe014e78ce57d1ea656",
+      "bytes": 94
     },
     {
       "path": "paper/rq12/holdout_rematch.csv",
-      "bytes": 7700,
-      "sha256": "cc3d87389901264e0985644b55f8b5f727a6bf232d54d8d2bed2b76d78fd4354"
+      "sha256": "cc3d87389901264e0985644b55f8b5f727a6bf232d54d8d2bed2b76d78fd4354",
+      "bytes": 7700
     },
     {
       "path": "paper/rq12/layer_summary.csv",
-      "bytes": 1352,
-      "sha256": "671b8214c35b84ddd7497ea94fb23b17e0b1f9444e62b88b05422c7cf1898c90"
+      "sha256": "671b8214c35b84ddd7497ea94fb23b17e0b1f9444e62b88b05422c7cf1898c90",
+      "bytes": 1352
     },
     {
       "path": "paper/rq12/layer_summary.pdf",
-      "bytes": 39008,
-      "sha256": "90154da4d6a8592b7b90f9613a4c6e4d76f57d11c00385b68a4756e58580c556"
+      "sha256": "90154da4d6a8592b7b90f9613a4c6e4d76f57d11c00385b68a4756e58580c556",
+      "bytes": 39008
     },
     {
       "path": "paper/rq12/layer_summary.png",
-      "bytes": 96278,
-      "sha256": "bd7706156c56d5a14756a3eb6bc16fd75f5ba777d970b8afd402e8a1b380deac"
+      "sha256": "bd7706156c56d5a14756a3eb6bc16fd75f5ba777d970b8afd402e8a1b380deac",
+      "bytes": 96278
     },
     {
       "path": "paper/rq12/methods.md",
-      "bytes": 6782,
-      "sha256": "4696f7a6052901718adac5dabff8c01c3e8800067fa58480f864423e08a57f7a"
+      "sha256": "4696f7a6052901718adac5dabff8c01c3e8800067fa58480f864423e08a57f7a",
+      "bytes": 6782
     },
     {
       "path": "paper/rq12/neighbors.csv",
-      "bytes": 1199,
-      "sha256": "b00b162cd39952cf2f91edf802e629eb0875c0ffc8ee162f58dfc321478da01b"
+      "sha256": "b00b162cd39952cf2f91edf802e629eb0875c0ffc8ee162f58dfc321478da01b",
+      "bytes": 1199
     },
     {
       "path": "paper/rq12/outsider.csv",
-      "bytes": 2053,
-      "sha256": "8be99876d1657feb0a72d828f9df8027428e42b9af41e04be6f502d7700f562f"
+      "sha256": "8be99876d1657feb0a72d828f9df8027428e42b9af41e04be6f502d7700f562f",
+      "bytes": 2053
     },
     {
       "path": "paper/rq12/participant.csv",
-      "bytes": 2972,
-      "sha256": "df81d316284b412b8a902166ac7dfe66e12d10b0c2d977d34353f49d5b0662b5"
+      "sha256": "df81d316284b412b8a902166ac7dfe66e12d10b0c2d977d34353f49d5b0662b5",
+      "bytes": 2972
     },
     {
       "path": "paper/rq12/pool_assignment.csv",
-      "bytes": 21289,
-      "sha256": "31a9265cbe9179451b6cf70dcf061a14fe0ef3a83d24ece03fceeacbb038330f"
+      "sha256": "31a9265cbe9179451b6cf70dcf061a14fe0ef3a83d24ece03fceeacbb038330f",
+      "bytes": 21289
     },
     {
       "path": "paper/rq12/pool_cka.csv",
-      "bytes": 4779,
-      "sha256": "07d150dc870ee932fdc2fe32317bde3fa89075d07f70ce8b0c1612987d7730e7"
+      "sha256": "07d150dc870ee932fdc2fe32317bde3fa89075d07f70ce8b0c1612987d7730e7",
+      "bytes": 4779
     },
     {
       "path": "paper/rq12/pool_coverage.csv",
-      "bytes": 385,
-      "sha256": "1ca6992f1c556dd3ca3db417c92d94dc99926c7e519f8602955e410c19fc51d3"
+      "sha256": "1ca6992f1c556dd3ca3db417c92d94dc99926c7e519f8602955e410c19fc51d3",
+      "bytes": 385
     },
     {
       "path": "paper/rq12/qc.csv",
-      "bytes": 599,
-      "sha256": "44084e07cbe854150a27a1989ded17c2950b9bd302d0e7f6e5699e80d20807e6"
+      "sha256": "44084e07cbe854150a27a1989ded17c2950b9bd302d0e7f6e5699e80d20807e6",
+      "bytes": 599
     },
     {
       "path": "paper/rq12/qc_cka.csv",
-      "bytes": 2303,
-      "sha256": "f057c192e7b0f240c4b4b7c91c124f6e7f2a710e42c2fc229abe1111764081e9"
+      "sha256": "f057c192e7b0f240c4b4b7c91c124f6e7f2a710e42c2fc229abe1111764081e9",
+      "bytes": 2303
     },
     {
       "path": "paper/rq12/qc_local_source.csv",
-      "bytes": 690,
-      "sha256": "efabd366f5d7c3a55eea3c06719f2ca5844511070818fab42402f9d7846167bc"
+      "sha256": "efabd366f5d7c3a55eea3c06719f2ca5844511070818fab42402f9d7846167bc",
+      "bytes": 690
     },
     {
       "path": "paper/rq12/qc_neighbors.csv",
-      "bytes": 1225,
-      "sha256": "6d08594e137f2227d1fc0fa1ec4ed68061f9953f99e8608e72df6ac82c26ae6b"
+      "sha256": "6d08594e137f2227d1fc0fa1ec4ed68061f9953f99e8608e72df6ac82c26ae6b",
+      "bytes": 1225
     },
     {
       "path": "paper/rq12/qc_strict.csv",
-      "bytes": 8501,
-      "sha256": "f7edffcfaf11016ea8cb3a55397f8f891447ba8b48cabae41bf682e916429b03"
+      "sha256": "f7edffcfaf11016ea8cb3a55397f8f891447ba8b48cabae41bf682e916429b03",
+      "bytes": 8501
     },
     {
       "path": "paper/rq12/rematch.csv",
-      "bytes": 7705,
-      "sha256": "555ea960ca9438d9e31ea238edc700a15616ea6513e3f8af3bdeaad765f69112"
+      "sha256": "555ea960ca9438d9e31ea238edc700a15616ea6513e3f8af3bdeaad765f69112",
+      "bytes": 7705
     },
     {
       "path": "paper/rq12/rematch_quality.csv",
-      "bytes": 235,
-      "sha256": "19c40f82ce79242f0441666c5de6479db33a728c15d305fc32e75e42401f74b1"
+      "sha256": "19c40f82ce79242f0441666c5de6479db33a728c15d305fc32e75e42401f74b1",
+      "bytes": 235
     },
     {
       "path": "paper/rq12/replication.md",
-      "bytes": 7487,
-      "sha256": "6e189db6d03b19bdc7ad94af86f7f1bcac83b0bfa6cace5c0317c9e74059e203"
+      "sha256": "6e189db6d03b19bdc7ad94af86f7f1bcac83b0bfa6cace5c0317c9e74059e203",
+      "bytes": 7487
     },
     {
       "path": "paper/rq12/replication.pdf",
-      "bytes": 34678,
-      "sha256": "8acb11924b9df59a8b54f4b8661f791ca81ae72216fccf6cfb068ca2e48ff7ef"
+      "sha256": "8acb11924b9df59a8b54f4b8661f791ca81ae72216fccf6cfb068ca2e48ff7ef",
+      "bytes": 34678
     },
     {
       "path": "paper/rq12/replication.png",
-      "bytes": 371896,
-      "sha256": "3b5aef154c14a81f34b390e2fe7512b1ce9a5c3a2829764bbcae5bf33a459def"
+      "sha256": "3b5aef154c14a81f34b390e2fe7512b1ce9a5c3a2829764bbcae5bf33a459def",
+      "bytes": 371896
     },
     {
       "path": "paper/rq12/rq12_agreement_cka.pdf",
-      "bytes": 35054,
-      "sha256": "55910dfbbba981f517468b23a72bfce7a95093589a995f6de6427c0c9f1da9a7"
+      "sha256": "55910dfbbba981f517468b23a72bfce7a95093589a995f6de6427c0c9f1da9a7",
+      "bytes": 35054
     },
     {
       "path": "paper/rq12/rq12_agreement_cka.png",
-      "bytes": 145384,
-      "sha256": "44f6c277a6dc4db0243d2fd150e9895fb6b369a3c59e1170d5504fa91dff68fe"
+      "sha256": "44f6c277a6dc4db0243d2fd150e9895fb6b369a3c59e1170d5504fa91dff68fe",
+      "bytes": 145384
     },
     {
       "path": "paper/rq12/rq12_noise_foscttm.csv",
-      "bytes": 9511,
-      "sha256": "09e9480a4dc75774e524bc64f7f395f39b9a4efd10e8740f3ddf540c48aa0af3"
+      "sha256": "09e9480a4dc75774e524bc64f7f395f39b9a4efd10e8740f3ddf540c48aa0af3",
+      "bytes": 9511
     },
     {
       "path": "paper/rq12/rq12_noise_foscttm.pdf",
-      "bytes": 33868,
-      "sha256": "dd2981c2505f5f3611fe386605b808b5e9cced7b079a717874a522d6f6958efa"
+      "sha256": "dd2981c2505f5f3611fe386605b808b5e9cced7b079a717874a522d6f6958efa",
+      "bytes": 33868
     },
     {
       "path": "paper/rq12/rq12_noise_foscttm.png",
-      "bytes": 211911,
-      "sha256": "35178413a0d491aac0d2bbb610f7c4ccabe7a8d9d8f1cddf552c7ba6889eac90"
+      "sha256": "35178413a0d491aac0d2bbb610f7c4ccabe7a8d9d8f1cddf552c7ba6889eac90",
+      "bytes": 211911
     },
     {
       "path": "paper/rq12/scale.csv",
-      "bytes": 573,
-      "sha256": "27688cbd6135eb30ae1580ce80e35900aa01f847d214f061d16bf9198d8a274f"
+      "sha256": "27688cbd6135eb30ae1580ce80e35900aa01f847d214f061d16bf9198d8a274f",
+      "bytes": 573
     },
     {
       "path": "paper/rq12/sensitive.csv",
-      "bytes": 6329,
-      "sha256": "0e8feff5d26ebc7f9c5fdd6e70e0e544c3688c5e405ed16b5b75061c28913d04"
+      "sha256": "0e8feff5d26ebc7f9c5fdd6e70e0e544c3688c5e405ed16b5b75061c28913d04",
+      "bytes": 6329
     },
     {
       "path": "paper/rq12/stability.csv",
-      "bytes": 23956,
-      "sha256": "65e583eed5b80315d0c053a194e1ed52d41ed38d4ec28e11f34435a3957410a5"
+      "sha256": "65e583eed5b80315d0c053a194e1ed52d41ed38d4ec28e11f34435a3957410a5",
+      "bytes": 23956
     },
     {
       "path": "paper/rq12/strict.csv",
-      "bytes": 8534,
-      "sha256": "4874722933cc5b473d239dc98062c6d1f6813abf6be2bc44699938431e50c7d7"
+      "sha256": "4874722933cc5b473d239dc98062c6d1f6813abf6be2bc44699938431e50c7d7",
+      "bytes": 8534
     },
     {
       "path": "paper/rq12/synchrony.csv",
-      "bytes": 2108,
-      "sha256": "b45c6aa23e38b2de76dbebb32ef5c2d4c05b4f750e0f126ce17f57b839e01e45"
+      "sha256": "b45c6aa23e38b2de76dbebb32ef5c2d4c05b4f750e0f126ce17f57b839e01e45",
+      "bytes": 2108
     },
     {
       "path": "paper/rq12/text_variants.csv",
-      "bytes": 5039,
-      "sha256": "5fdb60b2350a81480fdfaaa35fd635c7d242fe1edac3a028dc12489f35b3c4b7"
+      "sha256": "5fdb60b2350a81480fdfaaa35fd635c7d242fe1edac3a028dc12489f35b3c4b7",
+      "bytes": 5039
     },
     {
       "path": "paper/rq12/triads.csv",
-      "bytes": 716,
-      "sha256": "3240016e48b11dd4cb18f78d2e86b5a51452dbcd8926bc98e3d10d019ad579fe"
+      "sha256": "3240016e48b11dd4cb18f78d2e86b5a51452dbcd8926bc98e3d10d019ad579fe",
+      "bytes": 716
     },
     {
       "path": "paper/rq12/verified.csv",
-      "bytes": 1814,
-      "sha256": "6888a4ff4d01f21e8f1f6c5f0cdeb2a43a72367901f5798cc294b59067f831ac"
+      "sha256": "6888a4ff4d01f21e8f1f6c5f0cdeb2a43a72367901f5798cc294b59067f831ac",
+      "bytes": 1814
     },
     {
       "path": "paper/rqdata.js",
-      "bytes": 12401,
-      "sha256": "53c464347faba038e0b73b1c2c6c1970ea5617cdc840d79043a70f8408ff2871"
+      "sha256": "53c464347faba038e0b73b1c2c6c1970ea5617cdc840d79043a70f8408ff2871",
+      "bytes": 12401
     },
     {
       "path": "paper/samples.js",
-      "bytes": 28112,
-      "sha256": "bb2557fda044a7e259d54faf63a0500aa7e5721714ec717d62f1e129a6f06a22"
+      "sha256": "bb2557fda044a7e259d54faf63a0500aa7e5721714ec717d62f1e129a6f06a22",
+      "bytes": 28112
+    },
+    {
+      "path": "paper/scale-ego.csv",
+      "sha256": "e552ede9566795f8d5ee978fcab16c844edfcfc431f39074a753b8c979ca3a50",
+      "bytes": 42768
+    },
+    {
+      "path": "paper/scale-epic.csv",
+      "sha256": "ab98d858a1dc1f824b6084cf8501449bb0b68dec2bc42b52cd7e84045cf4bda0",
+      "bytes": 170510
+    },
+    {
+      "path": "paper/scale-plan.md",
+      "sha256": "ee5d6d84ae7eafb65a35e9234e8ff7efc3c328921d36431a4ba3edb550172ccf",
+      "bytes": 3222
     },
     {
       "path": "paper/scale_gradient.js",
-      "bytes": 56328,
-      "sha256": "a247009ab0d079f59aa23e4113f132a126c025434ab554c17326ee90fdb2281c"
+      "sha256": "a247009ab0d079f59aa23e4113f132a126c025434ab554c17326ee90fdb2281c",
+      "bytes": 56328
+    },
+    {
+      "path": "paper/scrambled.pdf",
+      "sha256": "0f6e89307fe6ce0c3a85eedfed54ac9c9dccd95af6bfc3b488463580ee81f756",
+      "bytes": 20937
+    },
+    {
+      "path": "paper/scrambled.png",
+      "sha256": "5c1e112d48d23c5e3dd3c7700bf22756513966eafdb6be49dde0f8cd07a7bc03",
+      "bytes": 138600
+    },
+    {
+      "path": "paper/six.json",
+      "sha256": "f752fd4549b72bdbd9afb42312c20502c50be8641c088417b05dc08b8e1b2356",
+      "bytes": 529923
+    },
+    {
+      "path": "paper/six.pdf",
+      "sha256": "7b0c038e6e1547500a19cbaf95a0e05f1c74a1403fe9aa2a9bad7910542f1450",
+      "bytes": 34341
+    },
+    {
+      "path": "paper/six.png",
+      "sha256": "ad5eccde17ecf1f451cb8f6b06079eaad0d5e1a73f1d3e98ba5431a6daa6e001",
+      "bytes": 423964
+    },
+    {
+      "path": "paper/strata-plan.md",
+      "sha256": "7b62f63e6541d25547dbf5d246b2afffb2fc03fa793908c7c14ff5933cd70a94",
+      "bytes": 1803
+    },
+    {
+      "path": "paper/strata.csv",
+      "sha256": "67aca2b84e7b2f7911523618001f882639357eaf0f4a6bdfa5eb430ba3ba9341",
+      "bytes": 36854
+    },
+    {
+      "path": "paper/study-data.zip",
+      "sha256": "7dbd9d8352a27ba7c7ed993aafab0ab5d5a64b6b1e7c75d4234cfbf09b53534f",
+      "bytes": 3687373
+    },
+    {
+      "path": "paper/study.pdf",
+      "sha256": "40093ab863edb5ebb0a1146158b5407a495a15af8b16f4d861cfe1be6e63f3a8",
+      "bytes": 1033819
+    },
+    {
+      "path": "paper/timing.csv",
+      "sha256": "ac877eb55e5c8d34126b94403a64642817028d2cb594181ba54b1b488ae5920b",
+      "bytes": 6220
+    },
+    {
+      "path": "paper/top3.csv",
+      "sha256": "34a09dc19e081f4fb7e16ffcf67d5008e64685326aeacc3769fa28ec2ea964fd",
+      "bytes": 4802
+    },
+    {
+      "path": "paper/two-pairs-plan.md",
+      "sha256": "0bb54641f8d8941c664850895734b917851a454ab6534c23f5cddb56e4d9ffb0",
+      "bytes": 3530
+    },
+    {
+      "path": "paper/two-pairs.csv",
+      "sha256": "bd9f8fffc55fbd07df25ba2973ea5f3380655f81586978d8271eee7ca3cc0466",
+      "bytes": 6719
+    },
+    {
+      "path": "paper/video-plan.md",
+      "sha256": "6ca3c3c5d18ad4c8a71e599c1c293c1d612a1733e0769453357d6906a5c37f44",
+      "bytes": 2087
+    },
+    {
+      "path": "paper/windows-plan.md",
+      "sha256": "12cd24978453eeaa3ed0def0e2751eb530934dd22fbeaa39d3cb81ccd94fa73e",
+      "bytes": 3594
+    },
+    {
+      "path": "paper/windows.csv",
+      "sha256": "015e69a3d40ed342b6cc19eef0c3386330d5d900d2b2d33c9afffde260e79b5e",
+      "bytes": 15968
+    },
+    {
+      "path": "paper/withheld-plan.md",
+      "sha256": "7bef2510ae754a49f0b75a76ff1d89882fc04938a799deb46b9998934e77b627",
+      "bytes": 3645
+    },
+    {
+      "path": "paper/withheld.csv",
+      "sha256": "9ed12207712709c03cfe5493ec848baf0dd85f9ded45ebdee7dbf82e6cbee561",
+      "bytes": 75455
+    },
+    {
+      "path": "paper/word-contrasts.csv",
+      "sha256": "74f2b2ce766b28e4f40e9c206aaccd582082b2b56427da9bed0749bcf02f6e12",
+      "bytes": 37859
+    },
+    {
+      "path": "paper/wording.csv",
+      "sha256": "582d8025a72cfadd66e03073c9ea741a99396bec19cf74b02f5a2d54a6a221d3",
+      "bytes": 84752
+    },
+    {
+      "path": "paper/words-full.csv",
+      "sha256": "a452e494dff258575d5fe9e04b996ee9fa8cfefde59232224df0c7c4314ff59c",
+      "bytes": 948
+    },
+    {
+      "path": "paper/words-plan.md",
+      "sha256": "c5f74732a0d635b519f96d09d24ab8624a3c55945940fbc8e02b5d16012da3fc",
+      "bytes": 4864
+    },
+    {
+      "path": "paper/words-support.csv",
+      "sha256": "d37ad49f73b980f171e2f3799ae2c0e6b9ea5da630a112f00f6fe72b7ec4b199",
+      "bytes": 387
+    },
+    {
+      "path": "paper/wrist-fixed.csv",
+      "sha256": "da8941115387a2552cf9fbc50fa8b6f579f878d41fd07bdf2598cde6c2eafe25",
+      "bytes": 782
+    },
+    {
+      "path": "paper/wrist-settings.csv",
+      "sha256": "7218754fdf1fa5860d506a378efafb54ca1e265ff56900f782718392a44517cd",
+      "bytes": 1086
+    },
+    {
+      "path": "paper/wrist.csv",
+      "sha256": "09730ae8ac7c0b403e95f914064a680644ffeb3aea1ca5245917b3097aaa3bfe",
+      "bytes": 4772
     },
     {
       "path": "prh/anchor-sensitivity.json",
-      "bytes": 909535,
-      "sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809"
+      "sha256": "468f59092a00f96c8b5a3c2ad668787c89f8faf38a7e80231e578e52ba6a1809",
+      "bytes": 909535
     },
     {
       "path": "prh/environment-audit.json",
-      "bytes": 89328,
-      "sha256": "62d0896ffcfaad3c517e8a09c36dae4695adc118bc43953d74ef91cfdf93494b"
+      "sha256": "62d0896ffcfaad3c517e8a09c36dae4695adc118bc43953d74ef91cfdf93494b",
+      "bytes": 89328
     },
     {
       "path": "prh/geometry-retrieval.json",
-      "bytes": 14341,
-      "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58"
+      "sha256": "086c44615073161ae9378cd3b879cb88ef0b1b32ca7e1dd0facd452c9783ac58",
+      "bytes": 14341
     },
     {
       "path": "prh/identifiability.json",
-      "bytes": 111539,
-      "sha256": "119f27e366693ea9178bfe371907421cc2a07a014f01015aa4376cf7df6ee063"
+      "sha256": "119f27e366693ea9178bfe371907421cc2a07a014f01015aa4376cf7df6ee063",
+      "bytes": 111539
     },
     {
       "path": "prh/index.json",
-      "bytes": 1272119,
-      "sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9"
+      "sha256": "5ec85ada340c148ea1fc913561b69d5917c7452fc93e0a486f8424d8d532d3f9",
+      "bytes": 1272119
     },
     {
       "path": "prh/literature-scale.json",
-      "bytes": 20150,
-      "sha256": "69d032f41c06721c906f4a9b4578b73fa269995c8e3a1abcb6b010194c9be0e4"
+      "sha256": "69d032f41c06721c906f4a9b4578b73fa269995c8e3a1abcb6b010194c9be0e4",
+      "bytes": 20150
     },
     {
       "path": "prh/neighbor-graphs.json",
-      "bytes": 6002036,
-      "sha256": "8d96fa33a027f879a3536e37825fca964aa8c902f5067761bcdeb60ab835a8fc"
+      "sha256": "8d96fa33a027f879a3536e37825fca964aa8c902f5067761bcdeb60ab835a8fc",
+      "bytes": 6002036
     },
     {
       "path": "prh/platos-key-diagnostics.json",
-      "bytes": 269114,
-      "sha256": "1693d8bc8acc3fb13b7043547258aa324485f294ddf4ad5bfc38e7cd316d943a"
+      "sha256": "1693d8bc8acc3fb13b7043547258aa324485f294ddf4ad5bfc38e7cd316d943a",
+      "bytes": 269114
     },
     {
       "path": "prh/projections.json",
-      "bytes": 464093,
-      "sha256": "1553b27e2dac4bf7e3b57afa59ab28a824c6d6566de91ab8dc1fc22f4df76dc9"
+      "sha256": "1553b27e2dac4bf7e3b57afa59ab28a824c6d6566de91ab8dc1fc22f4df76dc9",
+      "bytes": 464093
     },
     {
       "path": "prh/raw-events-table.json",
-      "bytes": 4957923,
-      "sha256": "5b1e65183e936d186b2898bf564c55b3fe453b544099c7093cc8a0554bb15289"
+      "sha256": "5b1e65183e936d186b2898bf564c55b3fe453b544099c7093cc8a0554bb15289",
+      "bytes": 4957923
     },
     {
       "path": "prh/scale-gradient.json",
-      "bytes": 441598,
-      "sha256": "30b290016cca4cabf5b35a86012613d586669dffef9865690148f448024f4e31"
+      "sha256": "30b290016cca4cabf5b35a86012613d586669dffef9865690148f448024f4e31",
+      "bytes": 441598
     },
     {
       "path": "prh/similarity-matrices.json",
-      "bytes": 2533217,
-      "sha256": "77f3e838e60ad954faecd6ed56fced97bab98ece7429db969a941d8ce6089691"
+      "sha256": "77f3e838e60ad954faecd6ed56fced97bab98ece7429db969a941d8ce6089691",
+      "bytes": 2533217
     },
     {
       "path": "prh/tier1-encoders.json",
-      "bytes": 229171,
-      "sha256": "c5455426f851cc50da074fd9a2e3fc3237642d202b6129ce91e861c534e7a13b"
+      "sha256": "c5455426f851cc50da074fd9a2e3fc3237642d202b6129ce91e861c534e7a13b",
+      "bytes": 229171
     }
   ],
   "rq12_supplement": {
@@ -3579,6 +4345,337 @@
       "paper/rq12/triads.csv",
       "paper/rq12/verified.csv",
       "paper/rqdata.js"
+    ]
+  },
+  "six_cohort": {
+    "scope": "paper/index.html is the six-cohort paired retrieval reader. paper/analysis.html keeps the earlier analysis with one added notice that links to the reader.",
+    "historical_entry": "paper/analysis.html",
+    "historical_status": "Earlier results are unchanged apart from the added notice. This release did not check them again.",
+    "historical_fields": [
+      "source_commit",
+      "source_short_commit",
+      "git_dirty",
+      "excluded_media",
+      "excluded_media_datasets",
+      "media_excluded_count",
+      "excluded_legacy",
+      "redaction_summary",
+      "jsons_unmodified",
+      "ego4d_text_jsons",
+      "analysis",
+      "study",
+      "rq12_supplement",
+      "share_manifest_meta_injected"
+    ],
+    "historical_fields_note": "These fields describe the earlier archive only.",
+    "datasets": [
+      {
+        "id": "music",
+        "title": "MUSIC",
+        "events": 40
+      },
+      {
+        "id": "greatest-hits",
+        "title": "Greatest Hits",
+        "events": 63
+      },
+      {
+        "id": "epic-kitchens",
+        "title": "EPIC-Kitchens",
+        "events": 83
+      },
+      {
+        "id": "ego4dsounds",
+        "title": "Ego4D",
+        "events": 50
+      },
+      {
+        "id": "epic-contact",
+        "title": "EPIC-Contact",
+        "events": 505
+      },
+      {
+        "id": "field",
+        "title": "Clean field recordings",
+        "events": 45
+      }
+    ],
+    "events": 786,
+    "encoders": {
+      "audio": "EAT-base",
+      "video": "V-JEPA 2.1 ViT-B",
+      "text": "all-mpnet-base-v2"
+    },
+    "method": "Main event ranks use native geometry and paired rank-truncated Procrustes linear alignment fitted on training pairs. paper/rosetta.csv reports a separate empirical unpaired Rosetta comparison. paper/diagnostics-plan.md covers the interference and chained map study. paper/motion-plan.md covers timing and a separate wrist forecast. paper/contact-plan.md covers the check on new people, and paper/protocol.md covers the other diagnostics. All diagnostic scores are aggregate. Every diagnostic reports each cohort separately and never pools cohorts into one score.",
+    "supplement": {
+      "paper/checks.csv": "Public aggregate directional sensitivity checks",
+      "paper/rosetta.csv": "Separate empirical unpaired Rosetta comparison",
+      "paper/study.pdf": "Research paper and technical appendix in ICML style",
+      "paper/overview.pdf": "One page comparing the six samples, the metrics and the harder alternatives",
+      "paper/rank-plan.md": "Methods for ranking and encoder comparisons",
+      "paper/retrieval.csv": "FOSCTTM and first and top-three hits for every map",
+      "paper/budget.csv": "Six retrieval directions with 16 candidates and matched numbers of training pairs",
+      "paper/gallery.csv": "Expected top-three with equal choices and training budgets",
+      "paper/descriptions.csv": "Credit for exact occurrences and repeated phrases",
+      "paper/rivals.csv": "Same query with alternative sources of distraction",
+      "paper/rotation-plan.md": "A change of axes with identical within-stream similarities",
+      "paper/replay.csv": "Original and rerun unpaired scores",
+      "paper/rotation.csv": "Stability of ranks and top-three membership under rotation",
+      "paper/cknna.csv": "Native pairwise centered kernel nearest-neighbor alignment with k=10, computed by pinned upstream code",
+      "paper/top3.csv": "Local neighbors shared by each pair and all three encoders",
+      "paper/neighbors.csv": "Direct three-way neighbor overlap as top-k intersection mass for each of the six test cohorts",
+      "paper/neighbors-large.csv": "Larger archival replication of the three-way neighbor benchmark",
+      "paper/neighbor-scale-plan.md": "Check on centering and the number of neighbors",
+      "paper/neighbor-scale.csv": "Shared neighbors using centered or cosine similarity at both sizes",
+      "paper/reassignment.csv": "Exact partial within-recording reassignment curves",
+      "paper/length-swaps.csv": "Native CKA on matched-duration swaps compared with swaps within recording",
+      "paper/two-pairs-plan.md": "Two possible pairings across recordings, without fitting a map",
+      "paper/two-pairs.csv": "Agreement on which pairing looks, sounds or reads more alike",
+      "paper/recording.csv": "Larger replication of the within-recording CKA",
+      "paper/windows-plan.md": "How recording and duration were separated",
+      "paper/crossed.csv": "Matched comparisons of recording and event length",
+      "paper/windows.csv": "Fixed and original windows for the same events",
+      "paper/probe.csv": "Predicting duration with each frozen encoder",
+      "paper/strata-plan.md": "Checks for overlapping events, people and objects",
+      "paper/strata.csv": "Rival effects for the same person and object category",
+      "paper/field-windows.csv": "Field results for the original and the fixed 1.5-second windows",
+      "paper/duration.csv": "Larger check of EPIC held-out references rematched by duration",
+      "paper/contact.pdf": "Printable figure of the contact and crop tests",
+      "paper/contact.png": "Image of the contact and crop tests",
+      "paper/video-plan.md": "Temporal encoder control plan",
+      "paper/encoders.csv": "Frozen encoder substitutions and video order controls",
+      "paper/clap-plan.md": "Using the same source audio and common bandwidth for CLAP and the two sound-only models",
+      "paper/scale-plan.md": "Full-gallery tests on the two larger archives",
+      "paper/scale-epic.csv": "Retrieval over 7,358 separate EPIC events",
+      "paper/scale-ego.csv": "Retrieval over 9,672 separate Ego4D-Sounds events",
+      "paper/paired-archive.csv": "Paired CLAP and EAT differences on identical events",
+      "paper/differences.pdf": "Printable paired CLAP and EAT comparison on the two large archives",
+      "paper/differences.png": "Screen image of the archive comparisons",
+      "paper/null-plan.md": "Reference variability after four unexpected shuffles",
+      "paper/null.csv": "Results for one hundred new training shuffles per archive",
+      "paper/null-draws.csv": "One hundred paired training permutations on EPIC",
+      "paper/centering-plan.md": "Testing the common direction left by normalization",
+      "paper/centering.csv": "Paired and shuffled results after centering again",
+      "paper/means.csv": "Strength of the residual means and correlations with clip duration",
+      "paper/scrambled.pdf": "Printable comparison of 100 shuffled fits",
+      "paper/scrambled.png": "Screen image of the shuffled fits",
+      "paper/category-plan.md": "How we separated the sound category from the exact occurrence",
+      "paper/category.csv": "Similar-length events in the same sound class and in other classes",
+      "paper/category.pdf": "Printable test of sound class and exact matches",
+      "paper/category.png": "Screen image of sound class and exact matches",
+      "paper/action-plan.md": "How we matched verbs and objects across participants",
+      "paper/action.csv": "Matching actions and objects across participants",
+      "paper/words-plan.md": "Two sources of language on identical EPIC sound intervals",
+      "paper/words-support.csv": "Eligibility, vocabulary counts and the narration replay check",
+      "paper/words-full.csv": "Similarity and full text search on fixed events",
+      "paper/wording.csv": "Paired two-choice and assignment results by wording and query encoder",
+      "paper/word-contrasts.csv": "Sound encoder contrasts for collisions and the full language comparison",
+      "paper/withheld-plan.md": "Test plan for withholding both candidate descriptions",
+      "paper/withheld.csv": "Withheld descriptions, matched size, codes and naturally new actions",
+      "paper/language-geometry-plan.md": "Accounting for exact wording and recording in CKA",
+      "paper/language-geometry.csv": "Native CKA split into recording, repeated wording and remaining similarity",
+      "paper/repeats.csv": "Field results for repeated descriptions",
+      "paper/language.pdf": "Printable comparison of words and codes",
+      "paper/language.png": "Text comparison figure for slides",
+      "paper/complement-plan.md": "Combining two searches without fitting another model",
+      "paper/complement.csv": "Paired rank changes, top-three gains and losses for every target",
+      "paper/contact-cue-plan.md": "Checks for the role of duration when adding audio",
+      "paper/contact-cues.csv": "Matched rival comparisons with real and unrelated sounds",
+      "paper/complement.pdf": "Printable comparison of what adding sound changes",
+      "paper/complement.png": "Two-query comparison for slides",
+      "paper/background-plan.md": "Plan for adding competing kitchen sounds across the six samples",
+      "paper/background.csv": "Equal-energy and donor-only checks on the original galleries",
+      "paper/background-paired.csv": "Differences in error and sensitivity to competing recordings with paired uncertainty",
+      "paper/fixed-interference-plan.md": "Common 1.5-second window control on the same contact events",
+      "paper/fixed-interference.csv": "Original, mixed and replacement sound at both lengths on 257 test events",
+      "paper/interference.csv": "Field audio with interfering recordings added",
+      "paper/noise.csv": "Two audio encoders on the same target and interference signals",
+      "paper/background.pdf": "Printable comparison of interfering and replacement sounds",
+      "paper/background.png": "Acoustic interference figure for slides",
+      "paper/diagnostics-plan.md": "Study decisions written before running the new checks",
+      "paper/bridge.csv": "Sound to text through video, at 3 training sizes and with both encoders",
+      "paper/bridge-checked.csv": "Bridge sensitivity after replacing known extraction failures among EPIC training references",
+      "paper/contact-plan.md": "Different training people in the two maps on corrected EPIC-Contact",
+      "paper/contact-transfer.csv": "EPIC-Contact scores when each map learns from different people",
+      "paper/diagnostics.pdf": "Figure of the two controls",
+      "paper/diagnostics.png": "Image of the figure of the two controls",
+      "paper/motion-plan.md": "Exploratory timing, reversal and held-out wrist forecast plan",
+      "paper/motion-geometry.csv": "CKA on the same crops under video reversal and frame repetition",
+      "paper/timing.csv": "Discriminating stronger changes within the same clip",
+      "paper/wrist.csv": "Held-out wrist endpoint errors and auxiliary distance prediction",
+      "paper/wrist-fixed.csv": "Post hoc sensitivity to making each prediction use audio",
+      "paper/wrist-settings.csv": "Context weight and regularization by held-out fold",
+      "paper/motion.pdf": "Timing agreement and forecasting figure",
+      "paper/motion.png": "Image of the timing and forecasting figure"
+    },
+    "text": "paper/six.json holds scores only. paper/media.json holds the 45 reviewed field descriptions.",
+    "public_media": {
+      "dataset": "field",
+      "clips": 45,
+      "first": "paper/media/field/001.mp4",
+      "last": "paper/media/field/045.mp4",
+      "approved_by": "field/preview.sha256 and field/annotations.tsv",
+      "codecs": "H.264 video and AAC audio",
+      "original_media": false,
+      "licensed_event_media": false
+    },
+    "private_media": "741 clips from the five other cohorts and the full field recordings stay off this site.",
+    "files": [
+      "paper/action-plan.md",
+      "paper/action.csv",
+      "paper/background-paired.csv",
+      "paper/background-plan.md",
+      "paper/background.csv",
+      "paper/background.pdf",
+      "paper/background.png",
+      "paper/bridge-checked.csv",
+      "paper/bridge.csv",
+      "paper/budget.csv",
+      "paper/category-plan.md",
+      "paper/category.csv",
+      "paper/category.pdf",
+      "paper/category.png",
+      "paper/centering-plan.md",
+      "paper/centering.csv",
+      "paper/checks.csv",
+      "paper/cknna.csv",
+      "paper/clap-plan.md",
+      "paper/complement-plan.md",
+      "paper/complement.csv",
+      "paper/complement.pdf",
+      "paper/complement.png",
+      "paper/contact-cue-plan.md",
+      "paper/contact-cues.csv",
+      "paper/contact-plan.md",
+      "paper/contact-transfer.csv",
+      "paper/contact.pdf",
+      "paper/contact.png",
+      "paper/crossed.csv",
+      "paper/descriptions.csv",
+      "paper/diagnostics-plan.md",
+      "paper/diagnostics.pdf",
+      "paper/diagnostics.png",
+      "paper/differences.pdf",
+      "paper/differences.png",
+      "paper/duration.csv",
+      "paper/encoders.csv",
+      "paper/field-windows.csv",
+      "paper/fixed-interference-plan.md",
+      "paper/fixed-interference.csv",
+      "paper/gallery.csv",
+      "paper/index.html",
+      "paper/interference.csv",
+      "paper/language-geometry-plan.md",
+      "paper/language-geometry.csv",
+      "paper/language.pdf",
+      "paper/language.png",
+      "paper/length-swaps.csv",
+      "paper/means.csv",
+      "paper/media.json",
+      "paper/media/field/001.mp4",
+      "paper/media/field/002.mp4",
+      "paper/media/field/003.mp4",
+      "paper/media/field/004.mp4",
+      "paper/media/field/005.mp4",
+      "paper/media/field/006.mp4",
+      "paper/media/field/007.mp4",
+      "paper/media/field/008.mp4",
+      "paper/media/field/009.mp4",
+      "paper/media/field/010.mp4",
+      "paper/media/field/011.mp4",
+      "paper/media/field/012.mp4",
+      "paper/media/field/013.mp4",
+      "paper/media/field/014.mp4",
+      "paper/media/field/015.mp4",
+      "paper/media/field/016.mp4",
+      "paper/media/field/017.mp4",
+      "paper/media/field/018.mp4",
+      "paper/media/field/019.mp4",
+      "paper/media/field/020.mp4",
+      "paper/media/field/021.mp4",
+      "paper/media/field/022.mp4",
+      "paper/media/field/023.mp4",
+      "paper/media/field/024.mp4",
+      "paper/media/field/025.mp4",
+      "paper/media/field/026.mp4",
+      "paper/media/field/027.mp4",
+      "paper/media/field/028.mp4",
+      "paper/media/field/029.mp4",
+      "paper/media/field/030.mp4",
+      "paper/media/field/031.mp4",
+      "paper/media/field/032.mp4",
+      "paper/media/field/033.mp4",
+      "paper/media/field/034.mp4",
+      "paper/media/field/035.mp4",
+      "paper/media/field/036.mp4",
+      "paper/media/field/037.mp4",
+      "paper/media/field/038.mp4",
+      "paper/media/field/039.mp4",
+      "paper/media/field/040.mp4",
+      "paper/media/field/041.mp4",
+      "paper/media/field/042.mp4",
+      "paper/media/field/043.mp4",
+      "paper/media/field/044.mp4",
+      "paper/media/field/045.mp4",
+      "paper/motion-geometry.csv",
+      "paper/motion-plan.md",
+      "paper/motion.pdf",
+      "paper/motion.png",
+      "paper/neighbor-scale-plan.md",
+      "paper/neighbor-scale.csv",
+      "paper/neighbors-large.csv",
+      "paper/neighbors.csv",
+      "paper/noise.csv",
+      "paper/null-draws.csv",
+      "paper/null-plan.md",
+      "paper/null.csv",
+      "paper/overview.pdf",
+      "paper/paired-archive.csv",
+      "paper/probe.csv",
+      "paper/protocol.md",
+      "paper/rank-plan.md",
+      "paper/reader.css",
+      "paper/reader.js",
+      "paper/reassignment.csv",
+      "paper/recording.csv",
+      "paper/repeats.csv",
+      "paper/replay.csv",
+      "paper/results.csv",
+      "paper/results.md",
+      "paper/retrieval.csv",
+      "paper/rivals.csv",
+      "paper/rosetta.csv",
+      "paper/rotation-plan.md",
+      "paper/rotation.csv",
+      "paper/scale-ego.csv",
+      "paper/scale-epic.csv",
+      "paper/scale-plan.md",
+      "paper/scrambled.pdf",
+      "paper/scrambled.png",
+      "paper/six.json",
+      "paper/six.pdf",
+      "paper/six.png",
+      "paper/strata-plan.md",
+      "paper/strata.csv",
+      "paper/study-data.zip",
+      "paper/study.pdf",
+      "paper/timing.csv",
+      "paper/top3.csv",
+      "paper/two-pairs-plan.md",
+      "paper/two-pairs.csv",
+      "paper/video-plan.md",
+      "paper/windows-plan.md",
+      "paper/windows.csv",
+      "paper/withheld-plan.md",
+      "paper/withheld.csv",
+      "paper/word-contrasts.csv",
+      "paper/wording.csv",
+      "paper/words-full.csv",
+      "paper/words-plan.md",
+      "paper/words-support.csv",
+      "paper/wrist-fixed.csv",
+      "paper/wrist-settings.csv",
+      "paper/wrist.csv"
     ]
   }
 }

@@ -1,0 +1,9 @@
+# Does sound add evidence when we can already see the action?
+
+This is an exploratory comparison proposed on December 15 after seeing every individual direction. It treats paired retrieval as a measurement, with no claim of independent multimodal training. The additional input is the true synchronized view of the query. It would have to be available in use.
+
+Use the original six held-out sets and the training-only supported maps. Focus on retrieving text with silent video alone, audio alone, and both together. Also retrieve silent video using text, audio or both, and retrieve sound using video, text or both. Keep the gallery and events fixed. The correct answer is a specific row even when several candidate descriptions say the same thing. Check both single-view results against the existing six-direction retrieval table. No fitting, selection of a fusion weight or reordering by test labels.
+
+Give each candidate its rank in each of the two searches, averaging tied positions. Add the ranks and prefer smaller sums. Ties in that sum again split credit. Compare the combined ranking to each constituent on the same examples, measuring FOSCTTM and exact top-three. Show gains and losses of top-three credit separately, calculated from positive and negative changes on each query, so a zero average can still hide switches. Split credit is an expectation and can be fractional. A loss for this particular rule is compatible with other ways to combine the signals.
+
+Repeat FOSCTTM against the within-recording, 1.05 length-ratio rivals. Keep the same combined ranking, formed before restricting the competitors. Report the full and restricted errors on the same eligible queries. Give differences in percentage points with the same query-source bootstrap as the main analysis. Report counts and no interval for fewer than five held-out sources. Separate results by Field session. Present all three targets in the supplement irrespective of which wins.

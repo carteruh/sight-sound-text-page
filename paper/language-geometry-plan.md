@@ -1,0 +1,17 @@
+# Can repeated words account for agreement before fitting?
+
+We designed this follow-up after seeing the two-source [language test](words-plan.md) and the earlier full-gallery geometry on December 15. In the acoustic description inventory, permuting which vector represents each phrase left much of the fitted score intact. Here we ask a different question using no training pairs. The analysis is exploratory.
+
+## Two simple descriptions of a pair of events
+
+Keep the same held-out events, normalized embeddings, literal strings and recording groups as the six main tests. Run the same calculation on the 5,678 EPIC sound intervals with two sources of wording. Use the original small-sample audio, silent video and MPNet text, and use EAT, CLAP and V-JEPA with each of the two MPNet targets in the larger test. Include sound versus video as a check using its associated wording to partition similarities. Do not learn a map.
+
+1. For each pair of encoders measure U-centered linear CKA. Each centered similarity matrix has Frobenius norm one and zero diagonal.
+2. The exact mean after reassigning partners within a recording averages each ordered pair of recording blocks, excluding self-pairs. Applying that averaging operator twice gives the same result. It is the orthogonal projection onto the matrices constant within each block. It captures shared recording structure, including content specific to that recording. If every recording is a singleton the control is unavailable.
+3. Make one additional matrix that is one when two different events have identical text and zero otherwise. U-center and normalize it, then remove its block averages if the recording control is available. Normalize the remainder if it has variation. Project each encoder’s similarity matrix onto that one direction. The product of the two projection coefficients gives the part of CKA along literal repetition after accounting for the recording. If there are no repeated texts or the recording averages already explain all such pairs, mark this term unavailable.
+4. Report the inner product of what remains. Verify that the terms add to the original CKA, without renormalizing the last term. Terms can be negative. The residual can include object, timing, partial lexical agreement and unmeasured cues. A decomposition of a score is not a causal attribution. Also report the repetition term without first accounting for the recording, since allocation of shared structure depends on order.
+5. As an independent check use a one-hot vector per distinct string where it is economical and compare the projection coefficient with direct CKA. On the larger sample use the equality matrix. Check block reassignment against the released within-recording reference. Keep all strings, raw features and event identifiers private.
+
+## Secondary collision comparison
+
+The result on the 391 collision queries suggested an EAT advantage over CLAP that did not characterize the full language test. On the existing pairs, estimate EAT minus CLAP with a paired person bootstrap, person means, the leave-one-person-out range and an alternative mean giving each participant equal weight. Include the same statistics on the stricter different-collision-class set, neither-collision and pooled comparisons, for both kinds of words and consistent random codes. Show the corresponding visual baseline. This comparison was selected after seeing the scores. The annotations were screened for audible and visually verified contacts. They cannot establish material generalization to unseen objects or rooms.

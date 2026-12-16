@@ -1,0 +1,5 @@
+# How variable is a random map?
+
+The four scheduled global EPIC archive shuffles for EAT to V-JEPA all gave unexpectedly low fractions of rivals ahead (37.0–43.9%). We saw these before adding this check. Keep them in [the full results](scale-epic.csv). The new calculation is a post hoc check of reference variability. Do not treat a small number of fitted random maps as the analytical chance rate, or use these draws as a prospective significance test.
+
+For the same EAT and V-JEPA archive banks in both EPIC and Ego4D-Sounds, repeat the aligned reference, replay the four original global permutations with an independent blockwise implementation, then fit 100 new global permutations from seed 26121565. Hold the query and candidate events fixed at each full gallery. For each fit calculate both directions of FOSCTTM and top-three and the fraction of unchanged training pairs. Report the average, standard deviation, minimum, 2.5th, 50th and 97.5th percentiles and maximum across the 100 fits. The point of comparison is a uniformly random ranking, for which FOSCTTM is 50%. A permutation of training pairs in a structured space does not itself generate a uniform ranking.

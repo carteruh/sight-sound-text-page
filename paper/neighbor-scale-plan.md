@@ -1,0 +1,7 @@
+# Do the top-three lists and the weighted local metric use the same neighbors?
+
+This sensitivity check was added after reviewing the original top-three and CKNNA results and preparing a teaching graphic for the Field audio and video (December 15). The Field graphic already showed 168 of 450 shared slots at ten uncentered neighbors. The two measurements have different neighborhoods and different weighting.
+
+For every original cohort, use all held-out events, excluding each event from its own search. Measure top-three and top-ten overlap in both the original mean-subtracted space and with cosine similarity on unit rows before subtracting the held-out mean. Use the same seven-decimal inner products within each condition and fractional credit at ties. For each modality pair give the fraction of slots shared, the independent-list reference and the exact mean under within-recording relabeling. Give the fraction of slots common to all three modalities as well. Report the number of tied queries at the boundary. On integer-valued lists the results coincide with intersection counts. Tied slots use the expectation for independent random tie ordering between lists.
+
+These are counts. The original PRH CKNNA retains the native float32 selection, tie handling and weighted normalization. Use its table for that score. We check the masks for both sound and video in the 45-event illustration against the unmodified implementation’s selection rule. The metric itself never uses the binned display colors.

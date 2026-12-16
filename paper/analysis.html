@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do Sight, Sound, and Text Share Geometry?</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23141414'/%3E%3Ccircle cx='11' cy='21' r='4.2' fill='%230070e0'/%3E%3Ccircle cx='21' cy='21' r='4.2' fill='%2300a37e'/%3E%3Ccircle cx='16' cy='11' r='4.2' fill='%23ffffff'/%3E%3C/svg%3E">
+<meta name="description" content="Frozen cross-modal geometry, recording-identity controls, paired vs. unpaired orthogonal alignment, 50x scaling, and causal raw-WAV SNR audits across Sight, Sound, and Text.">
+<link rel="stylesheet" href="./paper.css">
+<link rel="stylesheet" href="./components.css">
+<link rel="stylesheet" href="./events.css">
+<script type="module" src="./app.js"></script>
+  <meta name="share-manifest" content="../prh/share-manifest.json">
+  <meta name="robots" content="noindex">
+<script type="module" src="./rq12.js"></script>
+</head>
+<body>
+<a class="rs-skip" href="#main">Skip to main content</a>
+
+<!-- Minimal 52px Rosetta-Style Fixed Topbar (Strictly 6 Q1-Q6 Nav Links + Cite) -->
+<header class="rs-topbar">
+  <div class="rs-topbar-inner">
+    <a class="rs-brand" href="#hero">Sight · Sound · Text</a>
+    <nav class="rs-nav" aria-label="Research Questions">
+      <a href="#regimes">Q1 · Regimes</a>
+      <a href="#geometry">Q2 · Geometry</a>
+      <a href="#rotation">Q3 · Rotation</a>
+      <a href="#anchors">Q4 · Anchors</a>
+      <a href="#predictability">Q5 · Scale &amp; SNR</a>
+      <a href="#explorer">Q6 · Explorer</a>
+      <button type="button" class="rs-nav-cite" id="pp-open-cite">Cite</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main"><p class="six-notice" role="note" style="margin:0;padding:.65rem 1rem;background:#fff1b8;border-bottom:2px solid #9a6700;color:#1f1f1f;font-weight:600;text-align:center">Historical results. The six-cohort study corrects the EPIC-Contact timing. Use its scores for that cohort. <a href="./index.html" style="color:inherit">Open the six-cohort study</a></p>
+  <!-- 2-Column Rosetta Hero -->
+  <section class="rs-band rs-hero-band" id="hero">
+    <div class="rs-wrap">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <p class="hero-kicker">Frozen Cross-Modal Geometry &amp; Alignment · Sight · Sound · Text</p>
+          <h1>Do Sight, Sound, and Text Share Geometry?</h1>
+          <div class="hero-scope-row">
+            <span class="q-chip is-guard">Tests frozen cross-modal alignment (not PRH training-scale convergence)</span>
+          </div>
+          <div class="hero-actions">
+            <a class="rs-btn is-primary" href="#findings">Study findings</a>
+            <a class="rs-btn is-secondary" href="#rotation">Explore Aligned Space</a>
+            <a class="rs-btn" href="https://github.com/carteruh/sight-sound-text" target="_blank" rel="noopener">GitHub · Access Required</a>
+            <button type="button" class="rs-btn" id="hero-open-cite">Cite / BibTeX</button>
+          </div>
+          <div id="pp-abstract-panel" class="hero-abstract" aria-live="polite">
+            <p class="rs-loading">Hydrating live component ribbon…</p>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div id="hero-rosetta-card" aria-live="polite">
+            <p class="rs-loading">Loading interactive Sight · Sound · Text exemplar…</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Q1 · Regimes & Scale -->
+  <section class="rs-band" id="findings" aria-label="Study findings"><div class="rs-wrap" id="rq-study"></div></section>
+  <section class="rs-band is-inset" id="regimes" aria-labelledby="ch1-h">
+    <div class="rs-wrap">
+      <p class="ch-num">Q1 · Regimes &amp; Scale</p>
+      <h2 id="ch1-h">What regimes &amp; scale do we test vs. PRH &amp; Rosetta?</h2>
+      <div id="q1-chips" class="q-chip-strip" aria-live="polite"></div>
+      <div id="paper-samples" aria-live="polite"><p class="rs-loading">Loading four regime exemplars…</p></div>
+      <div id="literature-scale-mount" class="ch-subblock" aria-live="polite"></div>
+      <div id="pp-cohort-panel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- Q2 · Shared Geometry -->
+  <section class="rs-band" id="geometry" aria-labelledby="ch2-h">
+    <div class="rs-wrap">
+      <p class="ch-num">Q2 · Shared Geometry</p>
+      <h2 id="ch2-h">Do frozen encoders share raw geometry?</h2>
+      <div id="q2-chips" class="q-chip-strip" aria-live="polite"></div>
+      <div id="geometry-chart" aria-live="polite" aria-busy="true"><p class="rs-loading">Loading within-space geometry measurements…</p></div>
+      <div id="kornblith-audit-mount" class="ch-subblock" aria-live="polite" aria-busy="true"></div>
+      <div id="similarity-matrices-mount" class="ch-subblock" aria-live="polite" aria-busy="true">
+        <div class="fig-card"><p class="rs-loading">Loading raw N×N similarity matrices…</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Q3 · Single Rotation -->
+  <section class="rs-band is-inset" id="rotation" aria-labelledby="ch3-h">
+    <div class="rs-wrap">
+      <p class="ch-num">Q3 · Single Rotation</p>
+      <h2 id="ch3-h">Can one rotation align modalities—scene or event?</h2>
+      <div id="q3-chips" class="q-chip-strip" aria-live="polite"></div>
+      <div id="ch3-controls" class="ch-inline-bar"></div>
+      <div id="ch3-headlines" aria-live="polite"></div>
+      <div id="retrieval-chart" class="ch-subblock" aria-live="polite" aria-busy="true"><p class="rs-loading">Loading cross-space retrieval comparison…</p></div>
+      <div id="projection-explorer" class="ch-subblock" aria-live="polite" aria-busy="true">
+        <div class="fig-card"><p class="rs-loading">Loading verified 2D/3D Wasserstein Procrustes point cloud…</p></div>
+      </div>
+      <div id="scene-event-mount" class="ch-subblock" aria-live="polite" aria-busy="true"></div>
+      <details class="rs-details ch-subblock">
+        <summary>Rotation Diagnostics — invariance check, tri-modal chaining (<i>W</i><sub>AV</sub><i>W</i><sub>VT</sub> vs. <i>W</i><sub>AT</sub>), and low-rank PCA curve</summary>
+        <div class="rs-details-body">
+          <div id="rotation-invariance-mount"></div>
+          <div id="platos-key-mount"></div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Q4 · Few-Pair Anchors -->
+  <section class="rs-band" id="anchors" aria-labelledby="ch4-h">
+    <div class="rs-wrap">
+      <p class="ch-num">Q4 · Few-Pair Anchors</p>
+      <h2 id="ch4-h">How many paired anchors break the zero-pair plateau?</h2>
+      <div id="q4-chips" class="q-chip-strip" aria-live="polite"></div>
+      <div id="anchor-chart" aria-live="polite" aria-busy="true"><p class="rs-loading">Loading 1,500-fit 5-seed anchor sweep…</p></div>
+    </div>
+  </section>
+
+  <!-- Q5 · Scale Failure & Causal SNR -->
+  <section class="rs-band is-inset" id="predictability" aria-labelledby="ch5-h">
+    <div class="rs-wrap">
+      <p class="ch-num">Q5 · Scale Failure &amp; Causal SNR</p>
+      <h2 id="ch5-h">Why does unpaired rotation fail at scale—and how does noise break alignment?</h2>
+      <div id="q5-chips" class="q-chip-strip" aria-live="polite"></div>
+      <div id="identifiability-e3-e1" aria-live="polite" aria-busy="true"><div class="fig-card"><p class="rs-loading">Loading E3/E1 identifiability diagnostics…</p></div></div>
+      <div id="identifiability-e2" class="ch-subblock" aria-live="polite" aria-busy="true"><div class="fig-card"><p class="rs-loading">Loading E2 exploratory Gaussian stability curves…</p></div></div>
+      <div id="scatter-chart" class="ch-subblock" aria-live="polite" aria-busy="true"><div class="fig-card"><p class="rs-loading">Loading 20-cell geometry-vs-retrieval diagnostic…</p></div></div>
+      <div id="identifiability-edge" class="ch-subblock" aria-live="polite"></div>
+      <div id="scale-p8a-mount" class="ch-subblock" aria-live="polite" aria-busy="true"></div>
+      <div id="scale-p8b-mount" class="ch-subblock" aria-live="polite" aria-busy="true"></div>
+    </div>
+  </section>
+
+  <!-- Q6 · Raw Data Explorer -->
+  <section class="rs-band" id="explorer" aria-labelledby="ch6-h">
+    <div class="rs-wrap rs-wrap-wide">
+      <p class="ch-num">Q6 · Raw Data Explorer</p>
+      <h2 id="ch6-h">Inspect raw clips, waveforms, and bipartite neighbor maps</h2>
+      <div id="q6-chips" class="q-chip-strip" aria-live="polite"></div>
+
+      <div class="wb-tabs" role="tablist" aria-label="Raw data workbench views">
+        <button type="button" class="wb-tab" role="tab" id="wb-tab-query" data-wb-tab="query" aria-selected="true" aria-controls="wb-panel-query">Tab A · Query a Clip &amp; Bipartite Neighbor Map</button>
+        <button type="button" class="wb-tab" role="tab" id="wb-tab-table" data-wb-tab="table" aria-selected="false" aria-controls="wb-panel-table">Tab B · Complete 236-Clip Raw Data Table</button>
+      </div>
+
+      <div id="wb-panel-query" role="tabpanel" aria-labelledby="wb-tab-query">
+        <div id="media-explorer" aria-live="polite" aria-busy="true">
+          <div class="fig-card"><p class="rs-loading">Loading raw 236-clip media query workbench…</p></div>
+        </div>
+        <div id="event-explorer" class="ch-subblock" aria-live="polite" aria-busy="true">
+          <div class="fig-card"><p class="rs-loading">Loading bipartite neighbor agreement graph…</p></div>
+        </div>
+      </div>
+
+      <div id="wb-panel-table" role="tabpanel" aria-labelledby="wb-tab-table" hidden>
+        <div id="raw-table-mount" aria-live="polite" aria-busy="true">
+          <div class="fig-card"><p class="rs-loading">Loading 236-clip raw observation table…</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Methods, Source Code & Verified BibTeX -->
+  <section class="rs-band is-inset" id="methods-footer" aria-labelledby="mf-h">
+    <div class="rs-wrap">
+      <p class="ch-num">Methods, Source Code &amp; References</p>
+      <h2 id="mf-h">Reproducibility, pinned source code, and BibTeX</h2>
+      <div id="methods"></div>
+      <div id="bibtex" class="ch-subblock"></div>
+      <div id="downloads" class="ch-subblock"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Native Inline Term Glossary Dialog -->
+<dialog id="pp-term-dialog" class="rs-dialog" aria-labelledby="pp-term-title">
+  <h3 id="pp-term-title"></h3>
+  <p id="pp-term-body"></p>
+  <div class="rs-dialog-foot">
+    <button type="button" class="rs-btn" id="pp-term-close">Close</button>
+  </div>
+</dialog>
+
+<!-- Quick Rosetta-Style Citation Modal -->
+<dialog id="pp-cite-dialog" class="rs-dialog rs-dialog-wide" aria-labelledby="pp-cite-title">
+  <div class="rs-dialog-head">
+    <h3 id="pp-cite-title">Cite protocols, encoders &amp; datasets</h3>
+    <button type="button" class="btn-sm" id="pp-cite-close">Close</button>
+  </div>
+  <div id="pp-cite-modal-body"></div>
+</dialog>
+
+<footer class="rs-foot">
+  <div class="rs-wrap rs-foot-inner">
+    <span id="pp-updated">Measurement time: loading…</span>
+    <span>EPIC-KITCHENS / EPIC-SOUNDS metadata: <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Damen et al. / Huh et al.)</span>
+    <span>Serve locally: <code>python -m experiments.contact_prh.serve --directory site --port 8877</code></span>
+  </div>
+</footer>
+</body>
+</html>
