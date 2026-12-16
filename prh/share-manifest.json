@@ -4,7 +4,7 @@
   "analysis": "share-manifest",
   "mode": "public-safe",
   "analytic_only": false,
-  "generated_utc": "2026-12-16T00:31:01Z",
+  "generated_utc": "2026-12-16T07:21:15Z",
   "source_commit": "668c37168657ff93c6ba6fdf5cbb040919358549",
   "source_short_commit": "668c371",
   "git_dirty": false,
@@ -3021,8 +3021,8 @@
   },
   "cloudflare_25mib_compliant": true,
   "max_file_bytes": 6002036,
-  "total_bytes": 41791742,
-  "file_count": 253,
+  "total_bytes": 42838426,
+  "file_count": 259,
   "files": [
     {
       "path": ".nojekyll",
@@ -3260,6 +3260,11 @@
       "bytes": 24394
     },
     {
+      "path": "paper/explore.html",
+      "sha256": "3ccad7fbfc1c495018767a1e64526c4af7c8b2e5ab80c10f325dd0ea9126863f",
+      "bytes": 561421
+    },
+    {
       "path": "paper/explorer.js",
       "sha256": "f3b108adcec925aaaaaecb866b8a637108c663869423d190bbef0187625a0274",
       "bytes": 23809
@@ -3366,8 +3371,8 @@
     },
     {
       "path": "paper/index.html",
-      "sha256": "66c914f35138bedbc04637a46e4af9c9fd031b75c3358a956d80a1078db51534",
-      "bytes": 560923
+      "sha256": "8dbc312120a1c9e376ee23798886c18d904b1937ce77c61d7ae93dff6cac3501",
+      "bytes": 21283
     },
     {
       "path": "paper/interference.csv",
@@ -3706,8 +3711,8 @@
     },
     {
       "path": "paper/overview.pdf",
-      "sha256": "a630adfbe5c087f66f10d586cabd6d9d3879fc1d42f1b16d352811f75b53cb53",
-      "bytes": 250888
+      "sha256": "b81425d4e89cb06eaa5649a64e955a295370e9fddf85cad1a9742784f05860c2",
+      "bytes": 331789
     },
     {
       "path": "paper/paired-archive.csv",
@@ -3733,6 +3738,16 @@
       "path": "paper/protocol.md",
       "sha256": "3349ba2918a8c7612128ad53e02f59576b71242b57f1802ef6f2b9b20cb3a8f1",
       "bytes": 26095
+    },
+    {
+      "path": "paper/query-weighting.csv",
+      "sha256": "b6d367124b9e7fb96f0a329404ef95078db282f388dbd1f661a90b2564b68a6a",
+      "bytes": 1716
+    },
+    {
+      "path": "paper/query-weighting.md",
+      "sha256": "df1974b6e9d8092c1dbdb44e4e5900fb6375582378b0509c9d31feecd846254b",
+      "bytes": 1552
     },
     {
       "path": "paper/rank-plan.md",
@@ -3781,8 +3796,8 @@
     },
     {
       "path": "paper/results.md",
-      "sha256": "1ddb7a9173bfc142b2864a78250e3ecd68ff49690d61971c7a7461dabcb068d7",
-      "bytes": 14389
+      "sha256": "de493d07caf4f5f7f6b4f43ea3ca22084b727bfb5a7a1b9b6a77b86b80ecb223",
+      "bytes": 14483
     },
     {
       "path": "paper/retrieval.csv",
@@ -4120,6 +4135,16 @@
       "bytes": 423964
     },
     {
+      "path": "paper/story.css",
+      "sha256": "94e0b7151307ec9edf0621a5538ca211f57294747c621922fb72836f890b91f7",
+      "bytes": 19256
+    },
+    {
+      "path": "paper/story.js",
+      "sha256": "f8e0db788dd04de43d32dc965fe8934e27bd68dec3bb11fb25a93fe9b99f4de8",
+      "bytes": 11821
+    },
+    {
       "path": "paper/strata-plan.md",
       "sha256": "7b62f63e6541d25547dbf5d246b2afffb2fc03fa793908c7c14ff5933cd70a94",
       "bytes": 1803
@@ -4131,11 +4156,16 @@
     },
     {
       "path": "paper/study-data.zip",
-      "sha256": "7dbd9d8352a27ba7c7ed993aafab0ab5d5a64b6b1e7c75d4234cfbf09b53534f",
-      "bytes": 3687373
+      "sha256": "77f7c57663c500e61792d9faa85372f183eee450aed2e74a9600265988b71b84",
+      "bytes": 4128013
     },
     {
       "path": "paper/study.pdf",
+      "sha256": "6753aaf4976a20fe13062ef906c6cdfc87c120bede162a202fa9cb229fc8818a",
+      "bytes": 468923
+    },
+    {
+      "path": "paper/technical-report.pdf",
       "sha256": "40093ab863edb5ebb0a1146158b5407a495a15af8b16f4d861cfe1be6e63f3a8",
       "bytes": 1033819
     },
@@ -4348,7 +4378,7 @@
     ]
   },
   "six_cohort": {
-    "scope": "paper/index.html is the six-cohort paired retrieval reader. paper/analysis.html keeps the earlier analysis with one added notice that links to the reader.",
+    "scope": "paper/index.html presents the findings. paper/explore.html contains the six-cohort paired retrieval reader. paper/analysis.html keeps the earlier analysis with one added notice that links to the reader.",
     "historical_entry": "paper/analysis.html",
     "historical_status": "Earlier results are unchanged apart from the added notice. This release did not check them again.",
     "historical_fields": [
@@ -4410,8 +4440,11 @@
     "supplement": {
       "paper/checks.csv": "Public aggregate directional sensitivity checks",
       "paper/rosetta.csv": "Separate empirical unpaired Rosetta comparison",
-      "paper/study.pdf": "Research paper and technical appendix in ICML style",
-      "paper/overview.pdf": "One page comparing the six samples, the metrics and the harder alternatives",
+      "paper/study.pdf": "Short ICML-style paper with four pages of findings and one page of references",
+      "paper/overview.pdf": "A one-page illustrated summary of what changes when we restrict the alternatives",
+      "paper/technical-report.pdf": "Original long report with detailed methods, additional experiments and references",
+      "paper/query-weighting.md": "How we check the influence of people with more queries",
+      "paper/query-weighting.csv": "Equal-person weighting and the range when each person\u2019s queries are omitted",
       "paper/rank-plan.md": "Methods for ranking and encoder comparisons",
       "paper/retrieval.csv": "FOSCTTM and first and top-three hits for every map",
       "paper/budget.csv": "Six retrieval directions with 16 candidates and matched numbers of training pairs",
@@ -4559,6 +4592,7 @@
       "paper/differences.png",
       "paper/duration.csv",
       "paper/encoders.csv",
+      "paper/explore.html",
       "paper/field-windows.csv",
       "paper/fixed-interference-plan.md",
       "paper/fixed-interference.csv",
@@ -4633,6 +4667,8 @@
       "paper/paired-archive.csv",
       "paper/probe.csv",
       "paper/protocol.md",
+      "paper/query-weighting.csv",
+      "paper/query-weighting.md",
       "paper/rank-plan.md",
       "paper/reader.css",
       "paper/reader.js",
@@ -4655,10 +4691,13 @@
       "paper/six.json",
       "paper/six.pdf",
       "paper/six.png",
+      "paper/story.css",
+      "paper/story.js",
       "paper/strata-plan.md",
       "paper/strata.csv",
       "paper/study-data.zip",
       "paper/study.pdf",
+      "paper/technical-report.pdf",
       "paper/timing.csv",
       "paper/top3.csv",
       "paper/two-pairs-plan.md",

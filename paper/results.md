@@ -1,6 +1,6 @@
 # When do sound, video and text identify the same event?
 
-[Interactive examples](https://carteruh.github.io/sight-sound-text-page/paper/) · [One page](overview.pdf) · [Report](study.pdf) · [Study design](protocol.md)
+[Interactive examples](https://carteruh.github.io/sight-sound-text-page/paper/) · [One page](overview.pdf) · [Short paper](study.pdf) · [Full methods](technical-report.pdf) · [Participant sensitivity](query-weighting.md) · [Study design](protocol.md)
 
 A person lifts a pot lid and puts it back. The first three silent videos retrieved from the sound show the right pot. The third shows the right event. This is a hit at three, a miss at one and a rank error of 2/15 (13.3%) because two of the 15 other videos scored higher.
 
